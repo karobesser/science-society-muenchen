@@ -28,47 +28,6 @@ TZNAME:CET
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20261128-ten-thousand-hours@rumstreunern.ics
-DTSTAMP:20261127T060000Z
-DTSTART;TZID=Europe/Berlin:20261128T193000
-DTEND;TZID=Europe/Berlin:20261128T203000
-SUMMARY:Ten Thousand Hours – zeitgenössischer Zirkus
-LOCATION:Grand Chapiteau\, Tollwood Winterfestival\, Theresienwie
- se\, Münc
- hen
-DESCRIPTION:Gravity & Other Myths aus Australien: acht Akrobat*in
- nen und Li
- ve-Percussion zeigen\, wie Vertrauen\, Übung und Zusammenarbeit 
- körperli
- che Höchstleistungen ermöglichen. Ab 38 €. Weitere Vorstellungen
-  25.
- –28.11. um 19:30\, 28.11. zusätzlich 16:30\, 29.11. um 18 Uhr.
-URL:https://www.tollwood.de/veranstaltungen/2026/ten-thousand-hou
- rs/
-CATEGORIES:Zirkus,Performance
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261128-pathos-goldclit@rumstreunern.ics
-DTSTAMP:20261111T060229Z
-DTSTART;TZID=Europe/Berlin:20261128T200000
-DTEND;TZID=Europe/Berlin:20261128T211500
-SUMMARY:Goldclit – Jane Bond und das umgekehrte Patriarchat
-LOCATION:PATHOS theater\, Dachauer Straße 110d\, München
-DESCRIPTION:Feministische Theatersatire von Klara Pfeiffer & Team
- : Eine Age
- ntin verteidigt ein Matriarchat. Der Rollentausch legt Machtverh
- ältnisse 
- und Absurditäten rund um Sexualität offen. Zweite Vorstellung 29
- .11. um 
- 18 Uhr. Tickets ab 10 € (Mindestpreis).
-URL:https://www.pathos.theater/veranstaltungen/2026/2026_11-12/11
- _28_Goldcl
- it.php
-CATEGORIES:Theater,Performance
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:20261129-german-design-graduates-finissage@rumstreunern.ics
 DTSTAMP:20261111T060229Z
 DTSTART;TZID=Europe/Berlin:20261129T100000
@@ -88,6 +47,47 @@ DESCRIPTION:Rund 70 ausgewählte Abschlussarbeiten aus 28 deutsche
  e-Termin.
 URL:https://www.die-neue-sammlung.de/ausstellung/gdg-2026/
 CATEGORIES:Design,Kunst
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261129-ten-thousand-hours@rumstreunern.ics
+DTSTAMP:20261129T060137Z
+DTSTART;TZID=Europe/Berlin:20261129T180000
+DTEND;TZID=Europe/Berlin:20261129T190000
+SUMMARY:Ten Thousand Hours – zeitgenössischer Zirkus
+LOCATION:Grand Chapiteau\, Tollwood Winterfestival\, Theresienwie
+ se\, Münc
+ hen
+DESCRIPTION:Gravity & Other Myths aus Australien: acht Akrobat*in
+ nen und Li
+ ve-Percussion zeigen\, wie Vertrauen\, Übung und Zusammenarbeit 
+ körperli
+ che Höchstleistungen ermöglichen. Ab 38 €. Weitere Vorstellungen
+  25.
+ –28.11. um 19:30\, 28.11. zusätzlich 16:30\, 29.11. um 18 Uhr.
+URL:https://www.tollwood.de/veranstaltungen/2026/ten-thousand-hou
+ rs/
+CATEGORIES:Zirkus,Performance
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261129-pathos-goldclit@rumstreunern.ics
+DTSTAMP:20261129T060137Z
+DTSTART;TZID=Europe/Berlin:20261129T180000
+DTEND;TZID=Europe/Berlin:20261129T191500
+SUMMARY:Goldclit – Jane Bond und das umgekehrte Patriarchat
+LOCATION:PATHOS theater\, Dachauer Straße 110d\, München
+DESCRIPTION:Feministische Theatersatire von Klara Pfeiffer & Team
+ : Eine Age
+ ntin verteidigt ein Matriarchat. Der Rollentausch legt Machtverh
+ ältnisse 
+ und Absurditäten rund um Sexualität offen. Zweite Vorstellung 29
+ .11. um 
+ 18 Uhr. Tickets ab 10 € (Mindestpreis).
+URL:https://www.pathos.theater/veranstaltungen/2026/2026_11-12/11
+ _28_Goldcl
+ it.php
+CATEGORIES:Theater,Performance
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -111,6 +111,56 @@ CATEGORIES:Tanz,Performance
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:20261203-kunstpavillon-vbk@rumstreunern.ics
+DTSTAMP:20261122T060000Z
+DTSTART;TZID=Europe/Berlin:20261203T170000
+SUMMARY:Jahresausstellung 2026 VBK – Vernissage im Kunstpavillon
+LOCATION:Kunstpavillon im Alten Botanischen Garten\, München
+DESCRIPTION:Eröffnung der Jahresausstellung 2026 der Vereinigung Bildender Künstlerinnen und Künstler im Kunstpavillon. Zeitgenössische Kunst abseits der großen Museen entdecken. Ausstellung 4.–20. Dezember. Eintrittsdetails beim Veranstalter prüfen.
+URL:https://www.kunstpavillon.org/programm/
+CATEGORIES:Kunst,Ausstellung
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-kunstverein-jahresgaben@rumstreunern.ics
+DTSTAMP:20261127T060000Z
+DTSTART;TZID=Europe/Berlin:20261204T180000
+DTEND;TZID=Europe/Berlin:20261204T220000
+SUMMARY:Jahresgaben 2026 – Ausstellungseröffnung im Kunstverein
+LOCATION:Kunstverein München\, Galeriestraße 4\, München
+DESCRIPTION:Eröffnung der Jahresgaben 2026 im Kunstverein München. Gelegenheit\, zeitgenössische künstlerische Positionen und Editionen in der Münchner Kunstszene kennenzulernen. Ausstellung vom 5. bis 13. Dezember.
+URL:https://www.kunstverein-muenchen.de/de/programm
+CATEGORIES:Kunst,Design
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-munich-open-film-festival@rumstreunern.ics
+DTSTAMP:20261129T060137Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261207
+SUMMARY:Munich Open Film Festival – unabhängiges Kino
+LOCATION:Neues Rottmann und KiM Kino im Einstein\, München
+DESCRIPTION:Erste Ausgabe des unabhängigen Filmfestivals mit internationalen
+  Kurz- und Langfilmen sowie Gesprächen über KI und unabhängiges Kino.
+  Eröffnung am Freitag im Neuen Rottmann\, Samstag und Sonntag im KiM.
+  Ab 18 Jahren. Tagesprogramm und Tickets auf der Festivalwebsite.
+URL:https://munichfilmfestival.com/
+CATEGORIES:Film,Festival
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261205-tune-joan-la-barbara@rumstreunern.ics
+DTSTAMP:20261126T055541Z
+DTSTART;TZID=Europe/Berlin:20261205T200000
+DTEND;TZID=Europe/Berlin:20261205T210000
+SUMMARY:TUNE – Sound Paintings mit Joan La Barbara
+LOCATION:Haus der Kunst\, Prinzregentenstraße 1\, München
+DESCRIPTION:Experimentelle Stimmkunst trifft elektronische Bildwelten im Umfeld der Ausstellung Steina: Playback. 15 Euro regulär. Auch am 4.12. um 20 Uhr.
+URL:https://www.hausderkunst.de/veranstaltungen/tune-joan-la-barbara-323025
+CATEGORIES:Kunst,Performance
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:20261208-pathos-salon-afterglow6@rumstreunern.ics
 DTSTAMP:20261111T060229Z
 DTSTART;TZID=Europe/Berlin:20261208T190000
@@ -128,6 +178,29 @@ URL:https://www.pathos.theater/veranstaltungen/2026/2026_05-06/06
  _25_Salon_
  Afterglow.php
 CATEGORIES:Literatur,Performance,Mitmachen
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261208-floris-muenchen@rumstreunern.ics
+DTSTAMP:20261123T060300Z
+DTSTART;TZID=Europe/Berlin:20261208T183000
+DTEND;TZID=Europe/Berlin:20261208T193000
+SUMMARY:Floris München – dialogischer Stadtspaziergang zu Sauhund
+LOCATION:Sendlinger-Tor-Platz 5\, München
+DESCRIPTION:Ein dialogischer Spaziergang durch München im Umfeld der Theaterproduktion Sauhund über queeres Leben und Aufbruch in den 1980er-Jahren. Treffpunkt Sendlinger-Tor-Platz 5. Tickets und Details über den offiziellen Spielplan der Münchner Kammerspiele.
+URL:https://www.muenchner-kammerspiele.de/de/programm/
+CATEGORIES:Stadtentdeckung,Theater,Queere Kultur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261208-catarina-volkstheater@rumstreunern.ics
+DTSTAMP:20261124T055624Z
+DTSTART;TZID=Europe/Berlin:20261208T193000
+SUMMARY:Catarina oder Von der Schönheit\, Faschisten zu töten
+LOCATION:Münchner Volkstheater\, Tumblingerstraße 29\, München
+DESCRIPTION:Tiago Rodrigues untersucht anhand eines familiären Rituals den Umgang mit Rechtsextremismus und die Grenzen politischer Gewalt. Regie Christian Stückl.
+URL:https://www.muenchner-volkstheater.de/programm/spielplan
+CATEGORIES:Theater
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -183,53 +256,15 @@ CATEGORIES:Theater,Performance
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:20261212-is-that-all-there-is@rumstreunern.ics
-DTSTAMP:20261113T060340Z
-DTSTART;TZID=Europe/Berlin:20261212T180000
-DTEND;TZID=Europe/Berlin:20261212T190000
-SUMMARY:IS THAT ALL THERE IS – Tanz und SoundSisters Morocco
-LOCATION:schwere reiter\, Dachauer Straße 114a\, München
-DESCRIPTION:Tabea Martin und das Frauen-DJ-Kollektiv SoundSisters
-  Morocco erforschen Einsamkeit\, Nähe und Freiheit in einem sprac
- hlosen Tanztheaterstück. Weitere Vorstellung am 13.12. um 18 Uhr.
-  Ca. 60 Minuten\, Tickets ab 10 Euro.
-URL:https://www.pathos.theater/veranstaltungen/2026/2026_11-12/12
- _12_IS_THAT_ALL_THERE_IS.php
-CATEGORIES:Tanz,Performance,Musik
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261216-limina-open-rehearsal@rumstreunern.ics
-DTSTAMP:20261114T060000Z
-DTSTART;TZID=Europe/Berlin:20261216T190000
-SUMMARY:Limina – öffentliche Probe der neuen Kammerspiele-Produktion
-LOCATION:Münchner Kammerspiele\, Therese-Giehse-Halle\, Falckenbergstraße 1\, München
-DESCRIPTION:Einblick in die neue visuell-experimentelle Theaterarbeit von Łukasz Twarkowski über KI\, Wahrnehmung und die Grenzen des Menschlichen. Öffentliche Probe vor der Uraufführung. Details und Zugang auf der Veranstalterseite prüfen.
-URL:https://www.muenchner-kammerspiele.de/de/programm/51838-limina
-CATEGORIES:Theater,Performance,Medien
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261219-limina-premiere@rumstreunern.ics
-DTSTAMP:20261114T060000Z
-DTSTART;TZID=Europe/Berlin:20261219T200000
-SUMMARY:Limina – Uraufführung über KI und neue Wirklichkeiten
-LOCATION:Münchner Kammerspiele\, Therese-Giehse-Halle\, Falckenbergstraße 1\, München
-DESCRIPTION:Łukasz Twarkowski inszeniert nach WoW – Word on Wirecard eine visuell-poetische Reise durch Wahrnehmung\, künstliche Intelligenz und menschliches Bewusstsein. Besonders spannende Theaterpremiere\; Vorverkauf laut Spielplan seit 2.11.
-URL:https://www.muenchner-kammerspiele.de/de/programm/51838-limina
-CATEGORIES:Theater,Performance,Medien
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261204-kunstverein-jahresgaben@rumstreunern.ics
-DTSTAMP:20261127T060000Z
-DTSTART;TZID=Europe/Berlin:20261204T180000
-DTEND;TZID=Europe/Berlin:20261204T220000
-SUMMARY:Jahresgaben 2026 – Ausstellungseröffnung im Kunstverein
-LOCATION:Kunstverein München\, Galeriestraße 4\, München
-DESCRIPTION:Eröffnung der Jahresgaben 2026 im Kunstverein München. Gelegenheit\, zeitgenössische künstlerische Positionen und Editionen in der Münchner Kunstszene kennenzulernen. Ausstellung vom 5. bis 13. Dezember.
-URL:https://www.kunstverein-muenchen.de/de/programm
-CATEGORIES:Kunst,Design
+UID:20261210-luise-just-write@rumstreunern.ics
+DTSTAMP:20261120T055500Z
+DTSTART;TZID=Europe/Berlin:20261210T190000
+DTEND;TZID=Europe/Berlin:20261210T210000
+SUMMARY:Just Write! – offener Schreibjam
+LOCATION:LUISE\, Ruppertstraße 5\, 80337 München
+DESCRIPTION:Kreative Schreibwerkstatt mit kurzen Impulsen\, spontanen Texten und Austausch in einer Münchner Schreibcommunity. Ohne Leistungsdruck und ohne Vorkenntnisse. Kostenlos\; keine Anmeldung nötig. Für schreibfreudige Erwachsene.
+URL:https://www.luise-kultur.de/justwrite
+CATEGORIES:Literatur,Workshop,Mitmachen
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -257,6 +292,22 @@ CATEGORIES:Workshop,Performance,FLINTA
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:20261212-is-that-all-there-is@rumstreunern.ics
+DTSTAMP:20261113T060340Z
+DTSTART;TZID=Europe/Berlin:20261212T180000
+DTEND;TZID=Europe/Berlin:20261212T190000
+SUMMARY:IS THAT ALL THERE IS – Tanz und SoundSisters Morocco
+LOCATION:schwere reiter\, Dachauer Straße 114a\, München
+DESCRIPTION:Tabea Martin und das Frauen-DJ-Kollektiv SoundSisters
+  Morocco erforschen Einsamkeit\, Nähe und Freiheit in einem sprac
+ hlosen Tanztheaterstück. Weitere Vorstellung am 13.12. um 18 Uhr.
+  Ca. 60 Minuten\, Tickets ab 10 Euro.
+URL:https://www.pathos.theater/veranstaltungen/2026/2026_11-12/12
+ _12_IS_THAT_ALL_THERE_IS.php
+CATEGORIES:Tanz,Performance,Musik
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:20261212-campus-truecrime-rage@rumstreunern.ics
 DTSTAMP:20261119T060000Z
 DTSTART;TZID=Europe/Berlin:20261212T110000
@@ -266,18 +317,6 @@ LOCATION:Münchner Kammerspiele\, Bühnenpforte\, München
 DESCRIPTION:Kostenfreier FLINTA*-Workshop mit Birte Opitz: Körper- und Stimmarbeit\, Tanz und feministische Selbstbehauptung. Anmeldung unter mitmachen@kammerspiele.de.
 URL:https://www.muenchner-kammerspiele.de/de/programm/54962-campus-the-truest-true-crime
 CATEGORIES:Workshop,Performance,FLINTA
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261210-luise-just-write@rumstreunern.ics
-DTSTAMP:20261120T055500Z
-DTSTART;TZID=Europe/Berlin:20261210T190000
-DTEND;TZID=Europe/Berlin:20261210T210000
-SUMMARY:Just Write! – offener Schreibjam
-LOCATION:LUISE\, Ruppertstraße 5\, 80337 München
-DESCRIPTION:Kreative Schreibwerkstatt mit kurzen Impulsen\, spontanen Texten und Austausch in einer Münchner Schreibcommunity. Ohne Leistungsdruck und ohne Vorkenntnisse. Kostenlos\; keine Anmeldung nötig. Für schreibfreudige Erwachsene.
-URL:https://www.luise-kultur.de/justwrite
-CATEGORIES:Literatur,Workshop,Mitmachen
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -293,49 +332,41 @@ CATEGORIES:Kunst,Design,Workshop,Mitmachen
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:20261203-kunstpavillon-vbk@rumstreunern.ics
-DTSTAMP:20261122T060000Z
-DTSTART;TZID=Europe/Berlin:20261203T170000
-SUMMARY:Jahresausstellung 2026 VBK – Vernissage im Kunstpavillon
-LOCATION:Kunstpavillon im Alten Botanischen Garten\, München
-DESCRIPTION:Eröffnung der Jahresausstellung 2026 der Vereinigung Bildender Künstlerinnen und Künstler im Kunstpavillon. Zeitgenössische Kunst abseits der großen Museen entdecken. Ausstellung 4.–20. Dezember. Eintrittsdetails beim Veranstalter prüfen.
-URL:https://www.kunstpavillon.org/programm/
-CATEGORIES:Kunst,Ausstellung
+UID:20261212-kunstlabor-open-ateliers@rumstreunern.ics
+DTSTAMP:20261128T060000Z
+DTSTART;TZID=Europe/Berlin:20261212T140000
+DTEND;TZID=Europe/Berlin:20261212T200000
+SUMMARY:Open Ateliers – Christmas Edition
+LOCATION:KUNSTLABOR 2\, Dachauer Straße 90\, München
+DESCRIPTION:Offene Künstlerateliers auf drei Etagen mit Malerei\, Fotograf
+ ie und Installationen. Direkter Austausch mit Kunstschaffenden sowie kreat
+ ive Aktionen. Eintritt frei.
+URL:https://kunstlabor.org/en/event/open-ateliers-christmas-edition/
+CATEGORIES:Kunst,Design
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:20261208-floris-muenchen@rumstreunern.ics
-DTSTAMP:20261123T060300Z
-DTSTART;TZID=Europe/Berlin:20261208T183000
-DTEND;TZID=Europe/Berlin:20261208T193000
-SUMMARY:Floris München – dialogischer Stadtspaziergang zu Sauhund
-LOCATION:Sendlinger-Tor-Platz 5\, München
-DESCRIPTION:Ein dialogischer Spaziergang durch München im Umfeld der Theaterproduktion Sauhund über queeres Leben und Aufbruch in den 1980er-Jahren. Treffpunkt Sendlinger-Tor-Platz 5. Tickets und Details über den offiziellen Spielplan der Münchner Kammerspiele.
-URL:https://www.muenchner-kammerspiele.de/de/programm/
-CATEGORIES:Stadtentdeckung,Theater,Queere Kultur
+UID:20261216-limina-open-rehearsal@rumstreunern.ics
+DTSTAMP:20261114T060000Z
+DTSTART;TZID=Europe/Berlin:20261216T190000
+SUMMARY:Limina – öffentliche Probe der neuen Kammerspiele-Produktion
+LOCATION:Münchner Kammerspiele\, Therese-Giehse-Halle\, Falckenbergstraße 1\, München
+DESCRIPTION:Einblick in die neue visuell-experimentelle Theaterarbeit von Łukasz Twarkowski über KI\, Wahrnehmung und die Grenzen des Menschlichen. Öffentliche Probe vor der Uraufführung. Details und Zugang auf der Veranstalterseite prüfen.
+URL:https://www.muenchner-kammerspiele.de/de/programm/51838-limina
+CATEGORIES:Theater,Performance,Medien
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:20261208-catarina-volkstheater@rumstreunern.ics
-DTSTAMP:20261124T055624Z
-DTSTART;TZID=Europe/Berlin:20261208T193000
-SUMMARY:Catarina oder Von der Schönheit\, Faschisten zu töten
-LOCATION:Münchner Volkstheater\, Tumblingerstraße 29\, München
-DESCRIPTION:Tiago Rodrigues untersucht anhand eines familiären Rituals den Umgang mit Rechtsextremismus und die Grenzen politischer Gewalt. Regie Christian Stückl.
-URL:https://www.muenchner-volkstheater.de/programm/spielplan
-CATEGORIES:Theater
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261205-tune-joan-la-barbara@rumstreunern.ics
-DTSTAMP:20261126T055541Z
-DTSTART;TZID=Europe/Berlin:20261205T200000
-DTEND;TZID=Europe/Berlin:20261205T210000
-SUMMARY:TUNE – Sound Paintings mit Joan La Barbara
-LOCATION:Haus der Kunst\, Prinzregentenstraße 1\, München
-DESCRIPTION:Experimentelle Stimmkunst trifft elektronische Bildwelten im Umfeld der Ausstellung Steina: Playback. 15 Euro regulär. Auch am 4.12. um 20 Uhr.
-URL:https://www.hausderkunst.de/veranstaltungen/tune-joan-la-barbara-323025
-CATEGORIES:Kunst,Performance
+UID:20261216-luise-contact-jam@rumstreunern.ics
+DTSTAMP:20261128T060000Z
+DTSTART;TZID=Europe/Berlin:20261216T190000
+DTEND;TZID=Europe/Berlin:20261216T210000
+SUMMARY:Pop Up Contact Jam – Tanzimprovisation
+LOCATION:LUISE\, Ruppertstraße 5\, München
+DESCRIPTION:Offenes Bewegungsformat für Tanzinteressierte zum gemeinsamen 
+ Improvisieren und Experimentieren.
+URL:https://www.luise-kultur.de/termine
+CATEGORIES:Tanz,Mitmachen
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -361,6 +392,17 @@ CATEGORIES:Film
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:20261219-limina-premiere@rumstreunern.ics
+DTSTAMP:20261114T060000Z
+DTSTART;TZID=Europe/Berlin:20261219T200000
+SUMMARY:Limina – Uraufführung über KI und neue Wirklichkeiten
+LOCATION:Münchner Kammerspiele\, Therese-Giehse-Halle\, Falckenbergstraße 1\, München
+DESCRIPTION:Łukasz Twarkowski inszeniert nach WoW – Word on Wirecard eine visuell-poetische Reise durch Wahrnehmung\, künstliche Intelligenz und menschliches Bewusstsein. Besonders spannende Theaterpremiere\; Vorverkauf laut Spielplan seit 2.11.
+URL:https://www.muenchner-kammerspiele.de/de/programm/51838-limina
+CATEGORIES:Theater,Performance,Medien
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:20261219-herzog-bucking-fastard@rumstreunern.ics
 DTSTAMP:20261126T055541Z
 DTSTART;TZID=Europe/Berlin:20261219T190000
@@ -369,33 +411,6 @@ LOCATION:Filmmuseum\, St.-Jakobs-Platz 1\, München
 DESCRIPTION:Herzog präsentiert seinen neuen Spielfilm persönlich. Originalfassung. Am 20.12. um 17 Uhr zusätzlich Werkstattgespräch zu The Walk of Life.
 URL:https://www.muenchner-stadtmuseum.de/sammlungen/filmmuseum/filmreihen/werner-herzog-filmpreis-3-1
 CATEGORIES:Film
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261212-kunstlabor-open-ateliers@rumstreunern.ics
-DTSTAMP:20261128T060000Z
-DTSTART;TZID=Europe/Berlin:20261212T140000
-DTEND;TZID=Europe/Berlin:20261212T200000
-SUMMARY:Open Ateliers – Christmas Edition
-LOCATION:KUNSTLABOR 2\, Dachauer Straße 90\, München
-DESCRIPTION:Offene Künstlerateliers auf drei Etagen mit Malerei\, Fotograf
- ie und Installationen. Direkter Austausch mit Kunstschaffenden sowie kreat
- ive Aktionen. Eintritt frei.
-URL:https://kunstlabor.org/en/event/open-ateliers-christmas-edition/
-CATEGORIES:Kunst,Design
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261216-luise-contact-jam@rumstreunern.ics
-DTSTAMP:20261128T060000Z
-DTSTART;TZID=Europe/Berlin:20261216T190000
-DTEND;TZID=Europe/Berlin:20261216T210000
-SUMMARY:Pop Up Contact Jam – Tanzimprovisation
-LOCATION:LUISE\, Ruppertstraße 5\, München
-DESCRIPTION:Offenes Bewegungsformat für Tanzinteressierte zum gemeinsamen 
- Improvisieren und Experimentieren.
-URL:https://www.luise-kultur.de/termine
-CATEGORIES:Tanz,Mitmachen
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
