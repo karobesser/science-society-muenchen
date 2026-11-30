@@ -28,69 +28,6 @@ TZNAME:CET
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20261129-german-design-graduates-finissage@rumstreunern.ics
-DTSTAMP:20261111T060229Z
-DTSTART;TZID=Europe/Berlin:20261129T100000
-DTEND;TZID=Europe/Berlin:20261129T180000
-SUMMARY:Make It Make Sense – letzter Ausstellungstag
-LOCATION:Die Neue Sammlung\, Pinakothek der Moderne\, Barer Straß
- e 40\, M
- ünchen
-DESCRIPTION:Rund 70 ausgewählte Abschlussarbeiten aus 28 deutsche
- n Hochsch
- ulen zeigen\, wie junge Gestalter*innen mit Materialien\, digita
- len Medien
-  und gesellschaftlichen Fragen umgehen. Heute letzte Gelegenheit
- \; regulä
- rer Museumsbesuch während der Öffnungszeiten\, kein gesonderter 
- Finissag
- e-Termin.
-URL:https://www.die-neue-sammlung.de/ausstellung/gdg-2026/
-CATEGORIES:Design,Kunst
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261129-ten-thousand-hours@rumstreunern.ics
-DTSTAMP:20261129T060137Z
-DTSTART;TZID=Europe/Berlin:20261129T180000
-DTEND;TZID=Europe/Berlin:20261129T190000
-SUMMARY:Ten Thousand Hours – zeitgenössischer Zirkus
-LOCATION:Grand Chapiteau\, Tollwood Winterfestival\, Theresienwie
- se\, Münc
- hen
-DESCRIPTION:Gravity & Other Myths aus Australien: acht Akrobat*in
- nen und Li
- ve-Percussion zeigen\, wie Vertrauen\, Übung und Zusammenarbeit 
- körperli
- che Höchstleistungen ermöglichen. Ab 38 €. Weitere Vorstellungen
-  25.
- –28.11. um 19:30\, 28.11. zusätzlich 16:30\, 29.11. um 18 Uhr.
-URL:https://www.tollwood.de/veranstaltungen/2026/ten-thousand-hou
- rs/
-CATEGORIES:Zirkus,Performance
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261129-pathos-goldclit@rumstreunern.ics
-DTSTAMP:20261129T060137Z
-DTSTART;TZID=Europe/Berlin:20261129T180000
-DTEND;TZID=Europe/Berlin:20261129T191500
-SUMMARY:Goldclit – Jane Bond und das umgekehrte Patriarchat
-LOCATION:PATHOS theater\, Dachauer Straße 110d\, München
-DESCRIPTION:Feministische Theatersatire von Klara Pfeiffer & Team
- : Eine Age
- ntin verteidigt ein Matriarchat. Der Rollentausch legt Machtverh
- ältnisse 
- und Absurditäten rund um Sexualität offen. Zweite Vorstellung 29
- .11. um 
- 18 Uhr. Tickets ab 10 € (Mindestpreis).
-URL:https://www.pathos.theater/veranstaltungen/2026/2026_11-12/11
- _28_Goldcl
- it.php
-CATEGORIES:Theater,Performance
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:20261202-triptych@rumstreunern.ics
 DTSTAMP:20261111T060229Z
 DTSTART;TZID=Europe/Berlin:20261202T193000
@@ -411,6 +348,20 @@ LOCATION:Filmmuseum\, St.-Jakobs-Platz 1\, München
 DESCRIPTION:Herzog präsentiert seinen neuen Spielfilm persönlich. Originalfassung. Am 20.12. um 17 Uhr zusätzlich Werkstattgespräch zu The Walk of Life.
 URL:https://www.muenchner-stadtmuseum.de/sammlungen/filmmuseum/filmreihen/werner-herzog-filmpreis-3-1
 CATEGORIES:Film
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-mad-in-finland@rumstreunern.ics
+DTSTAMP:20261130T055559Z
+DTSTART;TZID=Europe/Berlin:20261220T180000
+DTEND;TZID=Europe/Berlin:20261220T193000
+SUMMARY:MAD IN FINLAND – Zirkus und finnische Selbstironie
+LOCATION:Grand Chapiteau\, Tollwood\, Theresienwiese\, München
+DESCRIPTION:Acht finnische Artistinnen verbinden Luftakrobatik\, Live-Rock
+  und Humor zu einer ungewöhnlichen Satire über Heimat und Identität.
+  Weitere Vorstellungen 12.–19.12. laut Veranstalter. Ab 38 Euro.
+URL:https://www.tollwood.de/veranstaltungen/2026/mad-in-finland/
+CATEGORIES:Zirkus,Performance
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
