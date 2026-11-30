@@ -27,40 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20261129-silberschmieden-gross-klein-poing@ebe-raus-aus-dem-haus
-DTSTAMP:20261111T054846Z
-DTSTART;TZID=Europe/Berlin:20261129T093000
-DTEND;TZID=Europe/Berlin:20261129T173000
-SUMMARY:Silber- und Schmuckschmieden für Groß und Klein
-LOCATION:Grundschule an der Karl-Sittler-Straße\, Werkraum\, Rathausstraß
- e 3a\, Poing
-DESCRIPTION:Einmaliger Workshop für ein Erwachsenen-Kind-Paar ab 8 Jahren.
-  Eigenen Schmuck sägen\, hämmern und schmieden. Erwachsene 82 EUR\, Kind
-  30 EUR\, Material extra. Anmeldung VHS (W8339KE)\; Termin wurde auf 29.11
- . verschoben.
-URL:https://www.vhs-vaterstetten.de/programm/politik-wirtschaft-recht/kurs/
- Silber-Schmuckschmieden-fuer-Gross-mit-Klein/W8339KE
-CATEGORIES:Workshop,Familie
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261129-bad-aiblinger-christkindlmarkt@ebe-raus-aus-dem
- -haus
-DTSTAMP:20261115T181300Z
-DTSTART;TZID=Europe/Berlin:20261129T120000
-DTEND;TZID=Europe/Berlin:20261129T210000
-SUMMARY:Bad Aiblinger Christkindlmarkt
-LOCATION:Kurpark am Irlachweiher\, 83043 Bad Aibling
-DESCRIPTION:Einmalige Wunschaufnahme ausserhalb Landkreis Eb
- ersberg. Christkindlmarkt mit festlicher Beleuchtung am Irl
- achweiher\, Kunsthandwerk\, Essen und Familienprogramm. Zei
- ten laut verlinkter Veranstaltungsseite. Kein dauerhaftes S
- uchkriterium.
-URL:https://www.bad-aibling.de/event/bad-aiblinger-christkin
- dlmarkt
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:20261202-poing-kasperltheater-1530@ebe-raus-aus-dem-haus
 DTSTAMP:20261119T054641Z
 DTSTART;TZID=Europe/Berlin:20261202T153000
@@ -432,18 +398,6 @@ DESCRIPTION:Deutsch-französische Gypsy-Swing-Band. Schnupper-Tanzkurs 19
 URL:https://kultur-in-ebersberg.de/programm/swing-konzert-mit-den-swing-lyo
  ns/
 CATEGORIES:Musik,Tanz
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261129-perchten-dorf-2@ebe-raus-aus-dem-haus
-DTSTAMP:20261129T054531Z
-DTSTART;TZID=Europe/Berlin:20261129T160000
-SUMMARY:Kirchseeoner Perchtenlauf – Dorf und Dachsberg
-LOCATION:Ecke Wasserburger Straße / Talweg\, Kirchseeon
-DESCRIPTION:Regionaler Maskenbrauch. Laufweg auf der Gemeindeseite.
-URL:https://www.kirchseeon.de/veranstaltungen/perchtenlauf-kirchseeon-dorf-
- teil-2/
-CATEGORIES:Brauchtum,Familie
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
