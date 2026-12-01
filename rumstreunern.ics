@@ -364,4 +364,19 @@ URL:https://www.tollwood.de/veranstaltungen/2026/mad-in-finland/
 CATEGORIES:Zirkus,Performance
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:20261218-flare-festival@rumstreunern.ics
+DTSTAMP:20261201T060453Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20270104
+SUMMARY:FLARE Festival – Kunst in der Alten Paketposthalle
+LOCATION:Alte Paketposthalle am Pineapple Park\, München
+DESCRIPTION:Kuratiertes Festival für zeitgenössische Kunst mit Urban Art\,
+  Begegnungen mit Kunstschaffenden und einem Programm aus Performance\,
+  Theater und zeitgenössischem Zirkus. Tagesprogramm und Öffnungszeiten
+  beim Veranstalter prüfen.
+URL:https://www.flare-festival.de/
+CATEGORIES:Kunst,Festival,Performance
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
