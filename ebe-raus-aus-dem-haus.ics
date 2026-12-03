@@ -27,63 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20261202-poing-kasperltheater-1530@ebe-raus-aus-dem-haus
-DTSTAMP:20261119T054641Z
-DTSTART;TZID=Europe/Berlin:20261202T153000
-DTEND;TZID=Europe/Berlin:20261202T160000
-SUMMARY:Kasperltheater: Wer hat den Nikolaussack gestohlen?
-LOCATION:Café im Zentrum in der Mitte (ZiM)\, Max-Mannheimer-Bür
- gerhaus\, Poing
-DESCRIPTION:Familien-Kasperltheater des ZiM Familienzentrums Poi
- ng. Einmalige Vorstellung am 2. Dezember. Angaben laut offiziel
- lem Veranstaltungskalender der Gemeinde Poing.
-URL:https://www.poing.de/leben-freizeit/veranstaltungskalender/m
- onat/2026/12
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261202-poing-kasperltheater-1615@ebe-raus-aus-dem-haus
-DTSTAMP:20261119T054641Z
-DTSTART;TZID=Europe/Berlin:20261202T161500
-DTEND;TZID=Europe/Berlin:20261202T164500
-SUMMARY:Kasperltheater: Wer hat den Nikolaussack gestohlen?
-LOCATION:Café im Zentrum in der Mitte (ZiM)\, Max-Mannheimer-Bür
- gerhaus\, Poing
-DESCRIPTION:Familien-Kasperltheater des ZiM Familienzentrums Poi
- ng. Einmalige Vorstellung am 2. Dezember. Angaben laut offiziel
- lem Veranstaltungskalender der Gemeinde Poing.
-URL:https://www.poing.de/leben-freizeit/veranstaltungskalender/m
- onat/2026/12
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261202-perchten-hoehenberg@ebe-raus-aus-dem-haus
-DTSTAMP:20261111T054846Z
-DTSTART;TZID=Europe/Berlin:20261202T190000
-SUMMARY:Kirchseeoner Perchten – Höhenberg
-LOCATION:Anwesen Höherwirt\, Höhenberg bei Frauenneuharting
-DESCRIPTION:Traditioneller Perchtenlauf in einem kleinen Ort des Landkreise
- s. Geschnitzte Masken\, Glocken und Tänze als regionaler Winterbrauch.
-URL:https://maskeum.de/laufplan-perchten/
-CATEGORIES:Brauchtum,Familie
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261202-mittwochskino-cotton-queen@ebe-raus-aus-dem-haus
-DTSTAMP:20261111T054846Z
-DTSTART;TZID=Europe/Berlin:20261202T200000
-SUMMARY:Mittwochskino: Cotton Queen
-LOCATION:Altes Kino\, Eberhardstraße 3\, 85560 Ebersberg
-DESCRIPTION:Sudanesisches Weltkino von Suzannah Mirghani über ein Mädchen
- \, dessen Baumwolldorf vor einem Umbruch steht. OmU\, 93 Min. Abendkasse 7
- –10 EUR\; Einlass 19 Uhr\; Reservierung online.
-URL:https://kultur-in-ebersberg.de/programm/cotton-queen/
-STATUS:CONFIRMED
-DTEND;TZID=Europe/Berlin:20261202T213300
-LAST-MODIFIED:20261111T054846Z
-SEQUENCE:1
-END:VEVENT
-BEGIN:VEVENT
 UID:20261203-wasteland-rudi-baumann-friends@ebe-raus-aus-dem-haus
 DTSTAMP:20261109T054200Z
 DTSTART;TZID=Europe/Berlin:20261203T200000
@@ -370,20 +313,6 @@ DESCRIPTION:Offener Spieleabend für spielbegeisterte Jugendliche und
 URL:https://www.poing.de/leben-freizeit/veranstaltungskalender/monat/
  2026/12
 CATEGORIES:Jugend,Mitmachen
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261202-lesung-zitronenbitter-assling@ebe-raus-aus-dem-haus
-DTSTAMP:20261128T054434Z
-DTSTART;TZID=Europe/Berlin:20261202T190000
-SUMMARY:Lesung: Mit Zitronenduft an die Amalfiküste
-LOCATION:Gasthaus Hilscher\, Aßling
-DESCRIPTION:Marie Therese Binder liest aus ihrem Debütroman Zitronenbitter
- . Eintritt frei. Agenda 21-Arbeitskreis Kultur.
-URL:https://www.assling.de/veranstaltungen/veranstaltungen/veranstaltungska
- lender/veranstaltung/mit-zitronenduft-an-die-amalfikueste-lesung-mit-marie
- -therese-binder-490
-CATEGORIES:Literatur
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
