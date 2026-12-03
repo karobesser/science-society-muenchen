@@ -28,22 +28,17 @@ TZNAME:CET
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20261202-triptych@rumstreunern.ics
-DTSTAMP:20261111T060229Z
-DTSTART;TZID=Europe/Berlin:20261202T193000
-DTEND;TZID=Europe/Berlin:20261202T202500
-SUMMARY:Triptych – Deutschlandpremiere zeitgenössischer Tanz
-LOCATION:Grand Chapiteau\, Tollwood Winterfestival\, Theresienwie
- se\, Münc
+UID:20261203-triptych@rumstreunern.ics
+DTSTAMP:20261203T060349Z
+DTSTART;TZID=Europe/Berlin:20261203T193000
+DTEND;TZID=Europe/Berlin:20261203T202500
+SUMMARY:Triptych – zeitgenössischer Tanz
+LOCATION:Grand Chapiteau\, Tollwood Winterfestival\, Theresienwiese\, Münc
  hen
-DESCRIPTION:Lewis Major Projects verbindet in drei Teilen Tanz\, 
- Musik und 
- Licht zu einer poetischen Bühnenerfahrung. Preisgekrönte Produkt
- ion\, au
- ch ohne Tanzvorkenntnisse zugänglich. Ab 38 €. Weitere Termine 3
- .–5. 
- und 8.–9.12. um 19:30 sowie 6.12. um 18 Uhr.
-URL:https://www.tollwood.de/veranstaltungen/2026/triptych/
+DESCRIPTION:Drei choreografische Arbeiten von Lewis Major verbinden Bewegun
+ g und Licht. Ab 39 Euro. Weitere Vorstellungen am 4.–5. und 8.–9.12. u
+ m 19:30 sowie am 6.12. um 18 Uhr.
+URL:https://www.tollwood.de/en/veranstaltungen/2026/triptych/
 CATEGORIES:Tanz,Performance
 STATUS:CONFIRMED
 END:VEVENT
@@ -389,6 +384,21 @@ DESCRIPTION:Historische Stummfilmkomik trifft zeitgenössische Komposition.
  Ein ungewöhnlicher Kinoabend mit dem Ensemble der/gelbe/klang.
 URL:https://schwerereiter.de/
 CATEGORIES:Film,Performance,Musik
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-philophobia@rumstreunern.ics
+DTSTAMP:20261203T060349Z
+DTSTART;TZID=Europe/Berlin:20270102T190000
+DTEND;TZID=Europe/Berlin:20270102T212000
+SUMMARY:Philophobia – intergalaktisches Cruisen im dunklen Wald
+LOCATION:Münchner Volkstheater\, Bühne 2\, Tumblingerstraße 29\, Münche
+ n
+DESCRIPTION:Heiki Riipinen versammelt Aliens und andere Fantasiefiguren am 
+ Lagerfeuer. Ein experimenteller Theaterabend über Nähe und Bindungsangst
+  mit Sitzsäcken und Teppich. Auch am 21.12. um 19 Uhr.
+URL:https://www.muenchner-volkstheater.de/programm/schauspiel/philophobia
+CATEGORIES:Theater,Performance
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
