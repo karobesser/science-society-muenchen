@@ -27,18 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20261203-wasteland-rudi-baumann-friends@ebe-raus-aus-dem-haus
-DTSTAMP:20261109T054200Z
-DTSTART;TZID=Europe/Berlin:20261203T200000
-SUMMARY:Wasteland & Rudi Baumann + Friends
-LOCATION:Stadthalle Grafing\, Jahnstr. 13\, Grafing
-DESCRIPTION:Liveabend von Folk bis Rock mit Albumvorstellung von Wasteland.
-  Eintritt 15 EUR\, Abendkasse. Mehr Informationen: https://www.stadthalle-
- grafing.de/
-URL:https://www.stadthalle-grafing.de/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:20261204-bad-aiblinger-christkindlmarkt@ebe-raus-aus-dem-h
  aus
 DTSTAMP:20261115T181300Z
@@ -338,6 +326,58 @@ LOCATION:Osterseeon / Moos\, Kirchseeon
 DESCRIPTION:Traditioneller Maskenumzug im Ortsteil Moos.
 URL:https://www.kirchseeon.de/veranstaltungen/perchtenlauf-kirchseeon-moos/
 CATEGORIES:Brauchtum,Familie
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261208-blues-nextgen@ebe-raus-aus-dem-haus
+DTSTAMP:20261204T054525Z
+DTSTART;TZID=Europe/Berlin:20261208T160000
+DTEND;TZID=Europe/Berlin:20261208T180000
+SUMMARY:Blues spielt! nextGen – Jugend-Spieletreff
+LOCATION:Jugendzentrum Blues\, Am Erlberg 2\, Markt Schwaben
+DESCRIPTION:Neues Brett- und Kartenspielformat für 10- bis 18-Jährige. Ei
+ ntritt frei\, ohne Vorkenntnisse.
+URL:https://app.markt-schwaben.de/de/News/News?id=2996&item=article&view=pu
+ blish
+CATEGORIES:Jugend,Mitmachen
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-kinder-mitmach-konzert-poing@ebe-raus-aus-dem-haus
+DTSTAMP:20261204T054525Z
+DTSTART;TZID=Europe/Berlin:20261216T160000
+DTEND;TZID=Europe/Berlin:20261216T180000
+SUMMARY:Kinder-Mitmach-Konzert
+LOCATION:Café im ZiM\, Max-Mannheimer-Bürgerhaus\, Poing
+DESCRIPTION:Musik aus aller Welt mit Gesang und verschiedenen Instrumenten 
+ zum Mitsingen und Mitmachen.
+URL:https://www.poing.de/leben-freizeit/veranstaltungskalender/seite/3
+CATEGORIES:Familie,Musik
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-kneipenquiz-silvester-markt-schwaben@ebe-raus-aus-dem-haus
+DTSTAMP:20261204T054525Z
+DTSTART;TZID=Europe/Berlin:20261231T210000
+DTEND;TZID=Europe/Berlin:20261231T233000
+SUMMARY:Kneipenquiz – Silvester-Special
+LOCATION:Theater am Burgerfeld\, Münterstr. 5\, Markt Schwaben
+DESCRIPTION:Quiz in Viererteams. Einzeltickets 10 EUR\, Vierertisch 35 EUR.
+  Einlass 20 Uhr\, gemeinsamer Jahreswechsel.
+URL:https://www.theater-marktschwaben.de/kneipenquiz/
+CATEGORIES:Mitmachen,Kultur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261205-digitale-unabhaengigkeit-glonn@ebe-raus-aus-dem-haus
+DTSTAMP:20261204T054525Z
+DTSTART;TZID=Europe/Berlin:20261205T170000
+SUMMARY:Vortrag: Digitale Unabhängigkeit
+LOCATION:Steinbergers Marktblick\, Marktplatz 10\, Glonn
+DESCRIPTION:Öffentlich angekündigter Vortrag zur digitalen Unabhängigkei
+ t.
+URL:https://gemeindeglonn.de/events/monat/2026-12/
+CATEGORIES:Technik,Gesellschaft
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
