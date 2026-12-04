@@ -28,32 +28,6 @@ TZNAME:CET
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20261203-triptych@rumstreunern.ics
-DTSTAMP:20261203T060349Z
-DTSTART;TZID=Europe/Berlin:20261203T193000
-DTEND;TZID=Europe/Berlin:20261203T202500
-SUMMARY:Triptych – zeitgenössischer Tanz
-LOCATION:Grand Chapiteau\, Tollwood Winterfestival\, Theresienwiese\, Münc
- hen
-DESCRIPTION:Drei choreografische Arbeiten von Lewis Major verbinden Bewegun
- g und Licht. Ab 39 Euro. Weitere Vorstellungen am 4.–5. und 8.–9.12. u
- m 19:30 sowie am 6.12. um 18 Uhr.
-URL:https://www.tollwood.de/en/veranstaltungen/2026/triptych/
-CATEGORIES:Tanz,Performance
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261203-kunstpavillon-vbk@rumstreunern.ics
-DTSTAMP:20261122T060000Z
-DTSTART;TZID=Europe/Berlin:20261203T170000
-SUMMARY:Jahresausstellung 2026 VBK – Vernissage im Kunstpavillon
-LOCATION:Kunstpavillon im Alten Botanischen Garten\, München
-DESCRIPTION:Eröffnung der Jahresausstellung 2026 der Vereinigung Bildender Künstlerinnen und Künstler im Kunstpavillon. Zeitgenössische Kunst abseits der großen Museen entdecken. Ausstellung 4.–20. Dezember. Eintrittsdetails beim Veranstalter prüfen.
-URL:https://www.kunstpavillon.org/programm/
-CATEGORIES:Kunst,Ausstellung
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:20261204-kunstverein-jahresgaben@rumstreunern.ics
 DTSTAMP:20261127T060000Z
 DTSTART;TZID=Europe/Berlin:20261204T180000
@@ -399,6 +373,28 @@ DESCRIPTION:Heiki Riipinen versammelt Aliens und andere Fantasiefiguren am
   mit Sitzsäcken und Teppich. Auch am 21.12. um 19 Uhr.
 URL:https://www.muenchner-volkstheater.de/programm/schauspiel/philophobia
 CATEGORIES:Theater,Performance
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-bodies-that-refuse@rumstreunern.ics
+DTSTAMP:20261204T060000Z
+DTSTART;TZID=Europe/Berlin:20261219T210000
+SUMMARY:Bodies that refuse – Filmnacht über Körperbilder
+LOCATION:Habibi Kiosk\, Maximilianstraße 28\, München
+DESCRIPTION:Film und Gespräch über Körperbilder im Rahmen von Patriarchat verlernen! Eintritt frei.
+URL:https://www.muenchner-kammerspiele.de/simple/mk-forscht/1196-habibi-kiosk
+CATEGORIES:Film,Kunst
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261208-turntabletennis@rumstreunern.ics
+DTSTAMP:20261204T060000Z
+DTSTART;TZID=Europe/Berlin:20261208T180000
+SUMMARY:TurnTableTennis – Tischtennis und DJ-Kultur
+LOCATION:Import Export\, Schwere-Reiter-Straße 2h\, München
+DESCRIPTION:Tischtennis trifft Auflegen im Kreativquartier. Ein ungewöhnlicher gemeinschaftlicher Feierabend. Auch am 22.12. ab 18 Uhr.
+URL:https://import-export.cc/programm/
+CATEGORIES:Mitmachen,Musik
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
