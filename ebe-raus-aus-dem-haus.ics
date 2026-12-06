@@ -27,97 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20261204-bad-aiblinger-christkindlmarkt@ebe-raus-aus-dem-h
- aus
-DTSTAMP:20261115T181300Z
-DTSTART;TZID=Europe/Berlin:20261204T150000
-DTEND;TZID=Europe/Berlin:20261204T220000
-SUMMARY:Bad Aiblinger Christkindlmarkt
-LOCATION:Kurpark am Irlachweiher\, 83043 Bad Aibling
-DESCRIPTION:Einmalige Ausnahme ausserhalb des Landkreises Eber
- sberg. Christkindlmarkt mit Lichterzauber\, Kunsthandwerk und
-  Familienprogramm. Oeffnungszeiten laut Stadt Bad Aibling: Fr
- /Sa 15-22 Uhr\, So 13-22 Uhr. Details: https://www.rathaus-ba
- d-aibling.de/Wirtschaft-und-Wohnen/Wirtschaftsfoerderung/Vera
- nstaltungen
-URL:https://www.bad-aibling.de/event/bad-aiblinger-christkindl
- markt
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261204-antonia-stabinger-angenehm@ebe-raus-aus-dem-haus
-DTSTAMP:20261111T054846Z
-DTSTART;TZID=Europe/Berlin:20261204T200000
-SUMMARY:Antonia Stabinger: ANGENEHM
-LOCATION:Altes Kino\, Eberhardstraße 3\, 85560 Ebersberg
-DESCRIPTION:Satirisches Soloprogramm ANGENEHM. Vorverkauf 21–25 EUR\, Abe
- ndkasse 22–26 EUR\; Einlass 19 Uhr.
-URL:https://kultur-in-ebersberg.de/programm/antonia-stabinger/
-STATUS:CONFIRMED
-LAST-MODIFIED:20261111T054846Z
-SEQUENCE:1
-END:VEVENT
-BEGIN:VEVENT
-UID:20261205-kreatives-papierschopfen@ebe-raus-aus-dem-haus
-DTSTAMP:20261111T054846Z
-DTSTART;TZID=Europe/Berlin:20261205T140000
-SUMMARY:Kreatives Papierschöpfen – Warteliste
-LOCATION:Museum Wald und Umwelt\, Ludwigshöhe 2\, Ebersberg
-DESCRIPTION:Der Workshop ist laut Museum derzeit auf Warteliste. Papier mit
-  Gräsern und Blüten selbst gestalten. Für Erwachsene und Familien mit K
- indern ab 7 Jahren. Erwachsene 20 EUR\, Kinder 10 EUR inkl. Material. Wart
- eliste beim Museum anfragen.
-URL:https://www.museumwaldundumwelt.de/programm/aktuell
-STATUS:CONFIRMED
-DTEND;TZID=Europe/Berlin:20261205T180000
-LAST-MODIFIED:20261111T054846Z
-SEQUENCE:1
-END:VEVENT
-BEGIN:VEVENT
-UID:20261205-bad-aiblinger-christkindlmarkt@ebe-raus-aus-dem-h
- aus
-DTSTAMP:20261115T181300Z
-DTSTART;TZID=Europe/Berlin:20261205T150000
-DTEND;TZID=Europe/Berlin:20261205T220000
-SUMMARY:Bad Aiblinger Christkindlmarkt
-LOCATION:Kurpark am Irlachweiher\, 83043 Bad Aibling
-DESCRIPTION:Einmalige Ausnahme ausserhalb des Landkreises Eber
- sberg. Christkindlmarkt mit Lichterzauber\, Kunsthandwerk und
-  Familienprogramm. Oeffnungszeiten laut Stadt Bad Aibling: Fr
- /Sa 15-22 Uhr\, So 13-22 Uhr. Details: https://www.rathaus-ba
- d-aibling.de/Wirtschaft-und-Wohnen/Wirtschaftsfoerderung/Vera
- nstaltungen
-URL:https://www.bad-aibling.de/event/bad-aiblinger-christkindl
- markt
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261205-kleine-schritte-schauspiel@ebe-raus-aus-dem-haus
-DTSTAMP:20261111T054846Z
-DTSTART;TZID=Europe/Berlin:20261205T190000
-SUMMARY:Kleine Schritte – Schauspiel
-LOCATION:Meta Theater\, Osteranger 8\, 85665 Moosach bei Grafing
-DESCRIPTION:Schlosstheater Thurnau: Schauspiel über Parkinson\, Begegnung 
- und Hoffnung mit Claudia Kurrle und Wolfgang Krebs. Eintritt 15 EUR\; Spen
- den für die Parkinson-Initiative erbeten.
-URL:https://www.meta-theater.com/8020-kleine-schritte-schloss-theater-thurn
- au/
-STATUS:CONFIRMED
-LAST-MODIFIED:20261111T054846Z
-SEQUENCE:1
-END:VEVENT
-BEGIN:VEVENT
-UID:20261205-arnulf-rating-jahrespresseschau-2026@ebe-raus-aus-dem-haus
-DTSTAMP:20261109T054200Z
-DTSTART;TZID=Europe/Berlin:20261205T200000
-SUMMARY:Arnulf Rating – Jahrespresseschau 2026
-LOCATION:Stadthalle Grafing\, Jahnstr. 13\, Grafing
-DESCRIPTION:Politisches Kabarett zum Nachrichtenjahr 2026. Tickets ab 30 EU
- R. Mehr Informationen: https://www.stadthalle-grafing.de/
-URL:https://www.stadthalle-grafing.de/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:20261206-bad-aiblinger-christkindlmarkt@ebe-raus-aus-dem-h
  aus
 DTSTAMP:20261115T181300Z
@@ -291,19 +200,6 @@ URL:https://www.poing.de/leben-freizeit/veranstaltungskalender/detail/termin/kas
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:20261205-spieleabend-zim-poing@ebe-raus-aus-dem-haus
-DTSTAMP:20261124T054106Z
-DTSTART;TZID=Europe/Berlin:20261205T200000
-SUMMARY:Spieleabend im ZiM
-LOCATION:Café im ZiM\, Max-Mannheimer-Bürgerhaus\, Poing
-DESCRIPTION:Offener Spieleabend für spielbegeisterte Jugendliche und
- Erwachsene. Veranstalter: Familienzentrum ZiM.
-URL:https://www.poing.de/leben-freizeit/veranstaltungskalender/monat/
- 2026/12
-CATEGORIES:Jugend,Mitmachen
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:20261227-swing-lyons@ebe-raus-aus-dem-haus
 DTSTAMP:20261128T054434Z
 DTSTART;TZID=Europe/Berlin:20261227T200000
@@ -369,15 +265,68 @@ CATEGORIES:Mitmachen,Kultur
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:20261205-digitale-unabhaengigkeit-glonn@ebe-raus-aus-dem-haus
-DTSTAMP:20261204T054525Z
-DTSTART;TZID=Europe/Berlin:20261205T170000
-SUMMARY:Vortrag: Digitale Unabhängigkeit
-LOCATION:Steinbergers Marktblick\, Marktplatz 10\, Glonn
-DESCRIPTION:Öffentlich angekündigter Vortrag zur digitalen Unabhängigkei
- t.
-URL:https://gemeindeglonn.de/events/monat/2026-12/
-CATEGORIES:Technik,Gesellschaft
+UID:20261211-blues-winter-party@ebe-raus-aus-dem-haus
+DTSTAMP:20261206T054209Z
+DTSTART;TZID=Europe/Berlin:20261211T170000
+DTEND;TZID=Europe/Berlin:20261211T210000
+SUMMARY:Blues Winter-Party
+LOCATION:Jugendzentrum Blues\, Am Erlberg 2\, Markt Schwaben
+DESCRIPTION:Für Schülerinnen und Schüler von 9 bis 13 Jahren. Eintritt 3
+  EUR.
+URL:https://app.markt-schwaben.de/de/Veranstaltungen/Veranstaltung?id=4006&
+ item=eventDate&view=publish
+CATEGORIES:Jugend
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-raunachtsagen-glonn@ebe-raus-aus-dem-haus
+DTSTAMP:20261206T054209Z
+DTSTART;TZID=Europe/Berlin:20261220T173000
+DTEND;TZID=Europe/Berlin:20261220T190000
+SUMMARY:Raunachtsagen – bayerisches Live-Hörspiel
+LOCATION:Steinbergers Marktblick\, Glonn
+DESCRIPTION:Szenisches Hörspiel mit regionalen Sagen. Einlass 16 Uhr. Erwa
+ chsene 22 EUR\, Kinder bis 14 Jahre 12 EUR.
+URL:https://gemeindeglonn.de/event/marktblick-raunachtsagen-ein-bayerisches
+ -live-hoer-spiel/
+CATEGORIES:Kultur,Brauchtum
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-silvesterwandern-steinhoering@ebe-raus-aus-dem-haus
+DTSTAMP:20261206T054209Z
+DTSTART;TZID=Europe/Berlin:20261231T140000
+DTEND;TZID=Europe/Berlin:20261231T160000
+SUMMARY:Silvesterwandern
+LOCATION:Einrichtungsverbund Steinhöring
+DESCRIPTION:Wanderfreunde Steinhöring. Details beim Veranstalter erfragen.
+URL:https://www.gemeinde-steinhoering.de/termine-und-veranstaltungen.html?p
+ age=2
+CATEGORIES:Natur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-grosse-rauhnacht-kirchseeon@ebe-raus-aus-dem-haus
+DTSTAMP:20261206T054209Z
+DTSTART;TZID=Europe/Berlin:20270102T170000
+SUMMARY:Große Rauhnacht – Kirchseeoner Perchten
+LOCATION:Marktplatz Kirchseeon
+DESCRIPTION:Traditionelles Maskenbrauchtum des Perschtenbunds Soj.
+URL:https://www.kirchseeon.de/veranstaltungen/grosse-rauhnacht/
+CATEGORIES:Brauchtum
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-waldweihnacht@ebe-raus-aus-dem-haus
+DTSTAMP:20261206T054209Z
+DTSTART;TZID=Europe/Berlin:20261213T140000
+DTEND;TZID=Europe/Berlin:20261213T163000
+SUMMARY:Waldweihnacht
+LOCATION:Museum Wald und Umwelt\, Ludwigshöhe 2\, Ebersberg
+DESCRIPTION:Winterliche Naturerkundung und Basteln für Familien mit Kinder
+ n ab 6 Jahren. Erwachsene 13 EUR\, Kinder 8 EUR. Anmeldung beim Museum.
+URL:https://www.museumwaldundumwelt.de/programm/aktuell
+CATEGORIES:Natur,Familie
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
