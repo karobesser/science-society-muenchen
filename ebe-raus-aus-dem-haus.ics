@@ -27,62 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20261206-bad-aiblinger-christkindlmarkt@ebe-raus-aus-dem-h
- aus
-DTSTAMP:20261115T181300Z
-DTSTART;TZID=Europe/Berlin:20261206T130000
-DTEND;TZID=Europe/Berlin:20261206T220000
-SUMMARY:Bad Aiblinger Christkindlmarkt
-LOCATION:Kurpark am Irlachweiher\, 83043 Bad Aibling
-DESCRIPTION:Einmalige Ausnahme ausserhalb des Landkreises Eber
- sberg. Christkindlmarkt mit Lichterzauber\, Kunsthandwerk und
-  Familienprogramm. Oeffnungszeiten laut Stadt Bad Aibling: Fr
- /Sa 15-22 Uhr\, So 13-22 Uhr. Details: https://www.rathaus-ba
- d-aibling.de/Wirtschaft-und-Wohnen/Wirtschaftsfoerderung/Vera
- nstaltungen
-URL:https://www.bad-aibling.de/event/bad-aiblinger-christkindl
- markt
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261206-jetzt-kunstverein-finissage@ebe-raus-aus-dem-haus
-DTSTAMP:20261111T054846Z
-DTSTART;TZID=Europe/Berlin:20261206T150000
-SUMMARY:JETZT – Finissage der Mitgliederausstellung
-LOCATION:Galerie Alte Brennerei\, Im Klosterbauhof 6\, Ebersberg
-DESCRIPTION:Zeitgenössische Werke zum Thema Gegenwart und Wahrnehmung. Abs
- chluss der Ausstellung (6.11.–6.12.) mit Preisverleihung um 17 Uhr.
-URL:https://www.kunstvereinebersberg.de/mitgliederausstellung-2026/
-CATEGORIES:Kunst
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261206-feliz-navidad-andalusische-weihnacht-flamenco@ebe-raus-aus-dem
- -haus
-DTSTAMP:20261109T054200Z
-DTSTART;TZID=Europe/Berlin:20261206T180000
-SUMMARY:Feliz Navidad – Andalusische Weihnacht & Flamenco
-LOCATION:Stadthalle Grafing\, Jahnstr. 13\, Grafing
-DESCRIPTION:Flamenco\, Villancicos\, Gitarre\, Cello\, Gesang und Tanz. Tic
- kets ab 23 EUR. Mehr Informationen: https://www.stadthalle-grafing.de/
-URL:https://www.stadthalle-grafing.de/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261206-swinging-sunday-swing-tanzen@ebe-raus-aus-dem-haus
-DTSTAMP:20261111T054846Z
-DTSTART;TZID=Europe/Berlin:20261206T180000
-SUMMARY:Swinging Sunday – Swing tanzen
-LOCATION:Altes Kino\, Eberhardstraße 3\, Ebersberg
-DESCRIPTION:Offener Social Dance mit Swingmusik für Anfänger und Fortgesc
- hrittene\, auch zum Zuschauen. Eintritt frei.
-URL:https://kultur-in-ebersberg.de/programm/swinging-sunday-15/
-STATUS:CONFIRMED
-DTEND;TZID=Europe/Berlin:20261206T210000
-LAST-MODIFIED:20261111T054846Z
-SEQUENCE:1
-END:VEVENT
-BEGIN:VEVENT
 UID:20261209-mittwochskino-der-frosch-und-das-wasser@ebe-raus-aus-dem-haus
 DTSTAMP:20261111T054846Z
 DTSTART;TZID=Europe/Berlin:20261209T200000
@@ -327,6 +271,56 @@ DESCRIPTION:Winterliche Naturerkundung und Basteln für Familien mit Kinder
  n ab 6 Jahren. Erwachsene 13 EUR\, Kinder 8 EUR. Anmeldung beim Museum.
 URL:https://www.museumwaldundumwelt.de/programm/aktuell
 CATEGORIES:Natur,Familie
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261209-winter-vibes@ebe-raus-aus-dem-haus
+DTSTAMP:20261207T054200Z
+DTSTART;TZID=Europe/Berlin:20261209T190000
+SUMMARY:Vernissage: Winter Vibes
+LOCATION:Rathaus Foyer\, Schlossplatz 2\, Markt Schwaben
+DESCRIPTION:Regionale Kunst mit Künstlergesprächen und Live-Musik der Mus
+ ik Micks.
+URL:https://app.markt-schwaben.de/de/Veranstaltungen/Veranstaltung?id=4426&
+ item=eventDate&view=publish
+CATEGORIES:Kunst
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-duftkerzen-glonn@ebe-raus-aus-dem-haus
+DTSTAMP:20261207T054200Z
+DTSTART;TZID=Europe/Berlin:20261211T190000
+SUMMARY:Duftkerzen-Workshop
+LOCATION:Refugium empl.friseure\, Glonn
+DESCRIPTION:Kreatives Gestalten von Duftkerzen. Kosten und Anmeldung beim V
+ eranstalter erfragen.
+URL:https://gemeindeglonn.de/event/duftkerzen-workshop-im-refugium-empl-fri
+ seure-glonn/
+CATEGORIES:Workshop
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-duftkerzen-glonn@ebe-raus-aus-dem-haus
+DTSTAMP:20261207T054200Z
+DTSTART;TZID=Europe/Berlin:20261212T160000
+SUMMARY:Duftkerzen-Workshop
+LOCATION:Refugium empl.friseure\, Glonn
+DESCRIPTION:Kreatives Gestalten von Duftkerzen. Kosten und Anmeldung beim V
+ eranstalter erfragen.
+URL:https://gemeindeglonn.de/event/duftkerzen-workshop-im-refugium-empl-fri
+ seure-glonn-2/
+CATEGORIES:Workshop
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-perchten-nord@ebe-raus-aus-dem-haus
+DTSTAMP:20261207T054200Z
+DTSTART;TZID=Europe/Berlin:20261212T153000
+SUMMARY:Perchtenlauf – Kirchseeon Nord
+LOCATION:Waldfriedhof\, Kirchseeon
+DESCRIPTION:Traditioneller Maskenumzug durch den nördlichen Ortsteil.
+URL:https://www.kirchseeon.de/veranstaltungen/perchtenlauf-kirchseeon-nord/
+CATEGORIES:Brauchtum
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
