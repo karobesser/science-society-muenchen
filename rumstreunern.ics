@@ -28,21 +28,6 @@ TZNAME:CET
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20261204-munich-open-film-festival@rumstreunern.ics
-DTSTAMP:20261129T060137Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261207
-SUMMARY:Munich Open Film Festival – unabhängiges Kino
-LOCATION:Neues Rottmann und KiM Kino im Einstein\, München
-DESCRIPTION:Erste Ausgabe des unabhängigen Filmfestivals mit internationalen
-  Kurz- und Langfilmen sowie Gesprächen über KI und unabhängiges Kino.
-  Eröffnung am Freitag im Neuen Rottmann\, Samstag und Sonntag im KiM.
-  Ab 18 Jahren. Tagesprogramm und Tickets auf der Festivalwebsite.
-URL:https://munichfilmfestival.com/
-CATEGORIES:Film,Festival
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:20261208-pathos-salon-afterglow6@rumstreunern.ics
 DTSTAMP:20261111T060229Z
 DTSTART;TZID=Europe/Berlin:20261208T190000
@@ -385,6 +370,20 @@ DESCRIPTION:Leonie Böhm inszeniert den Roman von Lucas Rijneveld im
   anschließend Publikumsgespräch. Englische Übertitel.
 URL:https://www.muenchner-kammerspiele.de/de/programm/
 CATEGORIES:Theater,Performance
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-play-auerbach@rumstreunern.ics
+DTSTAMP:20261207T060325Z
+DTSTART;TZID=Europe/Berlin:20270106T200000
+DTEND;TZID=Europe/Berlin:20270106T221500
+SUMMARY:Play Auerbach! – Münchner Erinnerungsrevue
+LOCATION:Münchner Kammerspiele\, Schauspielhaus\, München
+DESCRIPTION:Avishai Milstein erinnert an Philipp Auerbach. Inszenierung
+ von Sandra Strunz\, ausgezeichnet als Stück des Jahres. Einführung
+ um 19:30 Uhr. Englische Übertitel. Auch am 23.12.
+URL:https://www.muenchner-kammerspiele.de/de/programm/
+CATEGORIES:Theater
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
