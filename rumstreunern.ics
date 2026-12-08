@@ -386,4 +386,19 @@ URL:https://www.muenchner-kammerspiele.de/de/programm/
 CATEGORIES:Theater
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:20270107-not-your-female-figure@rumstreunern.ics
+DTSTAMP:20261208T055538Z
+DTSTART;TZID=Europe/Berlin:20270107T190000
+DTEND;TZID=Europe/Berlin:20270107T210000
+SUMMARY:Not Your Female Figure – feministische Performance
+LOCATION:Habibi Kiosk\, Maximilianstraße 28\, München
+DESCRIPTION:Milena Wojhan und Luisa Fernanda Alfonso hinterfragen den
+  objektifizierenden Blick auf weiblich gelesene Körper mit Tanz\,
+  Spiegeln und Popmusik. Eintritt frei.
+URL:https://www.muenchner-kammerspiele.de/en/programm/54824-not-your-
+ female-figure
+CATEGORIES:Performance,Tanz,Kunst
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
