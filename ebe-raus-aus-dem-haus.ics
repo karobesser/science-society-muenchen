@@ -169,20 +169,6 @@ CATEGORIES:Brauchtum,Familie
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:20261208-blues-nextgen@ebe-raus-aus-dem-haus
-DTSTAMP:20261204T054525Z
-DTSTART;TZID=Europe/Berlin:20261208T160000
-DTEND;TZID=Europe/Berlin:20261208T180000
-SUMMARY:Blues spielt! nextGen – Jugend-Spieletreff
-LOCATION:Jugendzentrum Blues\, Am Erlberg 2\, Markt Schwaben
-DESCRIPTION:Neues Brett- und Kartenspielformat für 10- bis 18-Jährige. Ei
- ntritt frei\, ohne Vorkenntnisse.
-URL:https://app.markt-schwaben.de/de/News/News?id=2996&item=article&view=pu
- blish
-CATEGORIES:Jugend,Mitmachen
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:20261216-kinder-mitmach-konzert-poing@ebe-raus-aus-dem-haus
 DTSTAMP:20261204T054525Z
 DTSTART;TZID=Europe/Berlin:20261216T160000
@@ -321,6 +307,41 @@ LOCATION:Waldfriedhof\, Kirchseeon
 DESCRIPTION:Traditioneller Maskenumzug durch den nördlichen Ortsteil.
 URL:https://www.kirchseeon.de/veranstaltungen/perchtenlauf-kirchseeon-nord/
 CATEGORIES:Brauchtum
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-jugend-bewegt@ebe-raus-aus-dem-haus
+DTSTAMP:20261209T054500Z
+DTSTART;TZID=Europe/Berlin:20261216T180000
+DTEND;TZID=Europe/Berlin:20261216T190000
+SUMMARY:Jugend bewegt – Treffen im Jugendzentrum
+LOCATION:Jugendzentrum Blues\, Markt Schwaben
+DESCRIPTION:Jugendliche können eigene Ideen für die Gemeinde einbringen.
+URL:https://www.markt-schwaben.de/veranstaltung
+CATEGORIES:Jugend,Mitmachen
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-winterstubn@ebe-raus-aus-dem-haus
+DTSTAMP:20261209T054500Z
+DTSTART;TZID=Europe/Berlin:20261219T150000
+DTEND;TZID=Europe/Berlin:20261219T180000
+SUMMARY:Winterstubn in der Trödlerei
+LOCATION:Trödlerei\, Färbergasse 23\, Markt Schwaben
+DESCRIPTION:Fotokunst und Märchen bei Kaffee und Kuchen.
+URL:https://www.markt-schwaben.de/veranstaltung
+CATEGORIES:Kunst,Kultur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-pam-pam-ida@ebe-raus-aus-dem-haus
+DTSTAMP:20261209T054500Z
+DTSTART;TZID=Europe/Berlin:20270108T200000
+SUMMARY:Pam Pam Ida und das Silberfischorchester
+LOCATION:Alter Speicher\, Ebersberg
+DESCRIPTION:Konzert: Nehmts mi mit. Tickets beim Veranstalter.
+URL:https://kultur-in-ebersberg.de/
+CATEGORIES:Musik
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
