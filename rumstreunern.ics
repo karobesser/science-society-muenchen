@@ -28,49 +28,6 @@ TZNAME:CET
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20261208-pathos-salon-afterglow6@rumstreunern.ics
-DTSTAMP:20261111T060229Z
-DTSTART;TZID=Europe/Berlin:20261208T190000
-DTEND;TZID=Europe/Berlin:20261208T210000
-SUMMARY:Salon Afterglow #06 – Blühender Abschied
-LOCATION:Die Pförtner*in\, Dachauer Straße 110a\, München
-DESCRIPTION:Ein kleiner künstlerischer Salon für FLINTA*-Personen
-  über A
- bschiede\, Übergänge und das\, was bleibt. Texte\, Austausch und
-  perform
- ative Impulse von Team Beige. Eintritt frei\, Anmeldung an vermi
- ttlung@pat
- hos.theater erbeten.
-URL:https://www.pathos.theater/veranstaltungen/2026/2026_05-06/06
- _25_Salon_
- Afterglow.php
-CATEGORIES:Literatur,Performance,Mitmachen
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261208-floris-muenchen@rumstreunern.ics
-DTSTAMP:20261123T060300Z
-DTSTART;TZID=Europe/Berlin:20261208T183000
-DTEND;TZID=Europe/Berlin:20261208T193000
-SUMMARY:Floris München – dialogischer Stadtspaziergang zu Sauhund
-LOCATION:Sendlinger-Tor-Platz 5\, München
-DESCRIPTION:Ein dialogischer Spaziergang durch München im Umfeld der Theaterproduktion Sauhund über queeres Leben und Aufbruch in den 1980er-Jahren. Treffpunkt Sendlinger-Tor-Platz 5. Tickets und Details über den offiziellen Spielplan der Münchner Kammerspiele.
-URL:https://www.muenchner-kammerspiele.de/de/programm/
-CATEGORIES:Stadtentdeckung,Theater,Queere Kultur
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261208-catarina-volkstheater@rumstreunern.ics
-DTSTAMP:20261124T055624Z
-DTSTART;TZID=Europe/Berlin:20261208T193000
-SUMMARY:Catarina oder Von der Schönheit\, Faschisten zu töten
-LOCATION:Münchner Volkstheater\, Tumblingerstraße 29\, München
-DESCRIPTION:Tiago Rodrigues untersucht anhand eines familiären Rituals den Umgang mit Rechtsextremismus und die Grenzen politischer Gewalt. Regie Christian Stückl.
-URL:https://www.muenchner-volkstheater.de/programm/spielplan
-CATEGORIES:Theater
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:20261209-import-export-weihnachtsbazar@rumstreunern.ics
 DTSTAMP:20261111T060229Z
 DTSTART;TZID=Europe/Berlin:20261209T160000
@@ -336,17 +293,6 @@ CATEGORIES:Film,Kunst
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:20261208-turntabletennis@rumstreunern.ics
-DTSTAMP:20261204T060000Z
-DTSTART;TZID=Europe/Berlin:20261208T180000
-SUMMARY:TurnTableTennis – Tischtennis und DJ-Kultur
-LOCATION:Import Export\, Schwere-Reiter-Straße 2h\, München
-DESCRIPTION:Tischtennis trifft Auflegen im Kreativquartier. Ein ungewöhnlicher gemeinschaftlicher Feierabend. Auch am 22.12. ab 18 Uhr.
-URL:https://import-export.cc/programm/
-CATEGORIES:Mitmachen,Musik
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:20270104-metropol-fuenfter-schritt@rumstreunern.ics
 DTSTAMP:20261205T055523Z
 DTSTART;TZID=Europe/Berlin:20270104T193000
@@ -399,6 +345,31 @@ DESCRIPTION:Milena Wojhan und Luisa Fernanda Alfonso hinterfragen den
 URL:https://www.muenchner-kammerspiele.de/en/programm/54824-not-your-
  female-figure
 CATEGORIES:Performance,Tanz,Kunst
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-turntabletennis@rumstreunern.ics
+DTSTAMP:20261209T060311Z
+DTSTART;TZID=Europe/Berlin:20261222T180000
+SUMMARY:TurnTableTennis – Tischtennis und Open Decks
+LOCATION:Import Export\, München
+DESCRIPTION:Offene DJ-Session mit Vinyl oder CDJs und Tischtennis. Auch fü
+ r Einsteiger*innen\; eigene Musik mitbringen.
+URL:https://import-export.cc/event/turntabletennis-95/
+CATEGORIES:Mitmachen,Musik
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-wachse-oder-weiche@rumstreunern.ics
+DTSTAMP:20261209T060311Z
+DTSTART;TZID=Europe/Berlin:20270108T200000
+DTEND;TZID=Europe/Berlin:20270108T223000
+SUMMARY:Wachse oder weiche – Theater trifft Kabarett
+LOCATION:Münchner Kammerspiele\, Schauspielhaus\, München
+DESCRIPTION:Maximilian Schafroth verbindet Theater\, Kabarett und Musik zu 
+ einem Abend über die Faszination des Wachstums. Englische Übertitel.
+URL:https://www.muenchner-kammerspiele.de/de/programm/
+CATEGORIES:Theater,Kabarett
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
