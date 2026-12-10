@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20261209-mittwochskino-der-frosch-und-das-wasser@ebe-raus-aus-dem-haus
-DTSTAMP:20261111T054846Z
-DTSTART;TZID=Europe/Berlin:20261209T200000
-SUMMARY:Mittwochskino: Der Frosch und das Wasser
-LOCATION:Altes Kino\, Eberhardstraße 3\, 85560 Ebersberg
-DESCRIPTION:Poetisches Roadmovie von Thomas Stuber über eine ungewöhnlich
- e Begegnung und eine Reise bis nach Japan. 113 Min. Abendkasse 7–10 EUR\
- ; Einlass 19 Uhr\; Reservierung online.
-URL:https://kultur-in-ebersberg.de/programm/der-frosch-und-das-wasser/
-STATUS:CONFIRMED
-DTEND;TZID=Europe/Berlin:20261209T215300
-LAST-MODIFIED:20261111T054846Z
-SEQUENCE:1
-END:VEVENT
-BEGIN:VEVENT
 UID:20261211-bad-aiblinger-christkindlmarkt@ebe-raus-aus-dem-h
  aus
 DTSTAMP:20261115T181300Z
@@ -260,19 +245,6 @@ CATEGORIES:Natur,Familie
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:20261209-winter-vibes@ebe-raus-aus-dem-haus
-DTSTAMP:20261207T054200Z
-DTSTART;TZID=Europe/Berlin:20261209T190000
-SUMMARY:Vernissage: Winter Vibes
-LOCATION:Rathaus Foyer\, Schlossplatz 2\, Markt Schwaben
-DESCRIPTION:Regionale Kunst mit Künstlergesprächen und Live-Musik der Mus
- ik Micks.
-URL:https://app.markt-schwaben.de/de/Veranstaltungen/Veranstaltung?id=4426&
- item=eventDate&view=publish
-CATEGORIES:Kunst
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:20261211-duftkerzen-glonn@ebe-raus-aus-dem-haus
 DTSTAMP:20261207T054200Z
 DTSTART;TZID=Europe/Berlin:20261211T190000
@@ -342,6 +314,17 @@ LOCATION:Alter Speicher\, Ebersberg
 DESCRIPTION:Konzert: Nehmts mi mit. Tickets beim Veranstalter.
 URL:https://kultur-in-ebersberg.de/
 CATEGORIES:Musik
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270109-abdelkarim@ebe-raus-aus-dem-haus
+DTSTAMP:20261210T054500Z
+DTSTART;TZID=Europe/Berlin:20270109T200000
+SUMMARY:Abdelkarim – Plan Z
+LOCATION:Altes Kino\, Ebersberg
+DESCRIPTION:Comedy und Kabarett. Einlass 19 Uhr. VVK 25–29 EUR.
+URL:https://kultur-in-ebersberg.de/programm/abdelkarim/
+CATEGORIES:Comedy
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
