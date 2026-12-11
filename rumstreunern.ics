@@ -28,51 +28,19 @@ TZNAME:CET
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20261210-habibi-toxic-technocultures@rumstreunern.ics
-DTSTAMP:20261111T060229Z
-DTSTART;TZID=Europe/Berlin:20261210T190000
-DTEND;TZID=Europe/Berlin:20261210T210500
-SUMMARY:Toxic (Techno)cultures – Vernissage und Listening Session
-LOCATION:Habibi Kiosk\, Maximilianstraße 28\, München
-DESCRIPTION:19 Uhr Ausstellungseröffnung zu digitalen Körperbilde
- rn\, Mac
- ht und Gegenstrategien. Um 20 Uhr folgt Luïza Luz mit einer engl
- ischsprac
- higen Listening Session und Buchvorstellung (65 Min.). Kostenfre
- i. Ausstel
- lung bis 29.1.2027.
-URL:https://www.muenchner-kammerspiele.de/de/programm/54862-toxic
- -techno-cu
- ltures
-CATEGORIES:Kunst,Performance,Medien
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261210-pathos-wg-gesucht@rumstreunern.ics
+UID:20261211-pathos-wg-gesucht@rumstreunern.ics
 DTSTAMP:20261113T060340Z
-DTSTART;TZID=Europe/Berlin:20261210T200000
-DTEND;TZID=Europe/Berlin:20261210T211500
+DTSTART;TZID=Europe/Berlin:20261211T200000
+DTEND;TZID=Europe/Berlin:20261211T211500
 SUMMARY:WG GESUCHT! – performatives Wohnlabor
 LOCATION:PATHOS theater\, Dachauer Straße 110d\, München
 DESCRIPTION:Das Young PATHOS Kollektiv verwandelt eine WG in ein 
  Bühnenlabor über Wohnungsnot\, Zusammenleben und soziale Regeln. 
- Weitere Vorstellungen 11.–13.12. jeweils 20 Uhr. Ca. 75 Minuten\,
+ Weitere Vorstellungen 12.–13.12. jeweils 20 Uhr. Ca. 75 Minuten\,
   Tickets ab 10 Euro.
 URL:https://www.pathos.theater/veranstaltungen/2026/2026_11-12/12
  _10_WG_gesucht.php
 CATEGORIES:Theater,Performance
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261210-luise-just-write@rumstreunern.ics
-DTSTAMP:20261120T055500Z
-DTSTART;TZID=Europe/Berlin:20261210T190000
-DTEND;TZID=Europe/Berlin:20261210T210000
-SUMMARY:Just Write! – offener Schreibjam
-LOCATION:LUISE\, Ruppertstraße 5\, 80337 München
-DESCRIPTION:Kreative Schreibwerkstatt mit kurzen Impulsen\, spontanen Texten und Austausch in einer Münchner Schreibcommunity. Ohne Leistungsdruck und ohne Vorkenntnisse. Kostenlos\; keine Anmeldung nötig. Für schreibfreudige Erwachsene.
-URL:https://www.luise-kultur.de/justwrite
-CATEGORIES:Literatur,Workshop,Mitmachen
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -367,6 +335,18 @@ DESCRIPTION:Eine choreografische Versuchsanordnung nach Valeska Gert.
   Einführung um 19:30 Uhr.
 URL:https://www.muenchner-kammerspiele.de/de/programm/
 CATEGORIES:Tanz,Performance,Theater
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270110-saraceno-verwobene-welten@rumstreunern.ics
+DTSTAMP:20261211T060405Z
+DTSTART;TZID=Europe/Berlin:20270110T150000
+SUMMARY:Verwobene Welten – Ausstellungsführung zu Tomás Saraceno
+LOCATION:Haus der Kunst\, Prinzregentenstraße 1\, München
+DESCRIPTION:Geführter Rundgang durch die Ausstellung von Tomás Saraceno.
+ Eine zweite Führung beginnt um 16:30 Uhr.
+URL:https://www.hausderkunst.de/kalender/p5?from=2027-01-09
+CATEGORIES:Kunst,Führung
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
