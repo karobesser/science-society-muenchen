@@ -28,43 +28,19 @@ TZNAME:CET
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20261211-pathos-wg-gesucht@rumstreunern.ics
-DTSTAMP:20261113T060340Z
-DTSTART;TZID=Europe/Berlin:20261211T200000
-DTEND;TZID=Europe/Berlin:20261211T211500
+UID:20261212-pathos-wg-gesucht@rumstreunern.ics
+DTSTAMP:20261212T060317Z
+DTSTART;TZID=Europe/Berlin:20261212T200000
+DTEND;TZID=Europe/Berlin:20261212T211500
 SUMMARY:WG GESUCHT! – performatives Wohnlabor
 LOCATION:PATHOS theater\, Dachauer Straße 110d\, München
 DESCRIPTION:Das Young PATHOS Kollektiv verwandelt eine WG in ein 
  Bühnenlabor über Wohnungsnot\, Zusammenleben und soziale Regeln. 
- Weitere Vorstellungen 12.–13.12. jeweils 20 Uhr. Ca. 75 Minuten\,
+ Weitere Vorstellung 13.12. jeweils 20 Uhr. Ca. 75 Minuten\,
   Tickets ab 10 Euro.
 URL:https://www.pathos.theater/veranstaltungen/2026/2026_11-12/12
  _10_WG_gesucht.php
 CATEGORIES:Theater,Performance
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261211-luise-kunstbegegnungen@rumstreunern.ics
-DTSTAMP:20261117T055600Z
-DTSTART;TZID=Europe/Berlin:20261211T163000
-DTEND;TZID=Europe/Berlin:20261211T190000
-SUMMARY:Kunst·begegnungen – offenes Atelier in der LUISE
-LOCATION:LUISE werkt\, Ruppertstraße 5\, 80337 München
-DESCRIPTION:Offene inklusive Kunstwerkstatt zum Zeichnen\, Malen und kreativen Experimentieren. Materialien vorhanden\, keine Vorkenntnisse oder Anmeldung nötig\, kostenlos. Raum 2. Ein entspannter Ort zum Selbermachen und Austausch.
-URL:https://www.luise-kultur.de/termine/kunstundbegegnung/11-12-26
-CATEGORIES:Kunst,Mitmachen,Workshop
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261211-campus-truecrime-dj@rumstreunern.ics
-DTSTAMP:20261119T060000Z
-DTSTART;TZID=Europe/Berlin:20261211T160000
-DTEND;TZID=Europe/Berlin:20261211T190000
-SUMMARY:Campus The truest True Crime – Wut an den DJ-Decks
-LOCATION:Habibi Kiosk\, München
-DESCRIPTION:Kostenfreier FLINTA*-Workshop mit Kim_Twiddle: DJ-Technik ausprobieren und Wut kreativ in Musik verwandeln. Anmeldung unter mitmachen@kammerspiele.de. Anschließend Abendessen und Theaterbesuch.
-URL:https://www.muenchner-kammerspiele.de/de/programm/54962-campus-the-truest-true-crime
-CATEGORIES:Workshop,Performance,FLINTA
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -347,6 +323,20 @@ DESCRIPTION:Geführter Rundgang durch die Ausstellung von Tomás Saraceno.
  Eine zweite Führung beginnt um 16:30 Uhr.
 URL:https://www.hausderkunst.de/kalender/p5?from=2027-01-09
 CATEGORIES:Kunst,Führung
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270111-imaginarium-feierabend@rumstreunern.ics
+DTSTAMP:20261212T060317Z
+DTSTART;TZID=Europe/Berlin:20270111T180000
+SUMMARY:IMAGINARIUM – Feierabendführung hinter die Kulissen
+LOCATION:Literaturhaus München\, Salvatorplatz 1\, München
+DESCRIPTION:Magdalena Kolar erschließt die handgefertigten Bühnenwelten
+ des Prager Kollektivs um Matěj Forman und die Kunst des Puppenspiels.
+ Weitere Führungen am 15. und 21.12. jeweils 18 Uhr. Ab 14 Jahren.
+URL:https://www.literaturhaus-muenchen.de/ausstellungen/
+ begleitprogramm-fuehrungen/
+CATEGORIES:Kunst,Design,Führung
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
