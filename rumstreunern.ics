@@ -28,76 +28,6 @@ TZNAME:CET
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20261212-pathos-wg-gesucht@rumstreunern.ics
-DTSTAMP:20261212T060317Z
-DTSTART;TZID=Europe/Berlin:20261212T200000
-DTEND;TZID=Europe/Berlin:20261212T211500
-SUMMARY:WG GESUCHT! – performatives Wohnlabor
-LOCATION:PATHOS theater\, Dachauer Straße 110d\, München
-DESCRIPTION:Das Young PATHOS Kollektiv verwandelt eine WG in ein 
- Bühnenlabor über Wohnungsnot\, Zusammenleben und soziale Regeln. 
- Weitere Vorstellung 13.12. jeweils 20 Uhr. Ca. 75 Minuten\,
-  Tickets ab 10 Euro.
-URL:https://www.pathos.theater/veranstaltungen/2026/2026_11-12/12
- _10_WG_gesucht.php
-CATEGORIES:Theater,Performance
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261212-is-that-all-there-is@rumstreunern.ics
-DTSTAMP:20261113T060340Z
-DTSTART;TZID=Europe/Berlin:20261212T180000
-DTEND;TZID=Europe/Berlin:20261212T190000
-SUMMARY:IS THAT ALL THERE IS – Tanz und SoundSisters Morocco
-LOCATION:schwere reiter\, Dachauer Straße 114a\, München
-DESCRIPTION:Tabea Martin und das Frauen-DJ-Kollektiv SoundSisters
-  Morocco erforschen Einsamkeit\, Nähe und Freiheit in einem sprac
- hlosen Tanztheaterstück. Weitere Vorstellung am 13.12. um 18 Uhr.
-  Ca. 60 Minuten\, Tickets ab 10 Euro.
-URL:https://www.pathos.theater/veranstaltungen/2026/2026_11-12/12
- _12_IS_THAT_ALL_THERE_IS.php
-CATEGORIES:Tanz,Performance,Musik
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261212-campus-truecrime-rage@rumstreunern.ics
-DTSTAMP:20261119T060000Z
-DTSTART;TZID=Europe/Berlin:20261212T110000
-DTEND;TZID=Europe/Berlin:20261212T170000
-SUMMARY:Campus The truest True Crime – Embodied Rage
-LOCATION:Münchner Kammerspiele\, Bühnenpforte\, München
-DESCRIPTION:Kostenfreier FLINTA*-Workshop mit Birte Opitz: Körper- und Stimmarbeit\, Tanz und feministische Selbstbehauptung. Anmeldung unter mitmachen@kammerspiele.de.
-URL:https://www.muenchner-kammerspiele.de/de/programm/54962-campus-the-truest-true-crime
-CATEGORIES:Workshop,Performance,FLINTA
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261212-luise-linolschnitt@rumstreunern.ics
-DTSTAMP:20261121T060200Z
-DTSTART;TZID=Europe/Berlin:20261212T184500
-DTEND;TZID=Europe/Berlin:20261212T214500
-SUMMARY:Winterliche Karten im Linolschnitt – eigene Drucke gestalten
-LOCATION:LUISE\, Ruppertstraße 5\, 80337 München
-DESCRIPTION:Kleine Druckwerkstatt mit Anastasiya Shalkevich: Motiv entwerfen\, Linolplatte schneiden und eigene Karten sowie Kunstdrucke herstellen. Ohne Vorkenntnisse\, ab 16 Jahren\, maximal 10 Personen. 65 Euro inklusive Material\; Anmeldung über die Veranstalterseite.
-URL:https://www.luise-kultur.de/termine/winter-linoldruck/12-12-26
-CATEGORIES:Kunst,Design,Workshop,Mitmachen
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261212-kunstlabor-open-ateliers@rumstreunern.ics
-DTSTAMP:20261128T060000Z
-DTSTART;TZID=Europe/Berlin:20261212T140000
-DTEND;TZID=Europe/Berlin:20261212T200000
-SUMMARY:Open Ateliers – Christmas Edition
-LOCATION:KUNSTLABOR 2\, Dachauer Straße 90\, München
-DESCRIPTION:Offene Künstlerateliers auf drei Etagen mit Malerei\, Fotograf
- ie und Installationen. Direkter Austausch mit Kunstschaffenden sowie kreat
- ive Aktionen. Eintritt frei.
-URL:https://kunstlabor.org/en/event/open-ateliers-christmas-edition/
-CATEGORIES:Kunst,Design
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:20261216-limina-open-rehearsal@rumstreunern.ics
 DTSTAMP:20261114T060000Z
 DTSTART;TZID=Europe/Berlin:20261216T190000
@@ -337,6 +267,21 @@ DESCRIPTION:Magdalena Kolar erschließt die handgefertigten Bühnenwelten
 URL:https://www.literaturhaus-muenchen.de/ausstellungen/
  begleitprogramm-fuehrungen/
 CATEGORIES:Kunst,Design,Führung
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270113-habibi-schreibwerkstatt-true-crime@rumstreunern.ics
+DTSTAMP:20261214T060043Z
+DTSTART;TZID=Europe/Berlin:20270113T160000
+DTEND;TZID=Europe/Berlin:20270113T190000
+SUMMARY:Inklusive Schreibwerkstatt – The Truest True Crime
+LOCATION:Habibi Kiosk\, Maximilianstraße 28\, München
+DESCRIPTION:Schreiben mit dem Netzwerk Münchner Theatertexter*innen
+  und der Stiftung Pfennigparade im Schwerpunkt Patriarchat verlernen!
+  Danach gemeinsames Abendessen und Vorstellungsbesuch.
+  Kostenfreie Anmeldung: mitmachen@kammerspiele.de.
+URL:https://www.muenchner-kammerspiele.de/simple/programm/
+CATEGORIES:Workshop,Theater,Mitmachen
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
