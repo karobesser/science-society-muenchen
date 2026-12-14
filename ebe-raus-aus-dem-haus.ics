@@ -27,55 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20261212-bad-aiblinger-christkindlmarkt@ebe-raus-aus-dem-h
- aus
-DTSTAMP:20261115T181300Z
-DTSTART;TZID=Europe/Berlin:20261212T150000
-DTEND;TZID=Europe/Berlin:20261212T220000
-SUMMARY:Bad Aiblinger Christkindlmarkt
-LOCATION:Kurpark am Irlachweiher\, 83043 Bad Aibling
-DESCRIPTION:Einmalige Ausnahme ausserhalb des Landkreises Eber
- sberg. Christkindlmarkt mit Lichterzauber\, Kunsthandwerk und
-  Familienprogramm. Oeffnungszeiten laut Stadt Bad Aibling: Fr
- /Sa 15-22 Uhr\, So 13-22 Uhr. Details: https://www.rathaus-ba
- d-aibling.de/Wirtschaft-und-Wohnen/Wirtschaftsfoerderung/Vera
- nstaltungen
-URL:https://www.bad-aibling.de/event/bad-aiblinger-christkindl
- markt
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261213-auf-den-spuren-der-eiszeit@ebe-raus-aus-dem-h
- aus
-DTSTAMP:20261113T060000Z
-DTSTART;TZID=Europe/Berlin:20261213T130000
-SUMMARY:Auf den Spuren der Eiszeit – Wanderung
-LOCATION:Museum Wald und Umwelt\, Ludwigshöhe 2\, 85560 Eb
- ersberg
-DESCRIPTION:Wanderung in die Erdgeschichte\, 13 bis 16 Uhr
- . Treffpunkt und Anmeldung beim Museum prüfen.
-URL:https://www.museumwaldundumwelt.de/aktuelles
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261213-bad-aiblinger-christkindlmarkt@ebe-raus-aus-dem-h
- aus
-DTSTAMP:20261115T181300Z
-DTSTART;TZID=Europe/Berlin:20261213T130000
-DTEND;TZID=Europe/Berlin:20261213T220000
-SUMMARY:Bad Aiblinger Christkindlmarkt
-LOCATION:Kurpark am Irlachweiher\, 83043 Bad Aibling
-DESCRIPTION:Einmalige Ausnahme ausserhalb des Landkreises Eber
- sberg. Christkindlmarkt mit Lichterzauber\, Kunsthandwerk und
-  Familienprogramm. Oeffnungszeiten laut Stadt Bad Aibling: Fr
- /Sa 15-22 Uhr\, So 13-22 Uhr. Details: https://www.rathaus-ba
- d-aibling.de/Wirtschaft-und-Wohnen/Wirtschaftsfoerderung/Vera
- nstaltungen
-URL:https://www.bad-aibling.de/event/bad-aiblinger-christkindl
- markt
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:20261216-mittwochskino-kurzfilmabend@ebe-raus-aus-dem-haus
 DTSTAMP:20261116T054300Z
 DTSTART;TZID=Europe/Berlin:20261216T200000
@@ -84,17 +35,6 @@ SUMMARY:Mittwochskino: Kurzfilmabend
 LOCATION:Altes Kino\, Ebersberg
 DESCRIPTION:Kuratiertes Kurzfilmprogramm von Barbara Lux. Einlass ab 19 Uhr\; Kartenreservierung über Veranstalter.
 URL:https://kultur-in-ebersberg.de/programm/kurzfilmabend-4/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261212-kasperl-citycenter-poing@ebe-raus-aus-dem-haus
-DTSTAMP:20261120T055000Z
-DTSTART;TZID=Europe/Berlin:20261212T140000
-DTEND;TZID=Europe/Berlin:20261212T160000
-SUMMARY:Kasperltheater im CityCenter Poing (3 Vorstellungen)
-LOCATION:CityCenter Poing\, Alte Gruber Str. 2-6\, 85586 Poing
-DESCRIPTION:Drei Familienvorstellungen um 14:00\, 15:00 und 16:00 Uhr. Einzelheiten siehe offizieller Gemeindekalender.
-URL:https://www.poing.de/leben-freizeit/veranstaltungskalender/detail/termin/kasperltheater-im-citycenter-poing-12-dezember-2026?print=1
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -187,43 +127,6 @@ CATEGORIES:Brauchtum
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:20261213-waldweihnacht@ebe-raus-aus-dem-haus
-DTSTAMP:20261206T054209Z
-DTSTART;TZID=Europe/Berlin:20261213T140000
-DTEND;TZID=Europe/Berlin:20261213T163000
-SUMMARY:Waldweihnacht
-LOCATION:Museum Wald und Umwelt\, Ludwigshöhe 2\, Ebersberg
-DESCRIPTION:Winterliche Naturerkundung und Basteln für Familien mit Kinder
- n ab 6 Jahren. Erwachsene 13 EUR\, Kinder 8 EUR. Anmeldung beim Museum.
-URL:https://www.museumwaldundumwelt.de/programm/aktuell
-CATEGORIES:Natur,Familie
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261212-duftkerzen-glonn@ebe-raus-aus-dem-haus
-DTSTAMP:20261207T054200Z
-DTSTART;TZID=Europe/Berlin:20261212T160000
-SUMMARY:Duftkerzen-Workshop
-LOCATION:Refugium empl.friseure\, Glonn
-DESCRIPTION:Kreatives Gestalten von Duftkerzen. Kosten und Anmeldung beim V
- eranstalter erfragen.
-URL:https://gemeindeglonn.de/event/duftkerzen-workshop-im-refugium-empl-fri
- seure-glonn-2/
-CATEGORIES:Workshop
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261212-perchten-nord@ebe-raus-aus-dem-haus
-DTSTAMP:20261207T054200Z
-DTSTART;TZID=Europe/Berlin:20261212T153000
-SUMMARY:Perchtenlauf – Kirchseeon Nord
-LOCATION:Waldfriedhof\, Kirchseeon
-DESCRIPTION:Traditioneller Maskenumzug durch den nördlichen Ortsteil.
-URL:https://www.kirchseeon.de/veranstaltungen/perchtenlauf-kirchseeon-nord/
-CATEGORIES:Brauchtum
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:20261216-jugend-bewegt@ebe-raus-aus-dem-haus
 DTSTAMP:20261209T054500Z
 DTSTART;TZID=Europe/Berlin:20261216T180000
@@ -270,32 +173,6 @@ CATEGORIES:Comedy
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:20261213-modellbahn-lorenzenberg@ebe-raus-aus-dem-haus
-DTSTAMP:20261212T054005Z
-DTSTART;TZID=Europe/Berlin:20261213T090000
-DTEND;TZID=Europe/Berlin:20261213T120000
-SUMMARY:Modellbahnbörse Lorenzenberg
-LOCATION:Dorfgemeinschaftshaus Lorenzenberg\, Aßling
-DESCRIPTION:Modellbahnzubehör und Teststrecke. Eisenbahnclub Rosenheim unt
- erstützt damit auch seine Jugendarbeit.
-URL:https://www.assling.de/veranstaltungen/veranstaltungen/veranstaltungska
- lender/dieser-monat
-CATEGORIES:Technik,Familie
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261213-advent-museum-grafing@ebe-raus-aus-dem-haus
-DTSTAMP:20261212T054005Z
-DTSTART;TZID=Europe/Berlin:20261213T140000
-DTEND;TZID=Europe/Berlin:20261213T170000
-SUMMARY:Advent im Museum
-LOCATION:Museum der Stadt Grafing\, Bahnhofstraße 10
-DESCRIPTION:Adventsnachmittag im Stadtmuseum.
-URL:https://grafing.de/kultur-bildung-soziales/veranstaltungen
-CATEGORIES:Kultur,Familie
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:20261215-blues-spielt@ebe-raus-aus-dem-haus
 DTSTAMP:20261212T054005Z
 DTSTART;TZID=Europe/Berlin:20261215T180000
@@ -306,6 +183,44 @@ DESCRIPTION:Generationenübergreifender Spieleabend ab etwa 10–12 Jahren.
 URL:https://app.markt-schwaben.de/de/Veranstaltungen/Veranstaltung?id=4179&
  item=eventDate&view=publish
 CATEGORIES:Jugend,Mitmachen
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270113-mittwochskino-martin-parr@ebe-raus-aus-dem-haus
+DTSTAMP:20261214T054957Z
+DTSTART;TZID=Europe/Berlin:20270113T200000
+DTEND;TZID=Europe/Berlin:20270113T211000
+SUMMARY:Mittwochskino: I AM MARTIN PARR
+LOCATION:Altes Kino\, Ebersberg
+DESCRIPTION:Dokumentarfilm über den Fotografen Martin Parr. OmU. Einlass 1
+ 9 Uhr. Abendkasse 7–10 EUR. Reservierung online.
+URL:https://kultur-in-ebersberg.de/programm/i-am-martin-parr/
+CATEGORIES:Kino,Kunst
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-makerspace-geschenkanhaenger@ebe-raus-aus-dem-haus
+DTSTAMP:20261214T054957Z
+DTSTART;TZID=Europe/Berlin:20261217T180000
+SUMMARY:MakerSpaceEBE Spotlight: wiederverwendbare Geschenkanhänger
+LOCATION:MakerSpace EBE\, Am Hirtenfeld 11\, Kirchseeon
+DESCRIPTION:Holzanhänger digital gestalten und mit dem Lasercutter herstel
+ len. Anmeldung über makerspace-ebe.de/events.
+URL:https://www.kirchseeon.de/veranstaltungen/makerspaceebe-spotlight-wiede
+ rverwendbare-geschenkanhaenger/
+CATEGORIES:Technik,Workshop
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-perchten-markt@ebe-raus-aus-dem-haus
+DTSTAMP:20261214T054957Z
+DTSTART;TZID=Europe/Berlin:20270106T153000
+SUMMARY:Perchtenlauf – Kirchseeon Markt
+LOCATION:An der Brücke 4\, Kirchseeon
+DESCRIPTION:Traditioneller Maskenumzug durch den Markt.
+URL:https://www.kirchseeon.de/veranstaltungen/perchtenlauf-kirchseeon-markt
+ /
+CATEGORIES:Brauchtum,Familie
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
