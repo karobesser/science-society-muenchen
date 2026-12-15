@@ -284,4 +284,16 @@ URL:https://www.muenchner-kammerspiele.de/simple/programm/
 CATEGORIES:Workshop,Theater,Mitmachen
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:20270114-diane-severin-nguyen-powerless@rumstreunern.ics
+DTSTAMP:20261215T060312Z
+DTSTART;TZID=Europe/Berlin:20270114T183000
+SUMMARY:Powerless – Kurzführung zu Diane Severin Nguyen
+LOCATION:Haus der Kunst\, Prinzregentenstraße 1\, München
+DESCRIPTION:Kompakter geführter Einstieg in die Ausstellung Powerless
+  der Künstlerin Diane Severin Nguyen.
+URL:https://www.hausderkunst.de/kalender/p7?from=2027-01-11
+CATEGORIES:Kunst,Führung
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
