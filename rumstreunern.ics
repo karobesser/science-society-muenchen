@@ -296,4 +296,17 @@ URL:https://www.hausderkunst.de/kalender/p7?from=2027-01-11
 CATEGORIES:Kunst,Führung
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:20270115-habibi-mokka-kitschy-couture@rumstreunern.ics
+DTSTAMP:20261216T060000Z
+DTSTART;TZID=Europe/Berlin:20270115T190000
+DTEND;TZID=Europe/Berlin:20270115T210000
+SUMMARY:Auf einen Mokka mit Sue x Abarna Kugathasan (Kitschy Couture)
+LOCATION:Habibi Kiosk\, Maximilianstraße 28\, München
+DESCRIPTION:Gespräch über das Recht auf Extravaganz und das Recht\,
+  zu viel zu sein. Teil von Patriarchat verlernen! Eintritt frei.
+URL:https://www.muenchner-kammerspiele.de/de/programm/
+CATEGORIES:Design,Gespräch,Kultur
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
