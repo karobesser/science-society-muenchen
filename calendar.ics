@@ -817,4 +817,29 @@ URL:https://www.deutsches-museum.de/forschung/forschungsinstitut/vortragsre
  ihen/oberseminar
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:20261216T150000-malerei-naturwissenschaft@science-society-muenchen
+DTSTAMP:20261216T052852Z
+DTSTART;TZID=Europe/Berlin:20261216T150000
+DTEND;TZID=Europe/Berlin:20261216T160000
+SUMMARY:Was uns die Malerei über Naturwissenschaft verrät
+LOCATION:Hochschule München\, Hörsaal G 0.01\, Lothstraße 34\, München
+DESCRIPTION:Abschiedsvorlesung von Prof. Rolf Heilmann. Kostenlos.
+URL:https://hm.edu/aktuelles/veranstaltungen/veranstaltung_detailseite_5538
+ 57.de.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216T161500-pflanzen-immunabwehr@science-society-muenchen
+DTSTAMP:20261216T052852Z
+DTSTART;TZID=Europe/Berlin:20261216T161500
+DTEND;TZID=Europe/Berlin:20261216T174500
+SUMMARY:Ein Immunsystem ohne Antikörper – wie Pflanzen sich gegen Krankh
+ eiten wehren
+LOCATION:LMU\, Hörsaal A240\, Geschwister-Scholl-Platz 1\, München
+DESCRIPTION:Vortrag von Prof. Silke Robatzek. Eintritt frei.
+URL:https://www.lmu.de/de/newsroom/veranstaltungskalender/veranstaltung/ein
+ -immunsystem-ohne-antikoerper-c19da9ca.html
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
