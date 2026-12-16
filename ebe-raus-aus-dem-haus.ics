@@ -165,24 +165,11 @@ BEGIN:VEVENT
 UID:20270109-abdelkarim@ebe-raus-aus-dem-haus
 DTSTAMP:20261210T054500Z
 DTSTART;TZID=Europe/Berlin:20270109T200000
-SUMMARY:Abdelkarim – Plan Z
+SUMMARY:Abdelkarim – Plan Z (AUSVERKAUFT)
 LOCATION:Altes Kino\, Ebersberg
 DESCRIPTION:Comedy und Kabarett. Einlass 19 Uhr. VVK 25–29 EUR.
 URL:https://kultur-in-ebersberg.de/programm/abdelkarim/
 CATEGORIES:Comedy
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261215-blues-spielt@ebe-raus-aus-dem-haus
-DTSTAMP:20261212T054005Z
-DTSTART;TZID=Europe/Berlin:20261215T180000
-SUMMARY:Blues spielt! – Brettspielabend
-LOCATION:Jugendzentrum Blues\, Am Erlberg 2\, Markt Schwaben
-DESCRIPTION:Generationenübergreifender Spieleabend ab etwa 10–12 Jahren.
-  Eintritt frei. Ohne Anmeldung.
-URL:https://app.markt-schwaben.de/de/Veranstaltungen/Veranstaltung?id=4179&
- item=eventDate&view=publish
-CATEGORIES:Jugend,Mitmachen
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -221,6 +208,30 @@ DESCRIPTION:Traditioneller Maskenumzug durch den Markt.
 URL:https://www.kirchseeon.de/veranstaltungen/perchtenlauf-kirchseeon-markt
  /
 CATEGORIES:Brauchtum,Familie
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270112-blues-nextgen@ebe-raus-aus-dem-haus
+DTSTAMP:20261216T054100Z
+DTSTART;TZID=Europe/Berlin:20270112T160000
+DTEND;TZID=Europe/Berlin:20270112T180000
+SUMMARY:Blues spielt! NextGen
+LOCATION:Jugendzentrum Blues\, Markt Schwaben
+DESCRIPTION:Brett- und Kartenspieltreff für etwa 10–18-Jährige.
+URL:https://app.markt-schwaben.de/de/Veranstaltungen/Veranstaltung?id=4388
+ &item=eventDate&view=publish
+CATEGORIES:Jugend,Mitmachen
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270115-maxi-pongratz@ebe-raus-aus-dem-haus
+DTSTAMP:20261216T054100Z
+DTSTART;TZID=Europe/Berlin:20270115T200000
+SUMMARY:Maxi Pongratz – rum&num
+LOCATION:Altes Kino\, Ebersberg
+DESCRIPTION:Konzert mit Maxi Pongratz.
+URL:https://kultur-in-ebersberg.de/
+CATEGORIES:Musik
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
