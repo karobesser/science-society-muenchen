@@ -27,17 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20261216-mittwochskino-kurzfilmabend@ebe-raus-aus-dem-haus
-DTSTAMP:20261116T054300Z
-DTSTART;TZID=Europe/Berlin:20261216T200000
-DTEND;TZID=Europe/Berlin:20261216T220000
-SUMMARY:Mittwochskino: Kurzfilmabend
-LOCATION:Altes Kino\, Ebersberg
-DESCRIPTION:Kuratiertes Kurzfilmprogramm von Barbara Lux. Einlass ab 19 Uhr\; Kartenreservierung über Veranstalter.
-URL:https://kultur-in-ebersberg.de/programm/kurzfilmabend-4/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:20261227-swing-lyons@ebe-raus-aus-dem-haus
 DTSTAMP:20261128T054434Z
 DTSTART;TZID=Europe/Berlin:20261227T200000
@@ -60,19 +49,6 @@ LOCATION:Osterseeon / Moos\, Kirchseeon
 DESCRIPTION:Traditioneller Maskenumzug im Ortsteil Moos.
 URL:https://www.kirchseeon.de/veranstaltungen/perchtenlauf-kirchseeon-moos/
 CATEGORIES:Brauchtum,Familie
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261216-kinder-mitmach-konzert-poing@ebe-raus-aus-dem-haus
-DTSTAMP:20261204T054525Z
-DTSTART;TZID=Europe/Berlin:20261216T160000
-DTEND;TZID=Europe/Berlin:20261216T180000
-SUMMARY:Kinder-Mitmach-Konzert
-LOCATION:Café im ZiM\, Max-Mannheimer-Bürgerhaus\, Poing
-DESCRIPTION:Musik aus aller Welt mit Gesang und verschiedenen Instrumenten 
- zum Mitsingen und Mitmachen.
-URL:https://www.poing.de/leben-freizeit/veranstaltungskalender/seite/3
-CATEGORIES:Familie,Musik
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -124,18 +100,6 @@ LOCATION:Marktplatz Kirchseeon
 DESCRIPTION:Traditionelles Maskenbrauchtum des Perschtenbunds Soj.
 URL:https://www.kirchseeon.de/veranstaltungen/grosse-rauhnacht/
 CATEGORIES:Brauchtum
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261216-jugend-bewegt@ebe-raus-aus-dem-haus
-DTSTAMP:20261209T054500Z
-DTSTART;TZID=Europe/Berlin:20261216T180000
-DTEND;TZID=Europe/Berlin:20261216T190000
-SUMMARY:Jugend bewegt – Treffen im Jugendzentrum
-LOCATION:Jugendzentrum Blues\, Markt Schwaben
-DESCRIPTION:Jugendliche können eigene Ideen für die Gemeinde einbringen.
-URL:https://www.markt-schwaben.de/veranstaltung
-CATEGORIES:Jugend,Mitmachen
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -232,6 +196,45 @@ LOCATION:Altes Kino\, Ebersberg
 DESCRIPTION:Konzert mit Maxi Pongratz.
 URL:https://kultur-in-ebersberg.de/
 CATEGORIES:Musik
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270116-liesl@ebe-raus-aus-dem-haus
+DTSTAMP:20261217T054100Z
+DTSTART;TZID=Europe/Berlin:20270116T200000
+SUMMARY:LIESL – Schauspiel über Liesl Karlstadt
+LOCATION:Theater am Burgerfeld\, Münterstr. 5\, Markt Schwaben
+DESCRIPTION:Biografisches Schauspiel von Ferdinand Maurer. Einlass 19 Uhr. 
+ VVK 16\,50 EUR\, AK 19 EUR.
+URL:https://www.theater-marktschwaben.de/liesl/
+CATEGORIES:Theater,Kultur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270116-repaircafe-grafing@ebe-raus-aus-dem-haus
+DTSTAMP:20261217T054100Z
+DTSTART;TZID=Europe/Berlin:20270116T140000
+DTEND;TZID=Europe/Berlin:20270116T173000
+SUMMARY:RepairCafé Grafing
+LOCATION:Katholischer Pfarrsaal\, Kirchenplatz 1\, Grafing
+DESCRIPTION:Gemeinsam defekte Gegenstände reparieren. Letzte Annahme 17 Uh
+ r.
+URL:https://familien-buergerzentrum-grafing.de/repaircafe.html
+CATEGORIES:Technik,Mitmachen
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270116-naehen-kordeln@ebe-raus-aus-dem-haus
+DTSTAMP:20261217T054100Z
+DTSTART;TZID=Europe/Berlin:20270116T130000
+DTEND;TZID=Europe/Berlin:20270116T170000
+SUMMARY:Upcycling-Workshop: Nähen mit Seilen und Kordeln
+LOCATION:VHS Nähstudio\, Baldhamer Str. 39\, Vaterstetten
+DESCRIPTION:Körbe oder Taschen aus Kordeln gestalten. 30 EUR\; Anmeldung b
+ ei der VHS.
+URL:https://www.vhs-vaterstetten.de/programm/politik-wirtschaft-recht/kurs/
+ Naehen-mit-Seilen-und-Kordeln/W9355
+CATEGORIES:Workshop,Kreativ
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
