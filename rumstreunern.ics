@@ -28,30 +28,6 @@ TZNAME:CET
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20261216-limina-open-rehearsal@rumstreunern.ics
-DTSTAMP:20261114T060000Z
-DTSTART;TZID=Europe/Berlin:20261216T190000
-SUMMARY:Limina – öffentliche Probe der neuen Kammerspiele-Produktion
-LOCATION:Münchner Kammerspiele\, Therese-Giehse-Halle\, Falckenbergstraße 1\, München
-DESCRIPTION:Einblick in die neue visuell-experimentelle Theaterarbeit von Łukasz Twarkowski über KI\, Wahrnehmung und die Grenzen des Menschlichen. Öffentliche Probe vor der Uraufführung. Details und Zugang auf der Veranstalterseite prüfen.
-URL:https://www.muenchner-kammerspiele.de/de/programm/51838-limina
-CATEGORIES:Theater,Performance,Medien
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261216-luise-contact-jam@rumstreunern.ics
-DTSTAMP:20261128T060000Z
-DTSTART;TZID=Europe/Berlin:20261216T190000
-DTEND;TZID=Europe/Berlin:20261216T210000
-SUMMARY:Pop Up Contact Jam – Tanzimprovisation
-LOCATION:LUISE\, Ruppertstraße 5\, München
-DESCRIPTION:Offenes Bewegungsformat für Tanzinteressierte zum gemeinsamen 
- Improvisieren und Experimentieren.
-URL:https://www.luise-kultur.de/termine
-CATEGORIES:Tanz,Mitmachen
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:20261217-brandhorst-siebdruck@rumstreunern.ics
 DTSTAMP:20261126T055541Z
 DTSTART;TZID=Europe/Berlin:20261217T170000
@@ -307,6 +283,21 @@ DESCRIPTION:Gespräch über das Recht auf Extravaganz und das Recht\,
   zu viel zu sein. Teil von Patriarchat verlernen! Eintritt frei.
 URL:https://www.muenchner-kammerspiele.de/de/programm/
 CATEGORIES:Design,Gespräch,Kultur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270116-kraft-und-kitsch@rumstreunern.ics
+DTSTAMP:20261217T060000Z
+DTSTART;TZID=Europe/Berlin:20270116T150000
+DTEND;TZID=Europe/Berlin:20270116T190000
+SUMMARY:Kraft und Kitsch – Mode als Widerstand
+LOCATION:Habibi Kiosk\, Maximilianstraße 28\, München
+DESCRIPTION:Kreativworkshop mit Kitschy Couture über Kleidung\,
+ Identität und persönliche Ausdrucksfreiheit. Eintritt frei\;
+ Anmeldung: habibi.kiosk@kammerspiele.de.
+URL:https://www.muenchner-kammerspiele.de/de/programm/54811-kraft-
+ und-kitsch
+CATEGORIES:Design,Workshop,Mitmachen
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
