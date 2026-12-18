@@ -150,19 +150,6 @@ CATEGORIES:Kino,Kunst
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:20261217-makerspace-geschenkanhaenger@ebe-raus-aus-dem-haus
-DTSTAMP:20261214T054957Z
-DTSTART;TZID=Europe/Berlin:20261217T180000
-SUMMARY:MakerSpaceEBE Spotlight: wiederverwendbare Geschenkanhänger
-LOCATION:MakerSpace EBE\, Am Hirtenfeld 11\, Kirchseeon
-DESCRIPTION:Holzanhänger digital gestalten und mit dem Lasercutter herstel
- len. Anmeldung über makerspace-ebe.de/events.
-URL:https://www.kirchseeon.de/veranstaltungen/makerspaceebe-spotlight-wiede
- rverwendbare-geschenkanhaenger/
-CATEGORIES:Technik,Workshop
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:20270106-perchten-markt@ebe-raus-aus-dem-haus
 DTSTAMP:20261214T054957Z
 DTSTART;TZID=Europe/Berlin:20270106T153000
@@ -235,6 +222,23 @@ DESCRIPTION:Körbe oder Taschen aus Kordeln gestalten. 30 EUR\; Anmeldung b
 URL:https://www.vhs-vaterstetten.de/programm/politik-wirtschaft-recht/kurs/
  Naehen-mit-Seilen-und-Kordeln/W9355
 CATEGORIES:Workshop,Kreativ
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270116-tiere-im-winter@ebe-raus-aus-dem-haus
+DTSTAMP:20261218T054229Z
+DTSTART;TZID=Europe/Berlin:20270116T133000
+DTEND;TZID=Europe/Berlin:20270116T160000
+SUMMARY:Tiere im Winter (WARTELISTE)
+LOCATION:Museum Wald und Umwelt\, Ebersberg
+DESCRIPTION:Winterliche Spurensuche und Überlebensstrategien von Tieren. F
+ amilien mit Kindern ab 5 Jahren. Erwachsene 10 EUR\, Kinder 5 EUR. Warteli
+ ste beim Museum.
+URL:https://www.museumwaldundumwelt.de/programm/aktuell?cHash=8e9a45d5c0991
+ 58c8f970d3e2a72f10c&tx_ebersbergevents_events%5Baction%5D=jumpToEvent&tx_e
+ bersbergevents_events%5Bcontroller%5D=Event&tx_ebersbergevents_events%5Bev
+ ent%5D=522
+CATEGORIES:Natur,Familie
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
