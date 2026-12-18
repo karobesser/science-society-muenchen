@@ -28,17 +28,6 @@ TZNAME:CET
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20261217-brandhorst-siebdruck@rumstreunern.ics
-DTSTAMP:20261126T055541Z
-DTSTART;TZID=Europe/Berlin:20261217T170000
-SUMMARY:Factory After Work – Siebdruck und DJ-Sounds
-LOCATION:Museum Brandhorst\, Theresienstraße 35a\, München
-DESCRIPTION:Mit Matt Wiegele Siebdruck ausprobieren und den Feierabend mit elektronischer Musik im Museum verbringen. Teilnahmebedingungen im Museumskalender.
-URL:https://www.museum-brandhorst.de/kalender/
-CATEGORIES:Kunst,Workshop
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:20261218-herzog-nuisance-bear@rumstreunern.ics
 DTSTAMP:20261126T055541Z
 DTSTART;TZID=Europe/Berlin:20261218T190000
@@ -298,6 +287,46 @@ DESCRIPTION:Kreativworkshop mit Kitschy Couture über Kleidung\,
 URL:https://www.muenchner-kammerspiele.de/de/programm/54811-kraft-
  und-kitsch
 CATEGORIES:Design,Workshop,Mitmachen
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270117-villa-stuck-mater@rumstreunern.ics
+DTSTAMP:20261218T055605Z
+DTSTART;TZID=Europe/Berlin:20270117T153000
+DTEND;TZID=Europe/Berlin:20270117T163000
+SUMMARY:MATER – immersive Kunst in der Villa Stuck
+LOCATION:Museum Villa Stuck\, Prinzregentenstraße 60\, München
+DESCRIPTION:Rundgang durch Gonzalo Borondos raumgreifende Inszenierung aus 
+ Malerei\, Klang und Licht. Anmeldung über die MVHS. 5 Euro plus Eintritt.
+URL:https://www.villastuck.de/kalender/detail/einfuehrung-zur-villa-des-kue
+ nstlers-franz-von-stuck-und-die-ausstellung-mater-gonzalo-borondo-1353
+CATEGORIES:Kunst,Führung
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270116-kunstlabor-graffiti@rumstreunern.ics
+DTSTAMP:20261218T055605Z
+DTSTART;TZID=Europe/Berlin:20270116T151500
+DTEND;TZID=Europe/Berlin:20270116T174500
+SUMMARY:Graffiti-Workshop für Erwachsene
+LOCATION:Kunstlabor 2\, Dachauer Straße 90\, München
+DESCRIPTION:Eigene Motive entwickeln und an der Wand umsetzen. Workshop fü
+ r Einsteiger*innen. 55 Euro.
+URL:https://kunstlabor.org/events/2027-01-16/
+CATEGORIES:Kunst,Workshop
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270117-hardcore-vanilla@rumstreunern.ics
+DTSTAMP:20261218T055605Z
+DTSTART;TZID=Europe/Berlin:20270117T193000
+SUMMARY:Hardcore Vanilla – Extreme Friendship Practices for Getting Close
+ r
+LOCATION:Münchner Kammerspiele\, Therese-Giehse-Halle\, München
+DESCRIPTION:Performance von Lucy Wilke\, Paweł CHILL Duduś und melanie bo
+ najo über Freundschaft und Nähe. Anschließend Publikumsgespräch.
+URL:https://www.muenchner-kammerspiele.de/de/programm/
+CATEGORIES:Performance,Theater
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
