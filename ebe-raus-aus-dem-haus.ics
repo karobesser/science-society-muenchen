@@ -241,4 +241,30 @@ URL:https://www.museumwaldundumwelt.de/programm/aktuell?cHash=8e9a45d5c0991
 CATEGORIES:Natur,Familie
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:20270118-vogelstimmen@ebe-raus-aus-dem-haus
+DTSTAMP:20261219T054242Z
+DTSTART;TZID=Europe/Berlin:20270118T190000
+SUMMARY:Vogelstimmen erkennen
+LOCATION:Unterm First\, Im Klosterbauhof 1\, Ebersberg
+DESCRIPTION:LBV-Kreisgruppe Ebersberg: Andreas Reich stellt heimische Vogel
+ stimmen vor.
+URL:https://ebersberg.lbv.de/
+CATEGORIES:Natur,Bildung
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-kernfusion@ebe-raus-aus-dem-haus
+DTSTAMP:20261219T054242Z
+DTSTART;TZID=Europe/Berlin:20270118T193000
+DTEND;TZID=Europe/Berlin:20270118T210000
+SUMMARY:Kernfusion – was ist denn das?
+LOCATION:VHS-Konzertsaal\, Baldhamer Straße 39\, Vaterstetten
+DESCRIPTION:Vortrag mit Prof. Dr. Tim Happel vom Max-Planck-Institut für P
+ lasmaphysik. Kostenlos\, Voranmeldung erbeten.
+URL:https://www.vhs-vaterstetten.de/kurssuche/kurs/Semesterthema-Kernfusion
+ -was-ist-denn-das/W0100J
+CATEGORIES:Wissenschaft,Bildung
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
