@@ -28,39 +28,6 @@ TZNAME:CET
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20261218-herzog-nuisance-bear@rumstreunern.ics
-DTSTAMP:20261126T055541Z
-DTSTART;TZID=Europe/Berlin:20261218T190000
-SUMMARY:Werner-Herzog-Filmpreis – Nuisance Bear
-LOCATION:Filmmuseum\, St.-Jakobs-Platz 1\, München
-DESCRIPTION:Preisverleihung und innovativer kanadischer Dokumentarfilm über Eisbären. Werner Herzog sowie Gabriela Osio Vanden und Jack Weisman sind zu Gast. Englische Originalfassung.
-URL:https://www.muenchner-stadtmuseum.de/sammlungen/filmmuseum/filmreihen/werner-herzog-filmpreis-3-1
-CATEGORIES:Film
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261219-limina-premiere@rumstreunern.ics
-DTSTAMP:20261114T060000Z
-DTSTART;TZID=Europe/Berlin:20261219T200000
-SUMMARY:Limina – Uraufführung über KI und neue Wirklichkeiten
-LOCATION:Münchner Kammerspiele\, Therese-Giehse-Halle\, Falckenbergstraße 1\, München
-DESCRIPTION:Łukasz Twarkowski inszeniert nach WoW – Word on Wirecard eine visuell-poetische Reise durch Wahrnehmung\, künstliche Intelligenz und menschliches Bewusstsein. Besonders spannende Theaterpremiere\; Vorverkauf laut Spielplan seit 2.11.
-URL:https://www.muenchner-kammerspiele.de/de/programm/51838-limina
-CATEGORIES:Theater,Performance,Medien
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261219-herzog-bucking-fastard@rumstreunern.ics
-DTSTAMP:20261126T055541Z
-DTSTART;TZID=Europe/Berlin:20261219T190000
-SUMMARY:Werner Herzog persönlich – Bucking Fastard
-LOCATION:Filmmuseum\, St.-Jakobs-Platz 1\, München
-DESCRIPTION:Herzog präsentiert seinen neuen Spielfilm persönlich. Originalfassung. Am 20.12. um 17 Uhr zusätzlich Werkstattgespräch zu The Walk of Life.
-URL:https://www.muenchner-stadtmuseum.de/sammlungen/filmmuseum/filmreihen/werner-herzog-filmpreis-3-1
-CATEGORIES:Film
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:20261220-mad-in-finland@rumstreunern.ics
 DTSTAMP:20261130T055559Z
 DTSTART;TZID=Europe/Berlin:20261220T180000
@@ -102,17 +69,6 @@ DESCRIPTION:Heiki Riipinen versammelt Aliens und andere Fantasiefiguren am
   mit Sitzsäcken und Teppich. Auch am 21.12. um 19 Uhr.
 URL:https://www.muenchner-volkstheater.de/programm/schauspiel/philophobia
 CATEGORIES:Theater,Performance
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261219-bodies-that-refuse@rumstreunern.ics
-DTSTAMP:20261204T060000Z
-DTSTART;TZID=Europe/Berlin:20261219T210000
-SUMMARY:Bodies that refuse – Filmnacht über Körperbilder
-LOCATION:Habibi Kiosk\, Maximilianstraße 28\, München
-DESCRIPTION:Film und Gespräch über Körperbilder im Rahmen von Patriarchat verlernen! Eintritt frei.
-URL:https://www.muenchner-kammerspiele.de/simple/mk-forscht/1196-habibi-kiosk
-CATEGORIES:Film,Kunst
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -236,11 +192,12 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:20270113-habibi-schreibwerkstatt-true-crime@rumstreunern.ics
-DTSTAMP:20261214T060043Z
+DTSTAMP:20261220T060030Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Berlin:20270113T160000
-DTEND;TZID=Europe/Berlin:20270113T190000
+DTEND;TZID=Europe/Berlin:20270113T210000
 SUMMARY:Inklusive Schreibwerkstatt – The Truest True Crime
-LOCATION:Habibi Kiosk\, Maximilianstraße 28\, München
+LOCATION:Stiftung Pfennigparade\, Forum am Luitpold\, Belgradstr. 106\, München
 DESCRIPTION:Schreiben mit dem Netzwerk Münchner Theatertexter*innen
   und der Stiftung Pfennigparade im Schwerpunkt Patriarchat verlernen!
   Danach gemeinsames Abendessen und Vorstellungsbesuch.
