@@ -41,17 +41,6 @@ CATEGORIES:Musik,Tanz
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:20261219-perchten-moos@ebe-raus-aus-dem-haus
-DTSTAMP:20261129T054531Z
-DTSTART;TZID=Europe/Berlin:20261219T153000
-SUMMARY:Kirchseeoner Perchtenlauf – Moos
-LOCATION:Osterseeon / Moos\, Kirchseeon
-DESCRIPTION:Traditioneller Maskenumzug im Ortsteil Moos.
-URL:https://www.kirchseeon.de/veranstaltungen/perchtenlauf-kirchseeon-moos/
-CATEGORIES:Brauchtum,Familie
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:20261231-kneipenquiz-silvester-markt-schwaben@ebe-raus-aus-dem-haus
 DTSTAMP:20261204T054525Z
 DTSTART;TZID=Europe/Berlin:20261231T210000
@@ -100,18 +89,6 @@ LOCATION:Marktplatz Kirchseeon
 DESCRIPTION:Traditionelles Maskenbrauchtum des Perschtenbunds Soj.
 URL:https://www.kirchseeon.de/veranstaltungen/grosse-rauhnacht/
 CATEGORIES:Brauchtum
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261219-winterstubn@ebe-raus-aus-dem-haus
-DTSTAMP:20261209T054500Z
-DTSTART;TZID=Europe/Berlin:20261219T150000
-DTEND;TZID=Europe/Berlin:20261219T180000
-SUMMARY:Winterstubn in der Trödlerei
-LOCATION:Trödlerei\, Färbergasse 23\, Markt Schwaben
-DESCRIPTION:Fotokunst und Märchen bei Kaffee und Kuchen.
-URL:https://www.markt-schwaben.de/veranstaltung
-CATEGORIES:Kunst,Kultur
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -265,6 +242,47 @@ DESCRIPTION:Vortrag mit Prof. Dr. Tim Happel vom Max-Planck-Institut für P
 URL:https://www.vhs-vaterstetten.de/kurssuche/kurs/Semesterthema-Kernfusion
  -was-ist-denn-das/W0100J
 CATEGORIES:Wissenschaft,Bildung
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-waldweihnacht@ebe-raus-aus-dem-haus
+DTSTAMP:20261220T054015Z
+DTSTART;TZID=Europe/Berlin:20261220T140000
+DTEND;TZID=Europe/Berlin:20261220T163000
+SUMMARY:Waldweihnacht
+LOCATION:Museum Wald und Umwelt\, Ebersberg
+DESCRIPTION:Familien mit Kindern ab 6 Jahren. Waldtiere beobachten und mit 
+ Naturmaterialien basteln. Erwachsene 13 EUR\, Kinder 8 EUR. Anmeldung beim
+  Museum.
+URL:https://www.museumwaldundumwelt.de/aktuelles
+CATEGORIES:Natur,Familie
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-perchten-eglharting@ebe-raus-aus-dem-haus
+DTSTAMP:20261220T054015Z
+DTSTART;TZID=Europe/Berlin:20261220T150000
+SUMMARY:Perchtenlauf – Eglharting Süd-West
+LOCATION:Eglharting\, Kirchseeon (ab Aldi)
+DESCRIPTION:Traditioneller Maskenumzug des Perschtenbunds Soj.
+URL:https://www.kirchseeon.de/veranstaltungen/perchtenlauf-eglharting-sued-
+ west/
+CATEGORIES:Brauchtum,Familie
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270116-cajon-poing@ebe-raus-aus-dem-haus
+DTSTAMP:20261220T054015Z
+DTSTART;TZID=Europe/Berlin:20270116T093000
+DTEND;TZID=Europe/Berlin:20270116T123000
+SUMMARY:Cajonworkshop (Teil 1 von 2)
+LOCATION:VHS\, Friedensstr. 5\, Poing
+DESCRIPTION:Rhythmusworkshop ab 15 Jahren und für Erwachsene. 52 EUR für 
+ beide Termine. Zweiter Termin 23. Januar 9:30–12:30 Uhr. Anmeldung erfor
+ derlich.
+URL:https://www.vhs-vaterstetten.de/programm/spezielle-angebote/kurs/Cajonw
+ orkshop/W3442
+CATEGORIES:Workshop,Musik,Jugend
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
