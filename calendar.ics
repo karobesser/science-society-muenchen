@@ -842,4 +842,18 @@ URL:https://www.lmu.de/de/newsroom/veranstaltungskalender/veranstaltung/ein
  -immunsystem-ohne-antikoerper-c19da9ca.html
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:20270115-2000-universum-entstehung@science-society-muenchen
+DTSTAMP:20261221T192000Z
+DTSTART;TZID=Europe/Berlin:20270115T200000
+SUMMARY:Wie unser Universum entstand
+LOCATION:Volkssternwarte München\, Gisela-Stein-Str. Ecke Ludwig-Jung-Str.
+ \, 81671 München
+DESCRIPTION:Vortrag von Prof. Dr. Hans Böhringer über kosmologische Model
+ le\, Dunkle Materie\, Dunkle Energie und Inflation. Bei gutem Wetter Teles
+ kopbeobachtung. Eintritt 11 EUR\, ermäßigt 8 EUR. Vorab buchen\; Einlass
+  ab 19:30 Uhr.
+URL:https://sternwarte-muenchen.de/event-vsw/universum/
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
