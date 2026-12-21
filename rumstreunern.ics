@@ -28,20 +28,6 @@ TZNAME:CET
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20261220-mad-in-finland@rumstreunern.ics
-DTSTAMP:20261130T055559Z
-DTSTART;TZID=Europe/Berlin:20261220T180000
-DTEND;TZID=Europe/Berlin:20261220T193000
-SUMMARY:MAD IN FINLAND – Zirkus und finnische Selbstironie
-LOCATION:Grand Chapiteau\, Tollwood\, Theresienwiese\, München
-DESCRIPTION:Acht finnische Artistinnen verbinden Luftakrobatik\, Live-Rock
-  und Humor zu einer ungewöhnlichen Satire über Heimat und Identität.
-  Weitere Vorstellungen 12.–19.12. laut Veranstalter. Ab 38 Euro.
-URL:https://www.tollwood.de/veranstaltungen/2026/mad-in-finland/
-CATEGORIES:Zirkus,Performance
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:20261218-flare-festival@rumstreunern.ics
 DTSTAMP:20261201T060453Z
 DTSTART;VALUE=DATE:20261218
@@ -284,6 +270,34 @@ DESCRIPTION:Performance von Lucy Wilke\, Paweł CHILL Duduś und melanie bo
  najo über Freundschaft und Nähe. Anschließend Publikumsgespräch.
 URL:https://www.muenchner-kammerspiele.de/de/programm/
 CATEGORIES:Performance,Theater
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270119-monacensia-pilgram@rumstreunern.ics
+DTSTAMP:20261221T060208Z
+DTSTART;TZID=Europe/Berlin:20270119T190000
+DTEND;TZID=Europe/Berlin:20270119T203000
+SUMMARY:Artist Talk – Vom Entwurf zum Comic
+LOCATION:Monacensia im Hildebrandhaus\, München
+DESCRIPTION:Jutta Pilgram spricht mit Michael Schleicher über die Entstehu
+ ng ihrer Graphic Novel Glaub mir. Eintritt frei ohne Anmeldung.
+URL:https://www.muenchner-stadtbibliothek.de/monacensia-im-hildebrandhaus
+CATEGORIES:Kunst,Design,Gespräch
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270120-love-after-love@rumstreunern.ics
+DTSTAMP:20261221T060208Z
+DTSTART;TZID=Europe/Berlin:20270120T190000
+DTEND;TZID=Europe/Berlin:20270120T210000
+SUMMARY:Love after love – poetische Performance
+LOCATION:Lyrik Kabinett\, Amalienstraße 83a\, München
+DESCRIPTION:Ilma Rakusa gestaltet mit Linda Hou und Anton Böhm einen Abend
+  über weibliches Begehren und die Ambivalenz der Liebe. 10 Euro / ermäß
+ igt 7 Euro.
+URL:https://www.lyrik-kabinett.de/veranstaltungen/event/poetische-performan
+ ce-mit-ilma-rakusa-linda-hou-und-anton-boehm/
+CATEGORIES:Performance,Literatur
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
