@@ -300,4 +300,16 @@ URL:https://www.lyrik-kabinett.de/veranstaltungen/event/poetische-performan
 CATEGORIES:Performance,Literatur
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:20270121-showcase-falckenberg@rumstreunern.ics
+DTSTAMP:20261222T055900Z
+DTSTART;TZID=Europe/Berlin:20270121T193000
+SUMMARY:Showcase – Nachwuchs auf der Theaterbühne
+LOCATION:Werkraum der Münchner Kammerspiele\, München
+DESCRIPTION:Der vierte Schauspieljahrgang der Otto Falckenberg Schule
+  präsentiert einen eigenen Bühnenabend. Wenige Tickets laut Spielplan.
+URL:https://www.muenchner-kammerspiele.de/de/programm/
+CATEGORIES:Theater,Performance
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
