@@ -285,4 +285,40 @@ URL:https://app.markt-schwaben.de/de/Veranstaltungen?doPage=1&doShowSearch=
 CATEGORIES:Jugend,Musik
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:20270121-mehrwertkneipe-quiz@ebe-raus-aus-dem-haus
+DTSTAMP:20261222T054831Z
+DTSTART;TZID=Europe/Berlin:20270121T200000
+SUMMARY:MehrwertKneipe – KneipenQuiz
+LOCATION:Altes Kino\, Ebersberg
+DESCRIPTION:Teamquiz mit Musik- und Bilderrätseln. Eintritt frei. Reservie
+ rung erbeten.
+URL:https://kultur-in-ebersberg.de/programm/mehrwertkneipe-quiz-januar-eint
+ ritt-frei/
+CATEGORIES:Mitmachen,Kultur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270121-ohne-rolf@ebe-raus-aus-dem-haus
+DTSTAMP:20261222T054831Z
+DTSTART;TZID=Europe/Berlin:20270121T200000
+SUMMARY:Ohne Rolf – Unter Druck
+LOCATION:Alter Speicher\, Ebersberg
+DESCRIPTION:Kabarett.
+URL:https://kultur-in-ebersberg.de/
+CATEGORIES:Kabarett
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270116-spielestadl-zorneding@ebe-raus-aus-dem-haus
+DTSTAMP:20261222T054831Z
+DTSTART;TZID=Europe/Berlin:20270116T140000
+DTEND;TZID=Europe/Berlin:20270116T180000
+SUMMARY:Spielestadl – Brettspiele für Jung und Alt
+LOCATION:Clubraum im Martinstadl\, Zorneding
+DESCRIPTION:Gesellschaftsspiele. Ende 18 Uhr.
+URL:https://www.vereine-zorneding.de/index.php/veranstaltungen
+CATEGORIES:Familie,Mitmachen
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
