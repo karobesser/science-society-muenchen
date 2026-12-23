@@ -113,18 +113,6 @@ CATEGORIES:Performance,Tanz,Kunst
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:20261222-turntabletennis@rumstreunern.ics
-DTSTAMP:20261209T060311Z
-DTSTART;TZID=Europe/Berlin:20261222T180000
-SUMMARY:TurnTableTennis – Tischtennis und Open Decks
-LOCATION:Import Export\, München
-DESCRIPTION:Offene DJ-Session mit Vinyl oder CDJs und Tischtennis. Auch fü
- r Einsteiger*innen\; eigene Musik mitbringen.
-URL:https://import-export.cc/event/turntabletennis-95/
-CATEGORIES:Mitmachen,Musik
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:20270108-wachse-oder-weiche@rumstreunern.ics
 DTSTAMP:20261209T060311Z
 DTSTART;TZID=Europe/Berlin:20270108T200000
@@ -322,5 +310,32 @@ LOCATION:Halle E\, Gasteig HP8\, München
 DESCRIPTION:19 Uhr Salsa-Cubana-Schnupperkurs. Ab 20 Uhr Salsa-Party.
 URL:https://www.gasteig.de/
 CATEGORIES:Tanz
+END:VEVENT
+BEGIN:VEVENT
+UID:20270112-aliennation@rumstreunern.ics
+DTSTAMP:20261223T060107Z
+DTSTART;TZID=Europe/Berlin:20270112T200000
+SUMMARY:AlienNation – Tanzpremiere zwischen Cyberpunk und Western
+LOCATION:Muffathalle\, München
+DESCRIPTION:Moritz Ostruschnjak verbindet urbanen und zeitgenössischen Tan
+ z mit experimenteller Bewegung. Weitere Vorstellung am 13. Januar.
+URL:https://www.muffatwerk.de/de/events/view/8322/moritz-ostruschnjak
+CATEGORIES:Tanz,Performance
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270129-echoes-opening@rumstreunern.ics
+DTSTAMP:20261223T060107Z
+DTSTART;TZID=Europe/Berlin:20270129T190000
+DTEND;TZID=Europe/Berlin:20270129T213000
+SUMMARY:ECHOES – Eröffnung mit Live-Performance
+LOCATION:Haus der Kunst\, Westgalerie\, München
+DESCRIPTION:Evelina Domnitch und Dmitry Gelfand verbinden Seifenfilme und L
+ icht mit dem Klang von William Basinski. Anschließend Artist Talk. 22 Eur
+ o / ermäßigt 18 Euro. Festival bis 22. Februar.
+URL:https://www.hausderkunst.de/veranstaltungen/echoes-live-evelina-domnitc
+ h-dmitry-gelfand-and-william-basinski-335440
+CATEGORIES:Kunst,Festival,Performance
+STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
