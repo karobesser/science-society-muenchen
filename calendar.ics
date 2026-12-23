@@ -856,4 +856,85 @@ DESCRIPTION:Vortrag von Prof. Dr. Hans Böhringer über kosmologische Model
 URL:https://sternwarte-muenchen.de/event-vsw/universum/
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:20270107T160000-ki-nachhaltigkeit@science-society-muenchen
+DTSTAMP:20261223T052806Z
+DTSTART;TZID=Europe/Berlin:20270107T160000
+DTEND;TZID=Europe/Berlin:20270107T170000
+SUMMARY:Kann KI nachhaltig sein?
+LOCATION:LMU\, Hörsaal M 114\, Geschwister-Scholl-Platz 1\, München
+DESCRIPTION:Dr. Anna Karger-Kroll diskutiert soziale und ethische Fragen na
+ chhaltiger KI in der fakultätsübergreifenden Ringvorlesung.
+URL:https://www.kaththeol.lmu.de/de/aktuelles/veranstaltungsuebersicht/vera
+ nstaltung/kann-ki-nachhaltig-sein-sozialethische-perspektiven-auf-potentia
+ le-risiken-und-systemische-interdependenzen-0200edca.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270111T180000-ungleichheit@science-society-muenchen
+DTSTAMP:20261223T052806Z
+DTSTART;TZID=Europe/Berlin:20270111T180000
+DTEND;TZID=Europe/Berlin:20270111T200000
+SUMMARY:Wie viel Ungleichheit verträgt die Gleichheit?
+LOCATION:LMU\, Raum M 210\, Geschwister-Scholl-Platz 1\, München
+DESCRIPTION:Podium mit Lisa Herzog\, Christian Neuhäuser und Fabian Pfeffe
+ r zu sozialer Gerechtigkeit und Ungleichheit. Anmeldung über Veranstaltun
+ gsseite.
+URL:https://www.zepp.uni-muenchen.de/veranstaltungenlehre/aktuelle-veransta
+ ltungen/podiumsdiskussion/index.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270113T190000-feuer-wasser@science-society-muenchen
+DTSTAMP:20261223T052806Z
+DTSTART;TZID=Europe/Berlin:20270113T190000
+DTEND;TZID=Europe/Berlin:20270113T203000
+SUMMARY:Aus Feuer und Wasser – Vulkanismus und die Entstehung des Lebens
+LOCATION:Deutsches Museum\, Auditorium\, Museumsinsel 1\, München
+DESCRIPTION:Prof. Bettina Scheu über vulkanische Milieus als mögliche Aus
+ gangspunkte des Lebens. 8/5 EUR. Vorverkauf ab Montag vor dem Vortrag. Auc
+ h Livestream.
+URL:https://www.deutsches-museum.de/museumsinsel/programm/veranstaltung/aus
+ -feuer-und-wasser
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118T180000-energie-stoecker@science-society-muenchen
+DTSTAMP:20261223T052806Z
+DTSTART;TZID=Europe/Berlin:20270118T180000
+SUMMARY:Gute Nachrichten über Energie\, die Sie noch nie gehört haben
+LOCATION:Hochschule München\, Roter Würfel R 1.046\, Lothstraße 64\, Mü
+ nchen und Zoom
+DESCRIPTION:Ringvorlesung Lectures for Future mit Prof. Christian Stöcker.
+URL:https://hm.edu/aktuelles/veranstaltungen/veranstaltung_detailseite_5479
+ 05.de.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270121T190000-saekularisierung@science-society-muenchen
+DTSTAMP:20261223T052806Z
+DTSTART;TZID=Europe/Berlin:20270121T190000
+SUMMARY:Ist die Säkularisierung unaufhaltsam? Zur Bedeutung von Religion i
+ n der Gesellschaft
+LOCATION:Bayerische Akademie der Wissenschaften\, Plenarsaal\, Alfons-Goppe
+ l-Straße 11\, München
+DESCRIPTION:Max-Weber-Lecture mit Hans Joas über Religion und gesellschaft
+ lichen Wandel. Anmeldung über Veranstaltungsseite.
+URL:https://badw.de/veranstaltungen/event/ist-die-saekularisierung-unaufhal
+ tsam-zur-bedeutung-von-religion-in-der-gesellschaft
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270122T200000-axion-dark-matter@science-society-muenchen
+DTSTAMP:20261223T052806Z
+DTSTART;TZID=Europe/Berlin:20270122T200000
+SUMMARY:Tuning In to the Dark Universe: The Search for Axion Dark Matter
+LOCATION:Volkssternwarte München\, Gisela-Stein-Str. Ecke Ludwig-Jung-Str.
+ \, 81671 München
+DESCRIPTION:Englischer Vortrag von Prof. Lindley Winslow über Axionen und 
+ experimentelle Dunkle-Materie-Suche. 11/8 EUR\, Vorabreservierung empfohle
+ n. Einlass 19:30 Uhr.
+URL:https://sternwarte-muenchen.de/event-vsw/darkuniverse/
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
