@@ -321,4 +321,30 @@ URL:https://www.vereine-zorneding.de/index.php/veranstaltungen
 CATEGORIES:Familie,Mitmachen
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:20270122-popupchor@ebe-raus-aus-dem-haus
+DTSTAMP:20261223T054400Z
+DTSTART;TZID=Europe/Berlin:20270122T200000
+DTEND;TZID=Europe/Berlin:20270122T213000
+SUMMARY:MehrwertKneipe – PopUpChor
+LOCATION:Altes Kino\, Ebersberg
+DESCRIPTION:Offenes Chorsingen ohne Vorkenntnisse. Einlass 19 Uhr. VVK 15
+ –20 EUR.
+URL:https://kultur-in-ebersberg.de/programm/mehrwertkneipe-popupchor-3/
+CATEGORIES:Musik,Mitmachen
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-dav-wanderung@ebe-raus-aus-dem-haus
+DTSTAMP:20261223T054400Z
+DTSTART;TZID=Europe/Berlin:20270106T100000
+SUMMARY:Wanderung im Ebersberger Land
+LOCATION:Bahnhof Ebersberg
+DESCRIPTION:DAV Bergwandergruppe: 13 km über Ludwigshöhe und Egglburger S
+ ee nach Kirchseeon. 5 EUR. Anmeldung erforderlich.
+URL:https://www.alpenverein-muenchen-oberland.de/bwg?gotoEvent=iTXRT2UcExAP
+ pOPHaq1CxA
+CATEGORIES:Natur
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
