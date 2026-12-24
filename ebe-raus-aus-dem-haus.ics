@@ -347,4 +347,15 @@ URL:https://www.alpenverein-muenchen-oberland.de/bwg?gotoEvent=iTXRT2UcExAP
 CATEGORIES:Natur
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:20270123-mehrwertkneipe-standup@ebe-raus-aus-dem-haus
+DTSTAMP:20261224T151400Z
+DTSTART;TZID=Europe/Berlin:20270123T200000
+SUMMARY:MehrwertKneipe – StandUpComedy – Januar
+LOCATION:Altes Kino\, Ebersberg
+DESCRIPTION:Stand-up-Comedy. Einlass 19 Uhr. Tickets online.
+URL:https://kultur-in-ebersberg.de/mehrwertkneipe-2026/
+CATEGORIES:Comedy,Kultur
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
