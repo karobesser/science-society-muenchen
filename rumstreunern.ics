@@ -338,4 +338,45 @@ URL:https://www.hausderkunst.de/veranstaltungen/echoes-live-evelina-domnitc
 CATEGORIES:Kunst,Festival,Performance
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:20270114-akademiegalerie-emma-mann@rumstreunern.ics
+DTSTAMP:20261224T060230Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270123
+SUMMARY:Emma Mann – Ausstellung in der AkademieGalerie
+LOCATION:AkademieGalerie\, München
+DESCRIPTION:Position aus der Kunstakademie. Mo–Sa 15–19 Uhr. Eröffnung
+  am 13. Januar.
+URL:https://www.adbk.de/en/aktuell-en/akademiegalerie-en/akademiegalerie-te
+ rmine.html
+CATEGORIES:Kunst,Ausstellung
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270115-luise-lucero@rumstreunern.ics
+DTSTAMP:20261224T060230Z
+DTSTART;TZID=Europe/Berlin:20270115T193000
+DTEND;TZID=Europe/Berlin:20270115T213000
+SUMMARY:LUCERO – Flamenco zwischen Orient und Okzident
+LOCATION:LUISE\, Ruppertstraße 5\, München
+DESCRIPTION:Sabine Maria Leitner und Ensemble verbinden Flamencotanz mit Ge
+ sang\, Oud und weiteren Instrumenten. 20 Euro / ermäßigt 15 Euro.
+URL:https://www.luise-kultur.de/termine/arsmusica/15-01-27
+CATEGORIES:Tanz,Performance
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261208-lost-weekend-art@rumstreunern.ics
+DTSTAMP:20261224T060230Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270121
+SUMMARY:Lost Weekend meets Art
+LOCATION:Lost Weekend\, Schellingstraße 3\, München
+DESCRIPTION:Ausstellung von Panni Samody und Marlon Bellet. Rund um die Uhr
+  von außen einsehbar.
+URL:https://www.adbk.de/de/aktuell/archiv-aktuell/lost-weekend-meets-art.ht
+ ml
+CATEGORIES:Kunst,Ausstellung
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
