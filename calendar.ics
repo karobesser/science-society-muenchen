@@ -937,4 +937,26 @@ DESCRIPTION:Englischer Vortrag von Prof. Lindley Winslow über Axionen und
 URL:https://sternwarte-muenchen.de/event-vsw/darkuniverse/
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:eso-winternachthimmel-20270108@science-society-muenchen
+DTSTAMP:20261224T053323Z
+DTSTART;TZID=Europe/Berlin:20270108T183000
+DTEND;TZID=Europe/Berlin:20270108T193000
+SUMMARY:Der Winternachthimmel – ESO-Sondervorstellung
+LOCATION:ESO Supernova Planetarium\, Karl-Schwarzschild-Str. 2\, Garching
+DESCRIPTION:Live-Sondervorstellung über den Winterhimmel und kalte Phänom
+ ene im Universum. 6\,50 EUR\; Ticketbuchung über die Veranstaltungsseite.
+URL:https://supernova.eso.org/germany/programme/detail/es1261-de/
+END:VEVENT
+BEGIN:VEVENT
+UID:cas-futures-academia-20270119@science-society-muenchen
+DTSTAMP:20261224T053323Z
+DTSTART;TZID=Europe/Berlin:20270119T183000
+SUMMARY:Futures & Academia
+LOCATION:Center for Advanced Studies (LMU)\, Seestraße 13\, München
+DESCRIPTION:Englischsprachiger Vortrag von Ali Aslan Gümüşay über Zukun
+ ftsdenken in Forschung und Hochschulen. Anmeldung: info@cas.lmu.de.
+URL:https://www.cas.lmu.de/de/veranstaltungen/veranstaltung/futures-academi
+ a-b45ac599.html
+END:VEVENT
 END:VCALENDAR
