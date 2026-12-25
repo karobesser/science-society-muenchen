@@ -41,19 +41,6 @@ CATEGORIES:Musik,Tanz
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:20261231-kneipenquiz-silvester-markt-schwaben@ebe-raus-aus-dem-haus
-DTSTAMP:20261204T054525Z
-DTSTART;TZID=Europe/Berlin:20261231T210000
-DTEND;TZID=Europe/Berlin:20261231T233000
-SUMMARY:Kneipenquiz – Silvester-Special
-LOCATION:Theater am Burgerfeld\, Münterstr. 5\, Markt Schwaben
-DESCRIPTION:Quiz in Viererteams. Einzeltickets 10 EUR\, Vierertisch 35 EUR.
-  Einlass 20 Uhr\, gemeinsamer Jahreswechsel.
-URL:https://www.theater-marktschwaben.de/kneipenquiz/
-CATEGORIES:Mitmachen,Kultur
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:20261231-silvesterwandern-steinhoering@ebe-raus-aus-dem-haus
 DTSTAMP:20261206T054209Z
 DTSTART;TZID=Europe/Berlin:20261231T140000
@@ -67,6 +54,31 @@ CATEGORIES:Natur
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:20261231-kneipenquiz-silvester-markt-schwaben@ebe-raus-aus-dem-haus
+DTSTAMP:20261204T054525Z
+DTSTART;TZID=Europe/Berlin:20261231T210000
+DTEND;TZID=Europe/Berlin:20261231T233000
+SUMMARY:Kneipenquiz – Silvester-Special
+LOCATION:Theater am Burgerfeld\, Münterstr. 5\, Markt Schwaben
+DESCRIPTION:Quiz in Viererteams. Einzeltickets 10 EUR\, Vierertisch 35 EUR.
+  Einlass 20 Uhr\, gemeinsamer Jahreswechsel.
+URL:https://www.theater-marktschwaben.de/kneipenquiz/
+CATEGORIES:Mitmachen,Kultur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-spieletreff-glonn@ebe-raus-aus-dem-haus
+DTSTAMP:20261225T054107Z
+DTSTART;TZID=Europe/Berlin:20270102T140000
+DTEND;TZID=Europe/Berlin:20270102T160000
+SUMMARY:KiJuFa – Offener Spieletreff
+LOCATION:KiTa Glonn
+DESCRIPTION:Offener Spieletreff der KiJuFa.
+URL:https://gemeindeglonn.de/events/liste/
+CATEGORIES:Familie,Mitmachen
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:20270102-grosse-rauhnacht-kirchseeon@ebe-raus-aus-dem-haus
 DTSTAMP:20261206T054209Z
 DTSTART;TZID=Europe/Berlin:20270102T170000
@@ -75,6 +87,31 @@ LOCATION:Marktplatz Kirchseeon
 DESCRIPTION:Traditionelles Maskenbrauchtum des Perschtenbunds Soj.
 URL:https://www.kirchseeon.de/veranstaltungen/grosse-rauhnacht/
 CATEGORIES:Brauchtum
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-dav-wanderung@ebe-raus-aus-dem-haus
+DTSTAMP:20261223T054400Z
+DTSTART;TZID=Europe/Berlin:20270106T100000
+SUMMARY:Wanderung im Ebersberger Land
+LOCATION:Bahnhof Ebersberg
+DESCRIPTION:DAV Bergwandergruppe: 13 km über Ludwigshöhe und Egglburger S
+ ee nach Kirchseeon. 5 EUR. Anmeldung erforderlich.
+URL:https://www.alpenverein-muenchen-oberland.de/bwg?gotoEvent=iTXRT2UcExAP
+ pOPHaq1CxA
+CATEGORIES:Natur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-perchten-markt@ebe-raus-aus-dem-haus
+DTSTAMP:20261214T054957Z
+DTSTART;TZID=Europe/Berlin:20270106T153000
+SUMMARY:Perchtenlauf – Kirchseeon Markt
+LOCATION:An der Brücke 4\, Kirchseeon
+DESCRIPTION:Traditioneller Maskenumzug durch den Markt.
+URL:https://www.kirchseeon.de/veranstaltungen/perchtenlauf-kirchseeon-markt
+ /
+CATEGORIES:Brauchtum,Familie
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -100,6 +137,19 @@ CATEGORIES:Comedy
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:20270112-blues-nextgen@ebe-raus-aus-dem-haus
+DTSTAMP:20261216T054100Z
+DTSTART;TZID=Europe/Berlin:20270112T160000
+DTEND;TZID=Europe/Berlin:20270112T180000
+SUMMARY:Blues spielt! NextGen
+LOCATION:Jugendzentrum Blues\, Markt Schwaben
+DESCRIPTION:Brett- und Kartenspieltreff für etwa 10–18-Jährige.
+URL:https://app.markt-schwaben.de/de/Veranstaltungen/Veranstaltung?id=4388
+ &item=eventDate&view=publish
+CATEGORIES:Jugend,Mitmachen
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:20270113-mittwochskino-martin-parr@ebe-raus-aus-dem-haus
 DTSTAMP:20261214T054957Z
 DTSTART;TZID=Europe/Berlin:20270113T200000
@@ -113,28 +163,16 @@ CATEGORIES:Kino,Kunst
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:20270106-perchten-markt@ebe-raus-aus-dem-haus
-DTSTAMP:20261214T054957Z
-DTSTART;TZID=Europe/Berlin:20270106T153000
-SUMMARY:Perchtenlauf – Kirchseeon Markt
-LOCATION:An der Brücke 4\, Kirchseeon
-DESCRIPTION:Traditioneller Maskenumzug durch den Markt.
-URL:https://www.kirchseeon.de/veranstaltungen/perchtenlauf-kirchseeon-markt
- /
-CATEGORIES:Brauchtum,Familie
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20270112-blues-nextgen@ebe-raus-aus-dem-haus
-DTSTAMP:20261216T054100Z
-DTSTART;TZID=Europe/Berlin:20270112T160000
-DTEND;TZID=Europe/Berlin:20270112T180000
-SUMMARY:Blues spielt! NextGen
-LOCATION:Jugendzentrum Blues\, Markt Schwaben
-DESCRIPTION:Brett- und Kartenspieltreff für etwa 10–18-Jährige.
-URL:https://app.markt-schwaben.de/de/Veranstaltungen/Veranstaltung?id=4388
- &item=eventDate&view=publish
-CATEGORIES:Jugend,Mitmachen
+UID:20270115-musik-pur@ebe-raus-aus-dem-haus
+DTSTAMP:20261221T054403Z
+DTSTART;TZID=Europe/Berlin:20270115T190000
+SUMMARY:Musik Pur – Junge Talente live erleben
+LOCATION:Unterbräusaal\, Markt Schwaben
+DESCRIPTION:Junge Musikerinnen und Musiker präsentieren ihr Programm für 
+ Jugend musiziert. Eintritt frei\, Spenden willkommen.
+URL:https://app.markt-schwaben.de/de/Veranstaltungen?doPage=1&doShowSearch=
+ 1&item=eventDate&limit=15&offset=15&useXsl=STRIPES&view=find
+CATEGORIES:Jugend,Musik
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -149,27 +187,31 @@ CATEGORIES:Musik
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:20270116-liesl@ebe-raus-aus-dem-haus
-DTSTAMP:20261217T054100Z
-DTSTART;TZID=Europe/Berlin:20270116T200000
-SUMMARY:LIESL – Schauspiel über Liesl Karlstadt
-LOCATION:Theater am Burgerfeld\, Münterstr. 5\, Markt Schwaben
-DESCRIPTION:Biografisches Schauspiel von Ferdinand Maurer. Einlass 19 Uhr. 
- VVK 16\,50 EUR\, AK 19 EUR.
-URL:https://www.theater-marktschwaben.de/liesl/
-CATEGORIES:Theater,Kultur
+UID:20270116-cajon-poing@ebe-raus-aus-dem-haus
+DTSTAMP:20261220T054015Z
+DTSTART;TZID=Europe/Berlin:20270116T093000
+DTEND;TZID=Europe/Berlin:20270116T123000
+SUMMARY:Cajonworkshop (Teil 1 von 2)
+LOCATION:VHS\, Friedensstr. 5\, Poing
+DESCRIPTION:Rhythmusworkshop ab 15 Jahren und für Erwachsene. 52 EUR für 
+ beide Termine. Zweiter Termin 23. Januar 9:30–12:30 Uhr. Anmeldung erfor
+ derlich.
+URL:https://www.vhs-vaterstetten.de/programm/spezielle-angebote/kurs/Cajonw
+ orkshop/W3442
+CATEGORIES:Workshop,Musik,Jugend
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:20270116-repaircafe-grafing@ebe-raus-aus-dem-haus
-DTSTAMP:20261217T054100Z
-DTSTART;TZID=Europe/Berlin:20270116T140000
-DTEND;TZID=Europe/Berlin:20270116T173000
-SUMMARY:RepairCafé Grafing
-LOCATION:Katholischer Pfarrsaal\, Kirchenplatz 1\, Grafing
-DESCRIPTION:Gemeinsam defekte Gegenstände reparieren. Letzte Annahme 17 Uh
- r.
-URL:https://familien-buergerzentrum-grafing.de/repaircafe.html
+UID:20270116-repaircafe-markt-schwaben@ebe-raus-aus-dem-haus
+DTSTAMP:20261221T054403Z
+DTSTART;TZID=Europe/Berlin:20270116T120000
+DTEND;TZID=Europe/Berlin:20270116T160000
+SUMMARY:RepairCafé Markt Schwaben
+LOCATION:Jugendzentrum Blues\, Markt Schwaben
+DESCRIPTION:Gemeinsam Fahrräder\, Kleidung\, Feinmechanik und Elektrogerä
+ te reparieren.
+URL:https://app.markt-schwaben.de/de/Veranstaltungen?doPage=1&doShowSearch=
+ 1&item=eventDate&limit=15&offset=15&useXsl=STRIPES&view=find
 CATEGORIES:Technik,Mitmachen
 STATUS:CONFIRMED
 END:VEVENT
@@ -205,6 +247,43 @@ CATEGORIES:Natur,Familie
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:20270116-repaircafe-grafing@ebe-raus-aus-dem-haus
+DTSTAMP:20261217T054100Z
+DTSTART;TZID=Europe/Berlin:20270116T140000
+DTEND;TZID=Europe/Berlin:20270116T173000
+SUMMARY:RepairCafé Grafing
+LOCATION:Katholischer Pfarrsaal\, Kirchenplatz 1\, Grafing
+DESCRIPTION:Gemeinsam defekte Gegenstände reparieren. Letzte Annahme 17 Uh
+ r.
+URL:https://familien-buergerzentrum-grafing.de/repaircafe.html
+CATEGORIES:Technik,Mitmachen
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270116-spielestadl-zorneding@ebe-raus-aus-dem-haus
+DTSTAMP:20261222T054831Z
+DTSTART;TZID=Europe/Berlin:20270116T140000
+DTEND;TZID=Europe/Berlin:20270116T180000
+SUMMARY:Spielestadl – Brettspiele für Jung und Alt
+LOCATION:Clubraum im Martinstadl\, Zorneding
+DESCRIPTION:Gesellschaftsspiele. Ende 18 Uhr.
+URL:https://www.vereine-zorneding.de/index.php/veranstaltungen
+CATEGORIES:Familie,Mitmachen
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270116-liesl@ebe-raus-aus-dem-haus
+DTSTAMP:20261217T054100Z
+DTSTART;TZID=Europe/Berlin:20270116T200000
+SUMMARY:LIESL – Schauspiel über Liesl Karlstadt
+LOCATION:Theater am Burgerfeld\, Münterstr. 5\, Markt Schwaben
+DESCRIPTION:Biografisches Schauspiel von Ferdinand Maurer. Einlass 19 Uhr. 
+ VVK 16\,50 EUR\, AK 19 EUR.
+URL:https://www.theater-marktschwaben.de/liesl/
+CATEGORIES:Theater,Kultur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:20270118-vogelstimmen@ebe-raus-aus-dem-haus
 DTSTAMP:20261219T054242Z
 DTSTART;TZID=Europe/Berlin:20270118T190000
@@ -231,21 +310,6 @@ CATEGORIES:Wissenschaft,Bildung
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:20270116-cajon-poing@ebe-raus-aus-dem-haus
-DTSTAMP:20261220T054015Z
-DTSTART;TZID=Europe/Berlin:20270116T093000
-DTEND;TZID=Europe/Berlin:20270116T123000
-SUMMARY:Cajonworkshop (Teil 1 von 2)
-LOCATION:VHS\, Friedensstr. 5\, Poing
-DESCRIPTION:Rhythmusworkshop ab 15 Jahren und für Erwachsene. 52 EUR für 
- beide Termine. Zweiter Termin 23. Januar 9:30–12:30 Uhr. Anmeldung erfor
- derlich.
-URL:https://www.vhs-vaterstetten.de/programm/spezielle-angebote/kurs/Cajonw
- orkshop/W3442
-CATEGORIES:Workshop,Musik,Jugend
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:20270120-mittwochskino-syrakus@ebe-raus-aus-dem-haus
 DTSTAMP:20261221T054403Z
 DTSTART;TZID=Europe/Berlin:20270120T200000
@@ -256,33 +320,6 @@ DESCRIPTION:Film von Lars Jessen über Freiheitssehnsucht in der DDR. Einla
  ss 19 Uhr. Abendkasse 7–10 EUR.
 URL:https://kultur-in-ebersberg.de/programm/spaziergang-nach-syrakus/
 CATEGORIES:Kino
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20270116-repaircafe-markt-schwaben@ebe-raus-aus-dem-haus
-DTSTAMP:20261221T054403Z
-DTSTART;TZID=Europe/Berlin:20270116T120000
-DTEND;TZID=Europe/Berlin:20270116T160000
-SUMMARY:RepairCafé Markt Schwaben
-LOCATION:Jugendzentrum Blues\, Markt Schwaben
-DESCRIPTION:Gemeinsam Fahrräder\, Kleidung\, Feinmechanik und Elektrogerä
- te reparieren.
-URL:https://app.markt-schwaben.de/de/Veranstaltungen?doPage=1&doShowSearch=
- 1&item=eventDate&limit=15&offset=15&useXsl=STRIPES&view=find
-CATEGORIES:Technik,Mitmachen
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20270115-musik-pur@ebe-raus-aus-dem-haus
-DTSTAMP:20261221T054403Z
-DTSTART;TZID=Europe/Berlin:20270115T190000
-SUMMARY:Musik Pur – Junge Talente live erleben
-LOCATION:Unterbräusaal\, Markt Schwaben
-DESCRIPTION:Junge Musikerinnen und Musiker präsentieren ihr Programm für 
- Jugend musiziert. Eintritt frei\, Spenden willkommen.
-URL:https://app.markt-schwaben.de/de/Veranstaltungen?doPage=1&doShowSearch=
- 1&item=eventDate&limit=15&offset=15&useXsl=STRIPES&view=find
-CATEGORIES:Jugend,Musik
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -310,18 +347,6 @@ CATEGORIES:Kabarett
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:20270116-spielestadl-zorneding@ebe-raus-aus-dem-haus
-DTSTAMP:20261222T054831Z
-DTSTART;TZID=Europe/Berlin:20270116T140000
-DTEND;TZID=Europe/Berlin:20270116T180000
-SUMMARY:Spielestadl – Brettspiele für Jung und Alt
-LOCATION:Clubraum im Martinstadl\, Zorneding
-DESCRIPTION:Gesellschaftsspiele. Ende 18 Uhr.
-URL:https://www.vereine-zorneding.de/index.php/veranstaltungen
-CATEGORIES:Familie,Mitmachen
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:20270122-popupchor@ebe-raus-aus-dem-haus
 DTSTAMP:20261223T054400Z
 DTSTART;TZID=Europe/Berlin:20270122T200000
@@ -335,19 +360,6 @@ CATEGORIES:Musik,Mitmachen
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:20270106-dav-wanderung@ebe-raus-aus-dem-haus
-DTSTAMP:20261223T054400Z
-DTSTART;TZID=Europe/Berlin:20270106T100000
-SUMMARY:Wanderung im Ebersberger Land
-LOCATION:Bahnhof Ebersberg
-DESCRIPTION:DAV Bergwandergruppe: 13 km über Ludwigshöhe und Egglburger S
- ee nach Kirchseeon. 5 EUR. Anmeldung erforderlich.
-URL:https://www.alpenverein-muenchen-oberland.de/bwg?gotoEvent=iTXRT2UcExAP
- pOPHaq1CxA
-CATEGORIES:Natur
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:20270123-mehrwertkneipe-standup@ebe-raus-aus-dem-haus
 DTSTAMP:20261224T151400Z
 DTSTART;TZID=Europe/Berlin:20270123T200000
@@ -356,6 +368,33 @@ LOCATION:Altes Kino\, Ebersberg
 DESCRIPTION:Stand-up-Comedy. Einlass 19 Uhr. Tickets online.
 URL:https://kultur-in-ebersberg.de/mehrwertkneipe-2026/
 CATEGORIES:Comedy,Kultur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270123-rotary-benefizgala@ebe-raus-aus-dem-haus
+DTSTAMP:20261225T054107Z
+DTSTART;TZID=Europe/Berlin:20270123T200000
+SUMMARY:Benefizgala mit Movimento und Grafing Hotstix
+LOCATION:Alter Speicher\, Ebersberg
+DESCRIPTION:Artistik\, Tanz und Percussion zugunsten des K
+ inderpalliativzentrums München. Einlass 19 Uhr.
+URL:https://iv50plus.de/wp-content/uploads/2026/12/Rotary-
+ Club-EG_Folder-Benefizgala_P.pdf
+CATEGORIES:Artistik,Tanz,Musik
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270124-swinging-sunday@ebe-raus-aus-dem-haus
+DTSTAMP:20261225T054107Z
+DTSTART;TZID=Europe/Berlin:20270124T180000
+DTEND;TZID=Europe/Berlin:20270124T210000
+SUMMARY:Swinging Sunday – Social Dance
+LOCATION:Altes Kino\, Ebersberg
+DESCRIPTION:Offener Swing-Tanzabend für alle Erfahrungsstu
+ fen. Eintritt frei.
+URL:https://kultur-in-ebersberg.de/programm/swinging-sunda
+ y-17/
+CATEGORIES:Tanz,Mitmachen
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
