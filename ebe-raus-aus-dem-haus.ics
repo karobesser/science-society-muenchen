@@ -202,6 +202,21 @@ CATEGORIES:Workshop,Musik,Jugend
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:20270116-bogenschiessen@ebe-raus-aus-dem-haus
+DTSTAMP:20261226T054656Z
+DTSTART;TZID=Europe/Berlin:20270116T100000
+DTEND;TZID=Europe/Berlin:20270116T160000
+SUMMARY:Bogenschießen für Anfänger (ab 10 Jahren)
+LOCATION:VHS Studio 1\, Baldhamer Str. 39\, Vaterstetten
+DESCRIPTION:Drei Termine laut aktueller Terminliste: 16. und 17. Januar 10
+ –16 Uhr sowie 23. Januar 10–13 Uhr. 129 EUR inklusive Material. Anmeld
+ ung erforderlich.
+URL:https://www.vhs-vaterstetten.de/programm/spezielle-angebote/kurs/Bogens
+ chiessen-fuer-Anfaenger/W1675
+CATEGORIES:Jugend,Workshop,Sport
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:20270116-repaircafe-markt-schwaben@ebe-raus-aus-dem-haus
 DTSTAMP:20261221T054403Z
 DTSTART;TZID=Europe/Berlin:20270116T120000
@@ -347,6 +362,18 @@ CATEGORIES:Kabarett
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:20270122-imkerei-klimawandel@ebe-raus-aus-dem-haus
+DTSTAMP:20261226T054656Z
+DTSTART;TZID=Europe/Berlin:20270122T190000
+SUMMARY:Imkerei und Klimawandel
+LOCATION:Hotel Eberherr\, Forstinning
+DESCRIPTION:Vortrag/Kurs mit Dominik Rutz beim Bienenzuchtverein Forstinnin
+ g.
+URL:https://bienenzuchtverein-forstinning.de/termine-2027/
+CATEGORIES:Natur,Bildung
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:20270122-popupchor@ebe-raus-aus-dem-haus
 DTSTAMP:20261223T054400Z
 DTSTART;TZID=Europe/Berlin:20270122T200000
@@ -381,6 +408,18 @@ DESCRIPTION:Artistik\, Tanz und Percussion zugunsten des K
 URL:https://iv50plus.de/wp-content/uploads/2026/12/Rotary-
  Club-EG_Folder-Benefizgala_P.pdf
 CATEGORIES:Artistik,Tanz,Musik
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270123-baerenball@ebe-raus-aus-dem-haus
+DTSTAMP:20261226T054656Z
+DTSTART;TZID=Europe/Berlin:20270123T200000
+SUMMARY:Bärenball – Bösewichte
+LOCATION:Stadthalle Grafing
+DESCRIPTION:Liveband Mixxtour und Tanzgruppen. Einlass 19 Uhr. Eintritt 10 
+ EUR\, Mitglieder 5 EUR.
+URL:https://www.stadthalle-grafing.de/
+CATEGORIES:Tanz,Kultur
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
