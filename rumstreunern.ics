@@ -479,4 +479,17 @@ URL:https://www.mcbw.de/
 CATEGORIES:Design,Festival
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:20270717-schall-im-schilf@rumstreunern.ics
+DTSTAMP:20261227T092856Z
+DTSTART;TZID=Europe/Berlin:20270717T120000
+DTEND;TZID=Europe/Berlin:20270718T010000
+SUMMARY:Schall im Schilf Festival 2027
+LOCATION:Garchinger See\, Garching bei München
+DESCRIPTION:Elektronisches Open Air am See mit House und Techno. Details
+  zum Line-up und Vorverkauf auf der Festivalwebsite.
+URL:https://www.schallimschilf.de/
+CATEGORIES:Musik,Festival,Open Air,Day Dancing
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
