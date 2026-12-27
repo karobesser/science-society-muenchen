@@ -451,4 +451,32 @@ URL:https://www.schoneberg.de/veranstaltung/ziggy-alberts-18-09-27-muenchen
 CATEGORIES:Musik,Konzert
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:20270505-dokfest@rumstreunern.ics
+DTSTAMP:20261227T092753Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270518
+SUMMARY:DOK.fest München 2027
+LOCATION:München\, verschiedene Kinos und Spielorte
+DESCRIPTION:42. Ausgabe mit internationalen Dokumentarfilmen und Premieren.
+  Erste Programmankündigungen ab März\; Vorverkauf ab 14. April. Digitale
+ s Zusatzprogramm vom 10. bis 23. Mai.
+URL:https://www.dokfest-muenchen.de/Festival
+CATEGORIES:Film,Festival
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270510-mcbw@rumstreunern.ics
+DTSTAMP:20261227T092753Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270517
+SUMMARY:Munich Creative Business Week – SIGNAL / NOISE
+LOCATION:München\, verschiedene Veranstaltungsorte
+DESCRIPTION:Designwoche mit kreativen Projekten rund um Orientierung in ein
+ er technologisierten Welt. Einzelne öffentliche Kultur- und Mitmachangebo
+ te ergänzen\, sobald das Programm feststeht.
+URL:https://www.mcbw.de/
+CATEGORIES:Design,Festival
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
