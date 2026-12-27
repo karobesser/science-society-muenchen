@@ -379,4 +379,76 @@ URL:https://www.adbk.de/de/aktuell/archiv-aktuell/lost-weekend-meets-art.ht
 CATEGORIES:Kunst,Ausstellung
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:20270121-luise-female-choreo@rumstreunern.ics
+DTSTAMP:20261227T092430Z
+DTSTART;TZID=Europe/Berlin:20270121T183000
+DTEND;TZID=Europe/Berlin:20270121T193000
+SUMMARY:Female Choreo – FLINTA* Tanzworkshop
+LOCATION:LUISE\, Ruppertstraße 5\, München
+DESCRIPTION:Tanzen mit Sandy: Aufwärmen und eine einfache Choreografie\, g
+ eeignet auch ohne Tanzerfahrung. Für FLINTA*. Kostenlos\, Anmeldung: info
+ @sandyjulia.de.
+URL:https://www.luise-kultur.de/termine/female-choreo/21-01-27
+CATEGORIES:Tanz,Workshop,Mitmachen
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270123-ladies-day-disco@rumstreunern.ics
+DTSTAMP:20261227T092430Z
+DTSTART;TZID=Europe/Berlin:20270123T140000
+DTEND;TZID=Europe/Berlin:20270123T200000
+SUMMARY:Ladies Day Disco – Day Dancing für einen guten Zweck
+LOCATION:P1\, Prinzregentenstraße 1\, München
+DESCRIPTION:Tanznachmittag mit DJs und Tanzperformances von Frauen. Tickete
+ rlöse gehen an We Rise Together gUG zur Unterstützung von Frauen mit Gew
+ alterfahrung. Einlass 13:30 Uhr\; Tickets nur online laut Veranstalter.
+URL:https://eventfrog.de/de/p/tanz/tanz/ladies-day-disco-muenchen-752962823
+ 3140014856.html
+CATEGORIES:Tanz,Musik,Day Dancing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270204-adbk-diplomausstellung@rumstreunern.ics
+DTSTAMP:20261227T092430Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270210
+SUMMARY:Diplomausstellung 2027 – Freie Kunst
+LOCATION:Akademie der Bildenden Künste München\, München
+DESCRIPTION:Abschlussarbeiten der Freien Kunst. Eröffnung am 4. Februar mi
+ t Diplomverleihung\; Ausstellung vom 5. bis 9. Februar. Öffnungszeiten un
+ d Details noch beim Veranstalter prüfen.
+URL:https://www.adbk.de/de/studium/studienorganisation/termine.html
+CATEGORIES:Kunst,Ausstellung
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270731-greenfields-open-air@rumstreunern.ics
+DTSTAMP:20261227T092430Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Greenfields Open Air – elektronische Musik
+LOCATION:Galopprennbahn München-Riem\, München
+DESCRIPTION:Sommer-Open-Air mit House und Techno auf zwei Bühnen. Bestäti
+ gt sind Paul Kalkbrenner (live)\, Chris Stussy und Nina Kraviz. Genauere S
+ pielzeiten beim Veranstalter prüfen.
+URL:https://www.greenfields-openair.de/line-up/
+CATEGORIES:Musik,Festival,Open Air
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270918-ziggy-alberts@rumstreunern.ics
+DTSTAMP:20261227T092430Z
+DTSTART;TZID=Europe/Berlin:20270918T200000
+SUMMARY:Ziggy Alberts – Twin Flames Tour
+LOCATION:Isarphilharmonie\, Gasteig HP8\, Hans-Preißinger-Straße 8\, Mün
+ chen
+DESCRIPTION:Lieblingsact! Australischer Singer-Songwriter mit seiner Twin F
+ lames Tour. Einlass 19 Uhr. Tickets laut Konzertveranstalter ab 49\,95 Eur
+ o inklusive Gebühren.
+URL:https://www.schoneberg.de/veranstaltung/ziggy-alberts-18-09-27-muenchen
+ -isarphilharmonie/
+CATEGORIES:Musik,Konzert
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
