@@ -959,4 +959,66 @@ DESCRIPTION:Englischsprachiger Vortrag von Ali Aslan Gümüşay über Zukun
 URL:https://www.cas.lmu.de/de/veranstaltungen/veranstaltung/futures-academi
  a-b45ac599.html
 END:VEVENT
+BEGIN:VEVENT
+UID:20270112T161500-urban-trees@science-society-muenchen
+DTSTAMP:20261228T053350Z
+DTSTART;TZID=Europe/Berlin:20270112T161500
+DTEND;TZID=Europe/Berlin:20270112T170000
+SUMMARY:The cooling potential of urban trees
+LOCATION:Meteorologisches Institut der LMU\, Hörsaal B101\, Theresienstra
+ ße 39\, München
+DESCRIPTION:Meteorologisches Kolloquium über die Kühlwirkung von Stadtbä
+ umen.
+URL:https://www.dmg-ev.de/veranstaltungen/meteorologisches-kolloquium-45/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270114T190000-ian-shapiro@science-society-muenchen
+DTSTAMP:20261228T053350Z
+DTSTART;TZID=Europe/Berlin:20270114T190000
+DTEND;TZID=Europe/Berlin:20270114T203000
+SUMMARY:Ian Shapiro: After the Fall – How Politicians Broke Our World
+LOCATION:Amerikahaus\, Karolinenplatz 3\, München
+DESCRIPTION:Englisches Gespräch über die Krise der Demokratie. Eintritt f
+ rei\, Anmeldung erbeten.
+URL:https://www.yaleclub.de/events/an-evening-in-munich-with-prof-ian-shapi
+ ro/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270116T140000-eksperyment@science-society-muenchen
+DTSTAMP:20261228T053350Z
+DTSTART;TZID=Europe/Berlin:20270116T140000
+SUMMARY:Eksperyment – Was wir aus Polens Kampf gegen den Rechtspopulismus
+  lernen können
+LOCATION:Gasteig Motorama\, Future Lab\, München
+DESCRIPTION:Lesung und Gespräch mit Martin Adam. Eintritt frei.
+URL:https://www.gasteig.de/veranstaltungen/eksperyment/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270120T190000-logistik@science-society-muenchen
+DTSTAMP:20261228T053350Z
+DTSTART;TZID=Europe/Berlin:20270120T190000
+DTEND;TZID=Europe/Berlin:20270120T203000
+SUMMARY:Logistik zur Vernetzung der Welt
+LOCATION:Deutsches Museum\, Auditorium\, Museumsinsel 1\, München
+DESCRIPTION:Vortrag über resiliente Lieferketten\, KI und Robotik. Tickets
+  ab Montag vor dem Vortrag. Livestream verfügbar.
+URL:https://www.deutsches-museum.de/museumsinsel/programm/veranstaltung/log
+ istik-zur-vernetzung-der-welt
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270127T190000-humans-in-space@science-society-muenchen
+DTSTAMP:20261228T053350Z
+DTSTART;TZID=Europe/Berlin:20270127T190000
+SUMMARY:Humans in Space
+LOCATION:Center for Advanced Studies LMU\, Seestraße 13\, München
+DESCRIPTION:Masaaki Murakami über Weltraumimmunologie. Anmeldung unter inf
+ o@cas.lmu.de.
+URL:https://www.cas.lmu.de/de/veranstaltungen/veranstaltung/humans-in-space
+ -f7bc9011.html
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
