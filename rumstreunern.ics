@@ -492,4 +492,59 @@ URL:https://www.schallimschilf.de/
 CATEGORIES:Musik,Festival,Open Air,Day Dancing
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:20270107-hofspielhaus-wallace@rumstreunern.ics
+DTSTAMP:20261228T055636Z
+DTSTART;TZID=Europe/Berlin:20270107T200000
+DTEND;TZID=Europe/Berlin:20270107T220000
+SUMMARY:Schrecklich amüsant – aber in Zukunft ohne mich
+LOCATION:Hofspielhaus\, Falkenturmstraße 8\, München
+DESCRIPTION:Satirische Kreuzfahrt nach David Foster Wallace mit Live-Musik 
+ und einem Blick auf den gesellschaftlichen Amüsierzwang.
+URL:https://www.hofspielhaus.de/stuecke/schrecklich-amuesant-aber-in-zukunf
+ t-ohne-mich/
+CATEGORIES:Theater,Performance
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270109-bergson-technosinfonie@rumstreunern.ics
+DTSTAMP:20261228T055636Z
+DTSTART;TZID=Europe/Berlin:20270109T203000
+DTEND;TZID=Europe/Berlin:20270109T214500
+SUMMARY:Eine Technosinfonie – Jazzrausch Bigband & Bergson Phil’
+LOCATION:Bergson Kunstkraftwerk\, Elektra Tonquartier\, München
+DESCRIPTION:Klassik und Techno treffen auf Metal und filmische Klangwelten 
+ mit räumlicher Audioinszenierung. Auch um 18:30 Uhr.
+URL:https://bergson.com/programm
+CATEGORIES:Musik,Performance
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270116-macrokosmos-werkschau@rumstreunern.ics
+DTSTAMP:20261228T055636Z
+DTSTART;TZID=Europe/Berlin:20270116T140000
+DTEND;TZID=Europe/Berlin:20270116T190000
+SUMMARY:MACROKOSMOS – Design-Werkschau
+LOCATION:Macromedia Hochschule\, Sandstraße 9\, München
+DESCRIPTION:Abschlussprojekte aus Kommunikationsdesign\, Animation und Game
+  Design. Eintritt frei. Einlass nur bis 15 Uhr.
+URL:https://luma.com/ezhq6nir
+CATEGORIES:Design,Ausstellung
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270112-what-the-city-spaziergang@rumstreunern.ics
+DTSTAMP:20261228T055636Z
+DTSTART;TZID=Europe/Berlin:20270112T160000
+SUMMARY:What the City – Ausstellung und Stadtspaziergang
+LOCATION:Münchner Stadtmuseum\, München
+DESCRIPTION:MVHS-Führung mit Ausstellungsbesuch und Stadtrundgang zu Persp
+ ektiven auf München.
+URL:https://www.muenchner-stadtmuseum.de/veranstaltungen/details?cHash=78cb
+ 248c0b624720460a0a794f251dd4&tx_mstmevents_mstmeventlist%5Baction%5D=list&
+ tx_mstmevents_mstmeventlist%5Bcontroller%5D=Event&tx_mstmevents_mstmeventl
+ ist%5BuserMonth%5D=1&tx_mstmevents_mstmeventlist%5BuserYear%5D=2027
+CATEGORIES:Kunst,Stadtentdeckung
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
