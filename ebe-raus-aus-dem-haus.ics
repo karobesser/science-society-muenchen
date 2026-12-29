@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20261227-swing-lyons@ebe-raus-aus-dem-haus
-DTSTAMP:20261128T054434Z
-DTSTART;TZID=Europe/Berlin:20261227T200000
-DTEND;TZID=Europe/Berlin:20261227T230000
-SUMMARY:Swing-Party mit den Swing Lyons
-LOCATION:Altes Kino\, Eberhardstraße 3\, Ebersberg
-DESCRIPTION:Deutsch-französische Gypsy-Swing-Band. Schnupper-Tanzkurs 19
- –20 Uhr\, Einlass 18:30 Uhr. Tickets beim Veranstalter.
-URL:https://kultur-in-ebersberg.de/programm/swing-konzert-mit-den-swing-lyo
- ns/
-CATEGORIES:Musik,Tanz
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:20261231-silvesterwandern-steinhoering@ebe-raus-aus-dem-haus
 DTSTAMP:20261206T054209Z
 DTSTART;TZID=Europe/Berlin:20261231T140000
@@ -87,6 +73,19 @@ LOCATION:Marktplatz Kirchseeon
 DESCRIPTION:Traditionelles Maskenbrauchtum des Perschtenbunds Soj.
 URL:https://www.kirchseeon.de/veranstaltungen/grosse-rauhnacht/
 CATEGORIES:Brauchtum
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-raunacht-moos@ebe-raus-aus-dem-haus
+DTSTAMP:20261229T054434Z
+DTSTART;TZID=Europe/Berlin:20270103T130000
+DTEND;TZID=Europe/Berlin:20270103T220000
+SUMMARY:Raunacht im Moos
+LOCATION:Poststadl\, Walkstraße 23\, Markt Schwaben
+DESCRIPTION:Familienfreundliches Winterbrauchtum mit Spaziergang\, Perchten
+ \, Jagdhornbläsern und Ponyreiten. Ungefähr 13–22 Uhr. Eintritt frei.
+URL:https://zukunft-marktschwaben.de/raunacht/
+CATEGORIES:Brauchtum,Familie,Natur
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -144,9 +143,22 @@ DTEND;TZID=Europe/Berlin:20270112T180000
 SUMMARY:Blues spielt! NextGen
 LOCATION:Jugendzentrum Blues\, Markt Schwaben
 DESCRIPTION:Brett- und Kartenspieltreff für etwa 10–18-Jährige.
-URL:https://app.markt-schwaben.de/de/Veranstaltungen/Veranstaltung?id=4388
- &item=eventDate&view=publish
+URL:https://app.markt-schwaben.de/de/Veranstaltungen/Veranstaltung?id=4388&
+ item=eventDate&view=publish
 CATEGORIES:Jugend,Mitmachen
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270112-darius-braun@ebe-raus-aus-dem-haus
+DTSTAMP:20261229T054434Z
+DTSTART;TZID=Europe/Berlin:20270112T193000
+DTEND;TZID=Europe/Berlin:20270112T210000
+SUMMARY:Darius Braun: Vom Gegenwind getragen
+LOCATION:Stadtbücherei Grafing
+DESCRIPTION:Lesung und Foto-Show über den Umgang mit Rückschlägen.
+URL:https://grafing.de/kultur-bildung-soziales/kultur-unterhaltung/stadtbue
+ cherei
+CATEGORIES:Literatur,Kultur
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -214,6 +226,19 @@ DESCRIPTION:Drei Termine laut aktueller Terminliste: 16. und 17. Januar 10
 URL:https://www.vhs-vaterstetten.de/programm/spezielle-angebote/kurs/Bogens
  chiessen-fuer-Anfaenger/W1675
 CATEGORIES:Jugend,Workshop,Sport
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270116-papierobjekt-forstinning@ebe-raus-aus-dem-haus
+DTSTAMP:20261229T054434Z
+DTSTART;TZID=Europe/Berlin:20270116T110000
+DTEND;TZID=Europe/Berlin:20270116T170000
+SUMMARY:Papierobjekt Schachtel – Buchbinden mal anders
+LOCATION:boesner\, Forstinning
+DESCRIPTION:Kreativworkshop mit Antonia Rottenkolber. Kosten und Anmeldung 
+ beim Veranstalter.
+URL:https://www.boesner.com/unsere-standorte/forstinning/veranstaltungen
+CATEGORIES:Workshop,Kunst
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -394,8 +419,9 @@ DTSTAMP:20261224T151400Z
 DTSTART;TZID=Europe/Berlin:20270123T200000
 SUMMARY:MehrwertKneipe – StandUpComedy – Januar
 LOCATION:Altes Kino\, Ebersberg
-DESCRIPTION:Stand-up-Comedy. Einlass 19 Uhr. Tickets online.
-URL:https://kultur-in-ebersberg.de/mehrwertkneipe-2026/
+DESCRIPTION:Sechs Comedians und Newcomer. Einlass 19 Uhr. VVK 10–20 EUR.
+URL:https://kultur-in-ebersberg.de/programm/mehrwertkneipe-standupcomedy-ja
+ nuar/
 CATEGORIES:Comedy,Kultur
 STATUS:CONFIRMED
 END:VEVENT
@@ -405,10 +431,10 @@ DTSTAMP:20261225T054107Z
 DTSTART;TZID=Europe/Berlin:20270123T200000
 SUMMARY:Benefizgala mit Movimento und Grafing Hotstix
 LOCATION:Alter Speicher\, Ebersberg
-DESCRIPTION:Artistik\, Tanz und Percussion zugunsten des K
- inderpalliativzentrums München. Einlass 19 Uhr.
-URL:https://iv50plus.de/wp-content/uploads/2026/12/Rotary-
- Club-EG_Folder-Benefizgala_P.pdf
+DESCRIPTION:Artistik\, Tanz und Percussion zugunsten des Kinderpalliativzen
+ trums München. Einlass 19 Uhr.
+URL:https://iv50plus.de/wp-content/uploads/2026/12/Rotary-Club-EG_Folder-Be
+ nefizgala_P.pdf
 CATEGORIES:Artistik,Tanz,Musik
 STATUS:CONFIRMED
 END:VEVENT
@@ -431,10 +457,9 @@ DTSTART;TZID=Europe/Berlin:20270124T180000
 DTEND;TZID=Europe/Berlin:20270124T210000
 SUMMARY:Swinging Sunday – Social Dance
 LOCATION:Altes Kino\, Ebersberg
-DESCRIPTION:Offener Swing-Tanzabend für alle Erfahrungsstu
- fen. Eintritt frei.
-URL:https://kultur-in-ebersberg.de/programm/swinging-sunda
- y-17/
+DESCRIPTION:Offener Swing-Tanzabend für alle Erfahrungsstufen. Eintritt fr
+ ei.
+URL:https://kultur-in-ebersberg.de/programm/swinging-sunday-17/
 CATEGORIES:Tanz,Mitmachen
 STATUS:CONFIRMED
 END:VEVENT
@@ -451,6 +476,31 @@ URL:https://www.vhs-ebersberger-land.de/p/gesellschaft/weltpolitik-aktuelle
  s-konfliktgeschehen/impuls-einordnung-und-offene-diskussion-649-C-262-1040
  0A
 CATEGORIES:Gesellschaft,Bildung
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270127-mittwochskino-silent-friend@ebe-raus-aus-dem-haus
+DTSTAMP:20261229T054434Z
+DTSTART;TZID=Europe/Berlin:20270127T200000
+DTEND;TZID=Europe/Berlin:20270127T222700
+SUMMARY:Mittwochskino: SILENT FRIEND
+LOCATION:Altes Kino\, Ebersberg
+DESCRIPTION:Film von Ildikó Enyedi über einen Ginkgobaum und drei menschl
+ iche Lebensgeschichten. Einlass 19 Uhr. 7–10 EUR\, Online-Reservierung.
+URL:https://kultur-in-ebersberg.de/programm/silent-friend/
+CATEGORIES:Kino
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270128-ulan-bator@ebe-raus-aus-dem-haus
+DTSTAMP:20261229T054434Z
+DTSTART;TZID=Europe/Berlin:20270128T200000
+SUMMARY:Ulan & Bator – ÜBERRASCHUNGSZWEI
+LOCATION:Altes Kino\, Ebersberg
+DESCRIPTION:Experimentelle Komik und absurdes Theater. Einlass 19 Uhr. VVK 
+ 23\,50–27\,50 EUR.
+URL:https://kultur-in-ebersberg.de/programm/ulan-bator-ueberraschungszwei/
+CATEGORIES:Comedy,Theater
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
