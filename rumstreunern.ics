@@ -547,4 +547,42 @@ URL:https://www.muenchner-stadtmuseum.de/veranstaltungen/details?cHash=78cb
 CATEGORIES:Kunst,Stadtentdeckung
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:20270127-contact-jam@rumstreunern.ics
+DTSTAMP:20261229T073400Z
+DTSTART;TZID=Europe/Berlin:20270127T190000
+DTEND;TZID=Europe/Berlin:20270127T210000
+SUMMARY:Pop Up Contact Jam – Tanzimprovisation
+LOCATION:LUISE\, Ruppertstraße 5\, München
+DESCRIPTION:Offener Raum für Bewegung und improvisierten Tanz.
+URL:https://www.luise-kultur.de/termine
+CATEGORIES:Tanz,Mitmachen
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270127-utopien@rumstreunern.ics
+DTSTAMP:20261229T073400Z
+DTSTART;TZID=Europe/Berlin:20270127T200000
+SUMMARY:Utopien – Diary Of Hope
+LOCATION:Habibi Kiosk\, München
+DESCRIPTION:Ein Abend von und mit Anne Jelena Schulte im Schwerpunkt Patr
+ iarchat verlernen! Eintritt frei.
+URL:https://www.muenchner-kammerspiele.de/simple/mk-forscht/1196-habibi-k
+ iosk
+CATEGORIES:Theater,Performance
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270128-enjoy-schatz@rumstreunern.ics
+DTSTAMP:20261229T073400Z
+DTSTART;TZID=Europe/Berlin:20270128T200000
+DTEND;TZID=Europe/Berlin:20270128T214000
+SUMMARY:Enjoy Schatz – Theater nach Jovana Reisinger
+LOCATION:Münchner Kammerspiele\, Therese-Giehse-Halle
+DESCRIPTION:Inszenierung von Sarah Kohm im Schwerpunkt Patriarchat verler
+ nen!
+URL:https://www.muenchner-kammerspiele.de/simple/programm/
+CATEGORIES:Theater
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
