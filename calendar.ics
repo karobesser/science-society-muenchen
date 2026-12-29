@@ -331,8 +331,8 @@ DESCRIPTION:Gender Salon mit Soziologin Andrea Newerla über alternative Fo
  rmen des Zusammenlebens und die gesellschaftliche Dominanz romantischer Pa
  arbeziehungen. Eintritt 4 EUR\; Einlass 19:30–19:55 Uhr. Veranstalterinf
  o: https://www.soziologie.lmu.de/de/lehrbereiche/lb-05/gender-salon/
-URL:https://www.soziologie.lmu.de/de/aktuelles/veranstaltungsuebersicht/v
- eranstaltung/gender-salon-mit-andrea-newerla-soziologin-7cd67053.html
+URL:https://www.soziologie.lmu.de/de/aktuelles/veranstaltungsuebersicht/ver
+ anstaltung/gender-salon-mit-andrea-newerla-soziologin-7cd67053.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -600,12 +600,12 @@ UID:20261212-1900-stonehenge-archaeoastronomie@science-society-muenchen
 DTSTAMP:20261112T053000Z
 DTSTART;TZID=Europe/Berlin:20261212T190000
 SUMMARY:Stonehenge – Spannende Funde und bleibende Rätsel
-LOCATION:Volkssternwarte München\, Gisela-Stein-Straße Ecke Ludwig-Jung
- -Straße\, 81671 München
-DESCRIPTION:Vortrag von Dr. Michael A. Rappenglück über Archäoastronom
- ie\, archäologische Befunde und die Rekonstruktion astronomischer Bezü
- ge von Stonehenge. Ticketverkauf beginnt am 15. November um 12 Uhr. Weit
- ere Informationen: https://sternwarte-muenchen.de/event-vsw/stonehenge/
+LOCATION:Volkssternwarte München\, Gisela-Stein-Straße Ecke Ludwig-Jung-S
+ traße\, 81671 München
+DESCRIPTION:Vortrag von Dr. Michael A. Rappenglück über Archäoastronomie
+ \, archäologische Befunde und die Rekonstruktion astronomischer Bezüge v
+ on Stonehenge. Ticketverkauf beginnt am 15. November um 12 Uhr. Weitere In
+ formationen: https://sternwarte-muenchen.de/event-vsw/stonehenge/
 URL:https://sternwarte-muenchen.de/event-vsw/stonehenge/
 STATUS:CONFIRMED
 END:VEVENT
@@ -614,12 +614,12 @@ UID:20261204-2000-ausserirdisches-leben@science-society-muenchen
 DTSTAMP:20261113T052900Z
 DTSTART;TZID=Europe/Berlin:20261204T200000
 SUMMARY:Außerirdisches Leben – Astrobiologie und SETI
-LOCATION:Volkssternwarte München\, Gisela-Stein-Str. Ecke Ludwig-Jung-St
- r.\, 81671 München
-DESCRIPTION:Vortrag von Paul Salazar über Astrobiologie\, Raumsonden und
-  Radioastronomie bei der Suche nach außerirdischem Leben. Anschließend
-  bei gutem Wetter Teleskopbeobachtung. Eintritt 10 EUR\, ermäßigt 7 EU
- R. Voranmeldung/Ticket erforderlich.
+LOCATION:Volkssternwarte München\, Gisela-Stein-Str. Ecke Ludwig-Jung-Str.
+ \, 81671 München
+DESCRIPTION:Vortrag von Paul Salazar über Astrobiologie\, Raumsonden und R
+ adioastronomie bei der Suche nach außerirdischem Leben. Anschließend bei
+  gutem Wetter Teleskopbeobachtung. Eintritt 10 EUR\, ermäßigt 7 EUR. Vor
+ anmeldung/Ticket erforderlich.
 URL:https://sternwarte-muenchen.de/event-vsw/ausserirdisch/
 STATUS:CONFIRMED
 END:VEVENT
@@ -630,11 +630,11 @@ DTSTART;TZID=Europe/Berlin:20261201T184500
 DTEND;TZID=Europe/Berlin:20261201T220000
 SUMMARY:TEDxMünchen meets SZ – KI: After The Fear
 LOCATION:Ten Towers\, Dingolfinger Str. 1–15\, 81673 München
-DESCRIPTION:TEDxSalon mit der Süddeutschen Zeitung: Talks\, Diskussionen
-  und interaktive Formate über Chancen\, Risiken und gesellschaftliche F
- olgen künstlicher Intelligenz\, darunter Demokratie\, Wahrheit und Arbe
- itswelt. Einlass ab 18:00 Uhr. Tickets über die offizielle Veranstaltun
- gsseite: https://www.tedxmuenchen.com/salon2026/tedxmeetssz
+DESCRIPTION:TEDxSalon mit der Süddeutschen Zeitung: Talks\, Diskussionen u
+ nd interaktive Formate über Chancen\, Risiken und gesellschaftliche Folge
+ n künstlicher Intelligenz\, darunter Demokratie\, Wahrheit und Arbeitswel
+ t. Einlass ab 18:00 Uhr. Tickets über die offizielle Veranstaltungsseite:
+  https://www.tedxmuenchen.com/salon2026/tedxmeetssz
 URL:https://www.tedxmuenchen.com/salon2026/tedxmeetssz
 STATUS:CONFIRMED
 END:VEVENT
@@ -643,14 +643,13 @@ UID:20261117-1900-applied-science-slam-14@science-society-muenchen
 DTSTAMP:20261116T215500Z
 DTSTART;TZID=Europe/Berlin:20261117T190000
 SUMMARY:Applied Science Slam Vol. 14 – Hochschule München
-LOCATION:Hochschule München\, Lothstraße 34\, Raum G 0.01 (EG)\, Münch
- en
-DESCRIPTION:Vier Forschende präsentieren in kurzen unterhaltsamen Beitr
- ägen ihre Forschung zu Wasserkraft-Turbinen\, Biozementierung\, Robusth
- eit dynamischer Systeme und Muskel-Computer-Interfaces. Moderation: Geor
- g Eggers und Michael Sachs. Kostenlos\; keine Anmeldung erforderlich\; E
- inlass ab 18:30 Uhr. Offizielle Details: https://hm.edu/aktuelles/news/n
- ews_detailseite_550528.de.html
+LOCATION:Hochschule München\, Lothstraße 34\, Raum G 0.01 (EG)\, München
+DESCRIPTION:Vier Forschende präsentieren in kurzen unterhaltsamen Beiträg
+ en ihre Forschung zu Wasserkraft-Turbinen\, Biozementierung\, Robustheit d
+ ynamischer Systeme und Muskel-Computer-Interfaces. Moderation: Georg Egger
+ s und Michael Sachs. Kostenlos\; keine Anmeldung erforderlich\; Einlass ab
+  18:30 Uhr. Offizielle Details: https://hm.edu/aktuelles/news/news_details
+ eite_550528.de.html
 URL:https://hm.edu/aktuelles/news/news_detailseite_550528.de.html
 STATUS:CONFIRMED
 END:VEVENT
@@ -660,30 +659,30 @@ DTSTAMP:20261117T053209Z
 DTSTART;TZID=Europe/Berlin:20261123T180000
 SUMMARY:Lectures for Future – Energiespeicherung der Zukunft
 LOCATION:LMU München\, Luisenstraße 37\, Hörsaal C106\, München
-DESCRIPTION:Öffentliche Ringvorlesung mit Prof. Dr. Maximilian Fichtner 
- über Batterien als zentrale Elemente der Energiewende. Auch online übe
- r Zoom zugänglich. Offizielle Informationen: https://hm.edu/hochschule_
- muenchen/nachhaltigkeit_1/ringvorlesung_hm_lectures_for_future_1/ringvor
- lesung_hm_lectures_for_future.de.html
-URL:https://hm.edu/hochschule_muenchen/nachhaltigkeit_1/ringvorlesung_hm_
- lectures_for_future_1/ringvorlesung_hm_lectures_for_future.de.html
+DESCRIPTION:Öffentliche Ringvorlesung mit Prof. Dr. Maximilian Fichtner ü
+ ber Batterien als zentrale Elemente der Energiewende. Auch online über Zo
+ om zugänglich. Offizielle Informationen: https://hm.edu/hochschule_muench
+ en/nachhaltigkeit_1/ringvorlesung_hm_lectures_for_future_1/ringvorlesung_h
+ m_lectures_for_future.de.html
+URL:https://hm.edu/hochschule_muenchen/nachhaltigkeit_1/ringvorlesung_hm_le
+ ctures_for_future_1/ringvorlesung_hm_lectures_for_future.de.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:20261130-1800-lectures-for-future@science-society-muenchen
 DTSTAMP:20261117T053209Z
 DTSTART;TZID=Europe/Berlin:20261130T180000
-SUMMARY:Lectures for Future – Wer bezahlt den Preis für ein 3-Euro-T-S
- hirt?
-LOCATION:Hochschule München\, Lothstraße 64\, Hörsaal Roter Würfel R 
- 1.046\, München
-DESCRIPTION:Öffentliche Ringvorlesung mit Prof. Dr. Sina Hardaker über 
- Wertschöpfung\, Abfall und Ungleichheiten im Zeitalter von Temu\, Amazo
- n und Co. Auch online über Zoom zugänglich. Offizielle Informationen: 
- https://hm.edu/aktuelles/veranstaltungen/veranstaltung_detailseite_54790
- 4.de.html
-URL:https://hm.edu/aktuelles/veranstaltungen/veranstaltung_detailseite_54
- 7904.de.html
+SUMMARY:Lectures for Future – Wer bezahlt den Preis für ein 3-Euro-T-Shi
+ rt?
+LOCATION:Hochschule München\, Lothstraße 64\, Hörsaal Roter Würfel R 1.
+ 046\, München
+DESCRIPTION:Öffentliche Ringvorlesung mit Prof. Dr. Sina Hardaker über We
+ rtschöpfung\, Abfall und Ungleichheiten im Zeitalter von Temu\, Amazon un
+ d Co. Auch online über Zoom zugänglich. Offizielle Informationen: https:
+ //hm.edu/aktuelles/veranstaltungen/veranstaltung_detailseite_547904.de.htm
+ l
+URL:https://hm.edu/aktuelles/veranstaltungen/veranstaltung_detailseite_5479
+ 04.de.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -693,44 +692,44 @@ DTSTART;TZID=Europe/Berlin:20261125T190000
 DTEND;TZID=Europe/Berlin:20261125T203000
 SUMMARY:Daten, Sensoren und Quantenforschung – vier Einblicke
 LOCATION:Deutsches Museum\, Museumsinsel 1\, Auditorium\, München
-DESCRIPTION:Vier Forschungsimpulse der TUM zu maschinellem Lernen\, Weara
- bles\, Mikrosensoren und Quantensensorik. Livestream verfügbar. Weitere
-  Informationen: https://www.deutsches-museum.de/museumsinsel/programm/ve
- ranstaltung/daten-sensoren-und-quantenforschung
-URL:https://www.deutsches-museum.de/museumsinsel/programm/veranstaltung/d
- aten-sensoren-und-quantenforschung
+DESCRIPTION:Vier Forschungsimpulse der TUM zu maschinellem Lernen\, Wearabl
+ es\, Mikrosensoren und Quantensensorik. Livestream verfügbar. Weitere Inf
+ ormationen: https://www.deutsches-museum.de/museumsinsel/programm/veransta
+ ltung/daten-sensoren-und-quantenforschung
+URL:https://www.deutsches-museum.de/museumsinsel/programm/veranstaltung/dat
+ en-sensoren-und-quantenforschung
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:20261130T160000-asphalted@science-society-muenchen
 DTSTAMP:20261118T053300Z
 DTSTART;TZID=Europe/Berlin:20261130T160000
-SUMMARY:The Asphalted Planet: Caring for Broken Roads in the Age of Clima
- te Change
-LOCATION:Deutsches Museum\, Bibliotheksbau\, Seminarraum Forschung I\, M
- ünchen
-DESCRIPTION:Öffentliches Montagskolloquium mit Prof. Dr. Simone Müller 
- über Straßeninfrastruktur und Klimawandel. Online-Teilnahme möglich. 
- Weitere Informationen: https://www.deutsches-museum.de/forschung/forschu
- ngsinstitut/vortragsreihen/montagskolloquium
-URL:https://www.deutsches-museum.de/forschung/forschungsinstitut/vortrags
- reihen/montagskolloquium
+SUMMARY:The Asphalted Planet: Caring for Broken Roads in the Age of Climate
+  Change
+LOCATION:Deutsches Museum\, Bibliotheksbau\, Seminarraum Forschung I\, Mün
+ chen
+DESCRIPTION:Öffentliches Montagskolloquium mit Prof. Dr. Simone Müller ü
+ ber Straßeninfrastruktur und Klimawandel. Online-Teilnahme möglich. Weit
+ ere Informationen: https://www.deutsches-museum.de/forschung/forschungsins
+ titut/vortragsreihen/montagskolloquium
+URL:https://www.deutsches-museum.de/forschung/forschungsinstitut/vortragsre
+ ihen/montagskolloquium
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:20261214T160000-castle-bravo@science-society-muenchen
 DTSTAMP:20261118T053300Z
 DTSTART;TZID=Europe/Berlin:20261214T160000
-SUMMARY:Fallout and fallibility: The secret causes of Castle Bravo nuclea
- r disaster
-LOCATION:Deutsches Museum\, Bibliotheksbau\, Seminarraum Forschung I\, M
- ünchen
-DESCRIPTION:Öffentliches Montagskolloquium mit Prof. Dr. Alex Wellerstei
- n über die Castle-Bravo-Nuklearkatastrophe. Online-Teilnahme möglich. 
- Weitere Informationen: https://www.deutsches-museum.de/forschung/forschu
- ngsinstitut/vortragsreihen/montagskolloquium
-URL:https://www.deutsches-museum.de/forschung/forschungsinstitut/vortrags
- reihen/montagskolloquium
+SUMMARY:Fallout and fallibility: The secret causes of Castle Bravo nuclear 
+ disaster
+LOCATION:Deutsches Museum\, Bibliotheksbau\, Seminarraum Forschung I\, Mün
+ chen
+DESCRIPTION:Öffentliches Montagskolloquium mit Prof. Dr. Alex Wellerstein 
+ über die Castle-Bravo-Nuklearkatastrophe. Online-Teilnahme möglich. Weit
+ ere Informationen: https://www.deutsches-museum.de/forschung/forschungsins
+ titut/vortragsreihen/montagskolloquium
+URL:https://www.deutsches-museum.de/forschung/forschungsinstitut/vortragsre
+ ihen/montagskolloquium
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -739,15 +738,15 @@ DTSTAMP:20261119T053200Z
 DTSTART;TZID=Europe/Berlin:20261124T180000
 DTEND;TZID=Europe/Berlin:20261124T193000
 SUMMARY:Der Fettversteher kehrt zurück – TUM@Freising
-LOCATION:Lindenkeller Freising\, Oberhaus\, Veitsmüllerweg 2\, 85354 Fre
- ising
-DESCRIPTION:Öffentlicher Wissenschaftsvortrag von Prof. Alexander Bartel
- t aus der Reihe TUM@Freising über aktuelle Forschung zu Fettgewebe und 
- Stoffwechsel. Anschließende Diskussion. Eintritt frei\; keine Anmeldung
-  erforderlich. Offizielle Veranstaltungsseite: https://www.tum.de/aktuel
- les/veranstaltungen/details/der-fettversteher-kehrt-zurueck
-URL:https://www.tum.de/aktuelles/veranstaltungen/details/der-fettverstehe
- r-kehrt-zurueck
+LOCATION:Lindenkeller Freising\, Oberhaus\, Veitsmüllerweg 2\, 85354 Freis
+ ing
+DESCRIPTION:Öffentlicher Wissenschaftsvortrag von Prof. Alexander Bartelt 
+ aus der Reihe TUM@Freising über aktuelle Forschung zu Fettgewebe und Stof
+ fwechsel. Anschließende Diskussion. Eintritt frei\; keine Anmeldung erfor
+ derlich. Offizielle Veranstaltungsseite: https://www.tum.de/aktuelles/vera
+ nstaltungen/details/der-fettversteher-kehrt-zurueck
+URL:https://www.tum.de/aktuelles/veranstaltungen/details/der-fettversteher-
+ kehrt-zurueck
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -1019,6 +1018,34 @@ DESCRIPTION:Masaaki Murakami über Weltraumimmunologie. Anmeldung unter inf
  o@cas.lmu.de.
 URL:https://www.cas.lmu.de/de/veranstaltungen/veranstaltung/humans-in-space
  -f7bc9011.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270112T180000-frauengeschichten-mvhs@science-society-muenchen
+DTSTAMP:20261229T053000Z
+DTSTART;TZID=Europe/Berlin:20270112T180000
+DTEND;TZID=Europe/Berlin:20270112T193000
+SUMMARY:Münchner Frauengeschichten der Nachkriegszeit
+LOCATION:MVHS Einstein 28\, Einsteinstraße 28\, München
+DESCRIPTION:Gespräch mit OMAS GEGEN RECHTS über couragierte Frauen beim d
+ emokratischen Wiederaufbau. 4 EUR\; Anmeldung über MVHS\, X170016.
+URL:https://omasgegenrechtsmuenchen.de/events/geschichten-der-nachkriegszei
+ t/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270128T181500-klimi-lmu@science-society-muenchen
+DTSTAMP:20261229T053000Z
+DTSTART;TZID=Europe/Berlin:20270128T181500
+SUMMARY:Klimawandel. Migration. Verantwortung. Eine globale Grenzverschiebu
+ ng
+LOCATION:LMU\, Große Aula\, Geschwister-Scholl-Platz 1\, München
+DESCRIPTION:Öffentliches Fachforum mit Impulsvorträgen und Podiumsgesprä
+ ch über Klimawandel\, Migration und globale Gerechtigkeit. Anmeldung übe
+ r Veranstaltungsseite.
+URL:https://www.lmu.de/mzn/de/aktuelles/veranstaltungsuebersicht/veranstalt
+ ung/klimawandel-migration-verantwortung-eine-globale-grenzverschiebung-9b9
+ fc931.html
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
