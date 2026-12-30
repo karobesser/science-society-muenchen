@@ -312,6 +312,20 @@ CATEGORIES:Familie,Mitmachen
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:20270116-thaller-lacke@ebe-raus-aus-dem-haus
+DTSTAMP:20261230T054218Z
+DTSTART;TZID=Europe/Berlin:20270116T150000
+DTEND;TZID=Europe/Berlin:20270116T163000
+SUMMARY:Naturführung an der Thaller Lacke
+LOCATION:Pöring\, Am Weiher gegenüber Nr. 13
+DESCRIPTION:Führung des BUND Naturschutz. Anmeldung: zorneding@bund-naturs
+ chutz.de. Findet statt\, sofern keine Absage erfolgt.
+URL:https://ebersberg.bund-naturschutz.de/artenschutz/thaller-lacke/fuehrun
+ gen
+CATEGORIES:Natur,Bildung
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:20270116-liesl@ebe-raus-aus-dem-haus
 DTSTAMP:20261217T054100Z
 DTSTART;TZID=Europe/Berlin:20270116T200000
@@ -386,6 +400,19 @@ LOCATION:Alter Speicher\, Ebersberg
 DESCRIPTION:Kabarett.
 URL:https://kultur-in-ebersberg.de/
 CATEGORIES:Kabarett
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270121-stianghausratschn@ebe-raus-aus-dem-haus
+DTSTAMP:20261230T054218Z
+DTSTART;TZID=Europe/Berlin:20270121T200000
+SUMMARY:De Stianghausratsch’n – Musikkabarett
+LOCATION:Steinbergers Marktblick\, Marktplatz 10\, Glonn
+DESCRIPTION:Bayerische Lieder und humorvolle Alltagsgeschichten. Einlass 18
+  Uhr. 20 EUR zzgl. Onlinegebühren.
+URL:https://www.steinbergers-marktblick.de/index.php/termindetails/de-stian
+ ghausratsch-n.html
+CATEGORIES:Kabarett,Musik
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -501,6 +528,19 @@ DESCRIPTION:Experimentelle Komik und absurdes Theater. Einlass 19 Uhr. VVK
  23\,50–27\,50 EUR.
 URL:https://kultur-in-ebersberg.de/programm/ulan-bator-ueberraschungszwei/
 CATEGORIES:Comedy,Theater
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270129-duo-nova@ebe-raus-aus-dem-haus
+DTSTAMP:20261230T054218Z
+DTSTART;TZID=Europe/Berlin:20270129T190000
+DTEND;TZID=Europe/Berlin:20270129T210000
+SUMMARY:Duo Nova – Benefizkonzert
+LOCATION:Altes Kino\, Ebersberg
+DESCRIPTION:Gitarre und Bandoneon: Musik aus Lateinamerika und Spanien. 22
+ –27 EUR. Benefiz für Wings of Hope.
+URL:https://kultur-in-ebersberg.de/programm/duo-nova/
+CATEGORIES:Musik,Kultur
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
