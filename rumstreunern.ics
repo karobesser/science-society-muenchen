@@ -585,4 +585,53 @@ URL:https://www.muenchner-kammerspiele.de/simple/programm/
 CATEGORIES:Theater
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:20270119-un-bewusst@rumstreunern.ics
+DTSTAMP:20261230T060300Z
+DTSTART;TZID=Europe/Berlin:20270119T190000
+SUMMARY:Un | bewusst – Musik und KI in Echtzeit
+LOCATION:Saal X\, Gasteig HP8\, München
+DESCRIPTION:Experimentelle Performance der HMTM: Bewegung und Klang treff
+ en auf interaktive KI. Eintritt frei.
+URL:https://www.gasteig.de/veranstaltungen/un-bewusst/
+CATEGORIES:Performance,Musik
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270111-reigen-variationen@rumstreunern.ics
+DTSTAMP:20261230T060300Z
+DTSTART;TZID=Europe/Berlin:20270111T200000
+DTEND;TZID=Europe/Berlin:20270111T213000
+SUMMARY:Reigen. Variationen
+LOCATION:Marstall\, Residenztheater\, München
+DESCRIPTION:Anja Hilling verlegt Schnitzlers Reigen in den heutigen Engli
+ schen Garten. Einführung 19:30 Uhr.
+URL:https://www.residenztheater.de/marstall?month=2027-01
+CATEGORIES:Theater
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-angus-julia-stone@rumstreunern.ics
+DTSTAMP:20261230T060300Z
+DTSTART;TZID=Europe/Berlin:20270630T190000
+SUMMARY:Angus & Julia Stone – Tollwood
+LOCATION:Musik-Arena\, Olympiapark Süd\, München
+DESCRIPTION:Australisches Indie-Folk-Duo als ausgewähltes Sommerhighligh
+ t.
+URL:https://www.tollwood.de/veranstaltungsort/musik-arena/
+CATEGORIES:Musik,Konzert
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270717-meute@rumstreunern.ics
+DTSTAMP:20261230T060300Z
+DTSTART;TZID=Europe/Berlin:20270717T190000
+SUMMARY:MEUTE – Techno-Marching-Band
+LOCATION:Musik-Arena\, Olympiapark Süd\, München
+DESCRIPTION:Elektronische Tanzmusik mit akustischen Blas- und Schlaginstr
+ umenten.
+URL:https://www.tollwood.de/tollwood-sommerfestival/
+CATEGORIES:Musik,Konzert
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
