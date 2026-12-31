@@ -634,4 +634,56 @@ URL:https://www.tollwood.de/tollwood-sommerfestival/
 CATEGORIES:Musik,Konzert
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:20270110-kein-tanz-kein-fest@rumstreunern.ics
+DTSTAMP:20261231T060103Z
+DTSTART;TZID=Europe/Berlin:20270110T180000
+DTEND;TZID=Europe/Berlin:20270110T190000
+SUMMARY:kein Tanz kein Fest – Inszenierung der Übergänge
+LOCATION:PATHOS theater\, München
+DESCRIPTION:Performance des Kollektivs beige über Abschied\, alternde K
+ örper und Selbstbestimmung. Auch am 8. und 9. Januar um 20 Uhr. Regulä
+ r 25 Euro.
+URL:https://www.pathos.theater/veranstaltungen/2027/2027_01-02/01_08_kein
+ _Tanz_kein_Fest.php
+CATEGORIES:Theater,Performance
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270117-lowtzow-detektive@rumstreunern.ics
+DTSTAMP:20261231T060103Z
+DTSTART;TZID=Europe/Berlin:20270117T200000
+SUMMARY:Dirk von Lowtzow – Detektive
+LOCATION:Münchner Volkstheater\, Bühne 1
+DESCRIPTION:Kunstkritik und persönliche Texte treffen auf Lieder aus dre
+ i Jahrzehnten Tocotronic.
+URL:https://www.muenchner-volkstheater.de/programm/extra/dirk-von-lowtzow
+ -0
+CATEGORIES:Literatur,Musik
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270612-isle-of-summer@rumstreunern.ics
+DTSTAMP:20261231T060103Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Isle of Summer Festival
+LOCATION:Olympia-Reitanlage Riem\, München
+DESCRIPTION:Elektronisches Open Air auf vier Bühnen. Uhrzeiten und Line-
+ up beim Veranstalter prüfen.
+URL:https://www.isleofsummer.de/
+CATEGORIES:Musik,Festival,Open Air
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270623-jack-johnson@rumstreunern.ics
+DTSTAMP:20261231T060103Z
+DTSTART;TZID=Europe/Berlin:20270623T190000
+SUMMARY:Jack Johnson – Tollwood
+LOCATION:Musik-Arena\, Olympiapark Süd\, München
+DESCRIPTION:Akustisch geprägter Singer-Songwriter beim Sommerfestival.
+URL:https://www.tollwood.de/veranstaltungsort/musik-arena/
+CATEGORIES:Musik,Konzert
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
