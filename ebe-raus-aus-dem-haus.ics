@@ -27,6 +27,18 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:20270101-neujahrskonzert-grafing@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270101T170000
+SUMMARY:Neujahrskonzert – Oper\, Operette & Musical
+LOCATION:Stadthalle\, Jahnstr. 13\, Grafing
+DESCRIPTION:Melodien u. a. von Strauss\, Lehár und Puccini. Karten ab 30 E
+ UR.
+URL:https://www.stadthalle-grafing.de/
+CATEGORIES:Musik,Kultur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:20270102-spieletreff-glonn@ebe-raus-aus-dem-haus
 DTSTAMP:20261225T054107Z
 DTSTART;TZID=Europe/Berlin:20270102T140000
@@ -50,6 +62,19 @@ CATEGORIES:Brauchtum
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:20270103-maskeum-januar@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270103T100000
+DTEND;TZID=Europe/Berlin:20270103T160000
+SUMMARY:MASKEUM – Perchtenmasken und Brauchtum
+LOCATION:Maskeum\, Münchner Str. 19\, Kirchseeon
+DESCRIPTION:Sonntagsöffnung zur Perchtensaison. Interaktive Medienstatione
+ n und Masken. Eintritt kostenlos.
+URL:https://www.kirchseeon.de/veranstaltungen/maskeum-geoeffnet-03-01-27/
+CATEGORIES:Museum,Kultur,Familie
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:20270103-raunacht-moos@ebe-raus-aus-dem-haus
 DTSTAMP:20261229T054434Z
 DTSTART;TZID=Europe/Berlin:20270103T130000
@@ -60,6 +85,33 @@ DESCRIPTION:Familienfreundliches Winterbrauchtum mit Spaziergang\, Perchten
  \, Jagdhornbläsern und Ponyreiten. Ungefähr 13–22 Uhr. Eintritt frei.
 URL:https://zukunft-marktschwaben.de/raunacht/
 CATEGORIES:Brauchtum,Familie,Natur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-museum-medizinalwesen@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270103T140000
+DTEND;TZID=Europe/Berlin:20270103T160000
+SUMMARY:Sonderausstellung – Vom Leprosenhaus zur Arztpraxis
+LOCATION:Museum der Stadt Grafing\, Bahnhofstr. 10\, Grafing
+DESCRIPTION:Geschichte der medizinischen Versorgung im Grafinger Raum. Auss
+ tellung bis 7.2.2027\, regulär sonntags 14–16 Uhr und donnerstags 18–
+ 20 Uhr.
+URL:https://www.grafing.de/kultur-bildung-soziales/kultur-unterhaltung/Arch
+ ivMuseum/museum
+CATEGORIES:Museum,Kultur,Bildung
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-tante-emma-dilemma@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270105T193000
+SUMMARY:Tante Emma Dilemma – Theaterbagasch
+LOCATION:Bürgerhaus\, Geltinger Str. 43\, Pliening
+DESCRIPTION:Ländliche Komödie rund um einen Dorfladen. Karten ab 13 EUR.
+URL:https://www.eventim.de/eventseries/tante-emma-dilemma-buergerhaus-plien
+ ing-4308202/
+CATEGORIES:Theater,Kultur
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -88,6 +140,30 @@ CATEGORIES:Brauchtum,Familie
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:20270106-tante-emma-dilemma@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270106T180000
+SUMMARY:Tante Emma Dilemma – Theaterbagasch
+LOCATION:Bürgerhaus\, Geltinger Str. 43\, Pliening
+DESCRIPTION:Ländliche Komödie rund um einen Dorfladen. Karten ab 13 EUR.
+URL:https://www.eventim.de/eventseries/tante-emma-dilemma-buergerhaus-plien
+ ing-4308202/
+CATEGORIES:Theater,Kultur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-tante-emma-dilemma@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270108T193000
+SUMMARY:Tante Emma Dilemma – Theaterbagasch
+LOCATION:Bürgerhaus\, Geltinger Str. 43\, Pliening
+DESCRIPTION:Ländliche Komödie rund um einen Dorfladen. Karten ab 13 EUR.
+URL:https://www.eventim.de/eventseries/tante-emma-dilemma-buergerhaus-plien
+ ing-4308202/
+CATEGORIES:Theater,Kultur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:20270108-pam-pam-ida@ebe-raus-aus-dem-haus
 DTSTAMP:20261209T054500Z
 DTSTART;TZID=Europe/Berlin:20270108T200000
@@ -99,6 +175,18 @@ CATEGORIES:Musik
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:20270109-tante-emma-dilemma@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270109T193000
+SUMMARY:Tante Emma Dilemma – Theaterbagasch
+LOCATION:Bürgerhaus\, Geltinger Str. 43\, Pliening
+DESCRIPTION:Ländliche Komödie rund um einen Dorfladen. Karten ab 13 EUR.
+URL:https://www.eventim.de/eventseries/tante-emma-dilemma-buergerhaus-plien
+ ing-4308202/
+CATEGORIES:Theater,Kultur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:20270109-abdelkarim@ebe-raus-aus-dem-haus
 DTSTAMP:20261210T054500Z
 DTSTART;TZID=Europe/Berlin:20270109T200000
@@ -107,6 +195,32 @@ LOCATION:Altes Kino\, Ebersberg
 DESCRIPTION:Comedy und Kabarett. Einlass 19 Uhr. VVK 25–29 EUR.
 URL:https://kultur-in-ebersberg.de/programm/abdelkarim/
 CATEGORIES:Comedy
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270109-werner-meier@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270109T200000
+DTEND;TZID=Europe/Berlin:20270109T220000
+SUMMARY:Werner Meier – Echt?!
+LOCATION:Theater am Burgerfeld\, Münterstr. 5\, Markt Schwaben
+DESCRIPTION:Musikkabarett über digitale und analoge Lebenswelten. Einlass 
+ 19 Uhr. VVK 25\,50 EUR\, AK 28 EUR.
+URL:https://www.theater-marktschwaben.de/werner-meier-echt/
+CATEGORIES:Kabarett,Kultur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270110-markt-lange-gesichter@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270110T183000
+SUMMARY:Markt der langen Gesichter – Geschenkversteigerung
+LOCATION:Lokal Melion\, Marktplatz\, Baldham
+DESCRIPTION:Ungeliebte Weihnachtsgeschenke werden versteigert. Einlass 18 U
+ hr\, Beginn ca. 18:30 Uhr.
+URL:https://gruene-ebersberg.de/termine/markt-der-langen-gesichter-2027-153
+ 63
+CATEGORIES:Mitmachen,Gemeinschaft
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -136,6 +250,19 @@ CATEGORIES:Literatur,Kultur
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:20270113-fbz-maedchengruppe@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270113T160000
+DTEND;TZID=Europe/Berlin:20270113T170000
+SUMMARY:FBZ – Mädchengruppe (6–10 Jahre)
+LOCATION:FBZ Grafing\, Münchener Str. 12\, Grafing
+DESCRIPTION:Von zwei 13-jährigen Mädchen organisierter Kreativ- und Freiz
+ eittreff. Anmeldung: kontakt@fbz-grafing.de.
+URL:https://familien-buergerzentrum-grafing.de/
+CATEGORIES:Kinder,Kreativ,Mitmachen
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:20270113-mittwochskino-martin-parr@ebe-raus-aus-dem-haus
 DTSTAMP:20261214T054957Z
 DTSTART;TZID=Europe/Berlin:20270113T200000
@@ -149,6 +276,44 @@ CATEGORIES:Kino,Kunst
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:20270114-fbz-kreativzeit@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270114T153000
+DTEND;TZID=Europe/Berlin:20270114T170000
+SUMMARY:Kreativzeit im FBZ (ab 4 Jahren)
+LOCATION:FBZ Grafing\, Münchener Str. 12\, Grafing
+DESCRIPTION:Malen und Basteln mit verschiedenen Materialien. Geschwister wi
+ llkommen. Der Januar-Termin wurde auf den 14.1. korrigiert.
+URL:https://familien-buergerzentrum-grafing.de/
+CATEGORIES:Kinder,Kreativ
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270114-sulawesi-vortrag@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270114T193000
+SUMMARY:Sulawesi – eine Insel in Indonesien
+LOCATION:Rupert-Mayer-Haus\, Graf-Sempt-Str. 4\, Forstinning
+DESCRIPTION:Fotovortrag von Claudia Ostermaier\, Kolpingsfamilie Forstinnin
+ g.
+URL:https://www2.erzbistum-muenchen.de/pfarrei/pv-anzing-forstinning/cont/7
+ 1152
+CATEGORIES:Kultur,Bildung
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270114-swing-gitan@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270114T193000
+SUMMARY:Swing Gitan – Gypsy Swing
+LOCATION:Wirtshaus Taglaching\, Oberdorf 2\, Bruck
+DESCRIPTION:Französische Chansons und Gypsy Swing mit Gesang\, Gitarre und
+  Kontrabass.
+URL:https://www.wirtshaus-taglaching.de/impressum
+CATEGORIES:Musik,Kultur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:20270115-musik-pur@ebe-raus-aus-dem-haus
 DTSTAMP:20261221T054403Z
 DTSTART;TZID=Europe/Berlin:20270115T190000
@@ -159,6 +324,31 @@ DESCRIPTION:Junge Musikerinnen und Musiker präsentieren ihr Programm für
 URL:https://app.markt-schwaben.de/de/Veranstaltungen?doPage=1&doShowSearch=
  1&item=eventDate&limit=15&offset=15&useXsl=STRIPES&view=find
 CATEGORIES:Jugend,Musik
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270115-schrottgalerie-mally-schneider@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270115T193000
+SUMMARY:Sir Oliver Mally & Peter Schneider
+LOCATION:Schrottgalerie\, St.-Johannes-Str. 2\, Glonn
+DESCRIPTION:Akustischer Blues mit Gitarre und Mundharmonika. Einlass 19 Uhr
+ . Eintritt frei\, Hutspenden. Reservierung: reservierung@schrottgalerie.de
+ .
+URL:https://schrottgalerie.de/sir-oliver-mally-peter-schneider-2/
+CATEGORIES:Musik,Kultur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270115-tante-emma-dilemma@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270115T193000
+SUMMARY:Tante Emma Dilemma – Theaterbagasch
+LOCATION:Bürgerhaus\, Geltinger Str. 43\, Pliening
+DESCRIPTION:Ländliche Komödie rund um einen Dorfladen. Karten ab 13 EUR.
+URL:https://www.eventim.de/eventseries/tante-emma-dilemma-buergerhaus-plien
+ ing-4308202/
+CATEGORIES:Theater,Kultur
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -200,6 +390,21 @@ DESCRIPTION:Drei Termine laut aktueller Terminliste: 16. und 17. Januar 10
 URL:https://www.vhs-vaterstetten.de/programm/spezielle-angebote/kurs/Bogens
  chiessen-fuer-Anfaenger/W1675
 CATEGORIES:Jugend,Workshop,Sport
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270116-selbstbehauptung-teens@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270116T100000
+DTEND;TZID=Europe/Berlin:20270116T130000
+SUMMARY:Selbstbehauptungstraining für Jugendliche (13–17 Jahre)
+LOCATION:VHS\, Dr.-Wintrich-Str. 3\, Ebersberg
+DESCRIPTION:Einmaliger Workshop ab Klasse 8: Grenzen setzen\, Konflikte erk
+ ennen und sicher handeln. 32 EUR\, Anmeldung erforderlich.
+URL:https://www.vhs-ebersberger-land.de/p/junge-vhs/jugendliche/aktiv/stark
+ -auftreten-grenzen-setzen-sicher-handeln/selbstbehauptungstraining-fuer-ju
+ gendliche-ab-der-8-klasse-649-C-262-63030
+CATEGORIES:Jugend,Workshop
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -300,6 +505,31 @@ CATEGORIES:Natur,Bildung
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:20270116-schrottgalerie-gruber-schwarz@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270116T193000
+SUMMARY:Gruber & Schwarz – Auf Ohrenhöhe
+LOCATION:Schrottgalerie\, St.-Johannes-Str. 2\, Glonn
+DESCRIPTION:Akkordeon und Tuba/Gitarre zwischen Tango\, Filmmusik und alpin
+ en Klängen. Einlass 19 Uhr. Eintritt frei\, Hutspenden. Reservierung: res
+ ervierung@schrottgalerie.de.
+URL:https://schrottgalerie.de/gruber-schwarz/
+CATEGORIES:Musik,Kultur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270116-tante-emma-dilemma@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270116T193000
+SUMMARY:Tante Emma Dilemma – Theaterbagasch
+LOCATION:Bürgerhaus\, Geltinger Str. 43\, Pliening
+DESCRIPTION:Ländliche Komödie rund um einen Dorfladen. Karten ab 13 EUR.
+URL:https://www.eventim.de/eventseries/tante-emma-dilemma-buergerhaus-plien
+ ing-4308202/
+CATEGORIES:Theater,Kultur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:20270116-liesl@ebe-raus-aus-dem-haus
 DTSTAMP:20261217T054100Z
 DTSTART;TZID=Europe/Berlin:20270116T200000
@@ -340,6 +570,21 @@ CATEGORIES:Wissenschaft,Bildung
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:20270119-blues-generationen@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270119T180000
+DTEND;TZID=Europe/Berlin:20270119T220000
+SUMMARY:Blues spielt! – Spieleabend für alle Generationen
+LOCATION:Jugendzentrum Blues\, Am Erlberg 2\, Markt Schwaben
+DESCRIPTION:Offener Brett- und Kartenspielabend für Jugendliche und Erwach
+ sene. Eintritt frei. Die Terminseite nennt ca. 10–110+ Jahre\, FAQ ab ca
+ . 12.
+URL:https://app.markt-schwaben.de/de/Veranstaltungen/Veranstaltung?id=4396&
+ item=eventDate&view=publish
+CATEGORIES:Jugend,Familie,Mitmachen
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:20270120-mittwochskino-syrakus@ebe-raus-aus-dem-haus
 DTSTAMP:20261221T054403Z
 DTSTART;TZID=Europe/Berlin:20270120T200000
@@ -350,6 +595,19 @@ DESCRIPTION:Film von Lars Jessen über Freiheitssehnsucht in der DDR. Einla
  ss 19 Uhr. Abendkasse 7–10 EUR.
 URL:https://kultur-in-ebersberg.de/programm/spaziergang-nach-syrakus/
 CATEGORIES:Kino
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270121-ki-neugierige@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270121T193000
+SUMMARY:KI für Neugierige – Vortrag
+LOCATION:Unterbräu\, Ostrazimmer\, Marktplatz 31\, Markt Schwaben
+DESCRIPTION:VHS-Vortrag über Grundlagen\, Chancen und Risiken von KI im Al
+ ltag. Keine Vorkenntnisse oder Anmeldung nötig.
+URL:https://app.markt-schwaben.de/de/Veranstaltungen/Veranstaltung?id=4429&
+ item=eventDate&view=publish
+CATEGORIES:Technik,Gesellschaft,Bildung
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -390,6 +648,18 @@ CATEGORIES:Kabarett,Musik
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:20270122-lichterwanderung-egmating@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270122T173000
+SUMMARY:Lichterwanderung Egmating
+LOCATION:Kirche\, Egmating
+DESCRIPTION:Abendliche Wanderung von der Kirche zur Feuerwehr. Weitere Info
+ rmationen im Gemeindekalender.
+URL:https://gemeinde-egmating.de/veranstaltungen/
+CATEGORIES:Natur,Familie,Brauchtum
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:20270122-imkerei-klimawandel@ebe-raus-aus-dem-haus
 DTSTAMP:20261226T054656Z
 DTSTART;TZID=Europe/Berlin:20270122T190000
@@ -399,6 +669,31 @@ DESCRIPTION:Vortrag/Kurs mit Dominik Rutz beim Bienenzuchtverein Forstinnin
  g.
 URL:https://bienenzuchtverein-forstinning.de/termine-2027/
 CATEGORIES:Natur,Bildung
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270122-schrottgalerie-frau-wolle@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270122T193000
+SUMMARY:Frau Wolle – Gewitzte Weiber
+LOCATION:Schrottgalerie\, St.-Johannes-Str. 2\, Glonn
+DESCRIPTION:Karin Tscholl erzählt humorvolle Märchen für Erwachsene. Ein
+ lass 19 Uhr. Eintritt frei\, Hutspenden. Reservierung: reservierung@schrot
+ tgalerie.de.
+URL:https://schrottgalerie.de/frau-wolle/
+CATEGORIES:Erzählkunst,Kultur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270122-liesl@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270122T200000
+SUMMARY:LIESL – Schauspiel über Liesl Karlstadt
+LOCATION:Theater am Burgerfeld\, Münterstr. 5\, Markt Schwaben
+DESCRIPTION:Biografisches Schauspiel von Ferdinand Maurer. Einlass eine Stu
+ nde vorher. VVK 16\,50 EUR\, AK 19 EUR.
+URL:https://www.theater-marktschwaben.de/liesl/
+CATEGORIES:Theater,Kultur
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -412,6 +707,57 @@ DESCRIPTION:Offenes Chorsingen ohne Vorkenntnisse. Einlass 19 Uhr. VVK 15
  –20 EUR.
 URL:https://kultur-in-ebersberg.de/programm/mehrwertkneipe-popupchor-3/
 CATEGORIES:Musik,Mitmachen
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270123-teenie-jazzdance@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270123T140000
+SUMMARY:Teenie-Jazzdance (10–16 Jahre)
+LOCATION:VHS\, Ebersberg
+DESCRIPTION:Zweiteiliger Tanzworkshop aus Modern Dance\, Hip Hop und Ballet
+ t. 31 EUR\, keine Vorkenntnisse. Weitere Kursdetails bei Anmeldung (262-63
+ 040).
+URL:https://www.vhs-ebersberger-land.de/p/junge-vhs/jugendliche/aktiv-649-C
+ AT-KAT113
+CATEGORIES:Jugend,Tanz,Workshop
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270123-schrottgalerie-anthonys-garden@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270123T193000
+SUMMARY:Anthony’s Garden – New Folk
+LOCATION:Schrottgalerie\, St.-Johannes-Str. 2\, Glonn
+DESCRIPTION:Akustischer Folk mit weltmusikalischen Einflüssen. Einlass 19 
+ Uhr. Eintritt frei\, Hutspenden. Reservierung: reservierung@schrottgalerie
+ .de.
+URL:https://schrottgalerie.de/anthonys-garden-2/
+CATEGORIES:Musik,Kultur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270123-baerenball@ebe-raus-aus-dem-haus
+DTSTAMP:20261226T054656Z
+DTSTART;TZID=Europe/Berlin:20270123T200000
+SUMMARY:Bärenball – Bösewichte
+LOCATION:Stadthalle Grafing
+DESCRIPTION:Liveband Mixxtour und Tanzgruppen. Einlass 19 Uhr. Eintritt 10 
+ EUR\, Mitglieder 5 EUR.
+URL:https://www.stadthalle-grafing.de/
+CATEGORIES:Tanz,Kultur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270123-liesl@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270123T200000
+SUMMARY:LIESL – Schauspiel über Liesl Karlstadt
+LOCATION:Theater am Burgerfeld\, Münterstr. 5\, Markt Schwaben
+DESCRIPTION:Biografisches Schauspiel von Ferdinand Maurer. Einlass eine Stu
+ nde vorher. VVK 16\,50 EUR\, AK 19 EUR.
+URL:https://www.theater-marktschwaben.de/liesl/
+CATEGORIES:Theater,Kultur
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -440,15 +786,28 @@ CATEGORIES:Artistik,Tanz,Musik
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:20270123-baerenball@ebe-raus-aus-dem-haus
-DTSTAMP:20261226T054656Z
-DTSTART;TZID=Europe/Berlin:20270123T200000
-SUMMARY:Bärenball – Bösewichte
-LOCATION:Stadthalle Grafing
-DESCRIPTION:Liveband Mixxtour und Tanzgruppen. Einlass 19 Uhr. Eintritt 10 
- EUR\, Mitglieder 5 EUR.
-URL:https://www.stadthalle-grafing.de/
-CATEGORIES:Tanz,Kultur
+UID:20270124-liesl@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270124T170000
+SUMMARY:LIESL – Schauspiel über Liesl Karlstadt
+LOCATION:Theater am Burgerfeld\, Münterstr. 5\, Markt Schwaben
+DESCRIPTION:Biografisches Schauspiel von Ferdinand Maurer. Einlass eine Stu
+ nde vorher. VVK 16\,50 EUR\, AK 19 EUR.
+URL:https://www.theater-marktschwaben.de/liesl/
+CATEGORIES:Theater,Kultur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270124-mandelring-quartett@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270124T180000
+DTEND;TZID=Europe/Berlin:20270124T200000
+SUMMARY:Mandelring Quartett – Kammermusik
+LOCATION:Martinstadl\, Ingelsberger Weg 2\, Zorneding
+DESCRIPTION:Streichmusik von Lisinski\, Grädener und Mendelssohn Bartholdy
+ .
+URL:https://kulturverein-zorneding.de/event-directory/
+CATEGORIES:Musik,Kultur
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -465,6 +824,47 @@ CATEGORIES:Tanz,Mitmachen
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:20270124-eternum-quartett@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270124T190000
+SUMMARY:Rathauskonzert – Eternum Quartett
+LOCATION:Rathaussaal\, Marktplatz 28\, Grafing
+DESCRIPTION:Saxophonquartett mit dem Programm Paris – New York.
+URL:https://www.eventim.de/event/rathauskonzert-eternum-quartett-rathaussaa
+ l-grafing-rathaussaal-grafing-21950899/
+CATEGORIES:Musik,Kultur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270125-zwei-laender-perspektiven@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270125T190000
+DTEND;TZID=Europe/Berlin:20270125T213000
+SUMMARY:Zwei Länder\, zwei Perspektiven – Deutschland und Frankreich
+LOCATION:Seniorenzentrum Baldham\, Bahnhofsplatz 1\, Baldham
+DESCRIPTION:Interkultureller Abend mit persönlichen Erfahrungsberichten un
+ d Fragerunde. Kostenlos.
+URL:https://vaterstetten-allauch.de/event/zwei-laender-zwei-perspektiven-ei
+ n-spannender-abend/
+CATEGORIES:Gesellschaft,Kultur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270126-blues-generationen@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270126T180000
+DTEND;TZID=Europe/Berlin:20270126T220000
+SUMMARY:Blues spielt! – Spieleabend für alle Generationen
+LOCATION:Jugendzentrum Blues\, Am Erlberg 2\, Markt Schwaben
+DESCRIPTION:Offener Brett- und Kartenspielabend für Jugendliche und Erwach
+ sene. Eintritt frei. Die Terminseite nennt ca. 10–110+ Jahre\, FAQ ab ca
+ . 12.
+URL:https://app.markt-schwaben.de/de/Veranstaltungen/Veranstaltung?id=4397&
+ item=eventDate&view=publish
+CATEGORIES:Jugend,Familie,Mitmachen
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:20270126-weltpolitik-grafing@ebe-raus-aus-dem-haus
 DTSTAMP:20261227T054536Z
 DTSTART;TZID=Europe/Berlin:20270126T193000
@@ -477,6 +877,20 @@ URL:https://www.vhs-ebersberger-land.de/p/gesellschaft/weltpolitik-aktuelle
  s-konfliktgeschehen/impuls-einordnung-und-offene-diskussion-649-C-262-1040
  0A
 CATEGORIES:Gesellschaft,Bildung
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270127-fbz-schrottschrauber@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270127T160000
+DTEND;TZID=Europe/Berlin:20270127T173000
+SUMMARY:FBZ Schrottschrauber – Technik für Grundschulkinder
+LOCATION:FBZ Grafing\, Münchener Str. 12\, Grafing
+DESCRIPTION:Alte Geräte öffnen und ihre Technik verstehen\, mit Werkzeug 
+ und kleinen Schaltungen experimentieren. Anmeldung optional: kontakt@fbz-g
+ rafing.de.
+URL:https://familien-buergerzentrum-grafing.de/
+CATEGORIES:Kinder,Technik,Workshop
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -518,6 +932,18 @@ CATEGORIES:Musik,Kultur
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:20270129-schrottgalerie-arash-sasan@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270129T193000
+SUMMARY:Arash Sasan Duo
+LOCATION:Schrottgalerie\, St.-Johannes-Str. 2\, Glonn
+DESCRIPTION:Orientalische\, mediterrane und jazzige Musik. Einlass 19 Uhr. 
+ Eintritt frei\, Hutspenden. Reservierung: reservierung@schrottgalerie.de.
+URL:https://schrottgalerie.de/arash-sasan-duo/
+CATEGORIES:Musik,Kultur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:20270129-variete-grafing@ebe-raus-aus-dem-haus
 DTSTAMP:20270101T054517Z
 DTSTART;TZID=Europe/Berlin:20270129T200000
@@ -527,6 +953,32 @@ DESCRIPTION:Akrobatik\, Tanz\, Turnkunst und Theater. 18–22 EUR. Restkart
  en 25.–28. Januar bei Bücher Herzog oder Abendkasse.
 URL:https://www.stadthalle-grafing.de/
 CATEGORIES:Artistik,Kultur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270130-pilzzucht-workshop@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270130T100000
+DTEND;TZID=Europe/Berlin:20270130T170000
+SUMMARY:Pilzzucht-Workshop (Tag 1 von 2)
+LOCATION:VHS\, Dr.-Wintrich-Str. 3\, Ebersberg
+DESCRIPTION:Speisepilze selbst kultivieren. Pilzberater Andreas Herbrecht. 
+ 145 EUR für beide Tage\, Anmeldung erforderlich. Zweiter Termin am 31.1.
+URL:https://www.vhs-ebersberger-land.de/p/kultur/ernaehrung-und-kochen/pilz
+ zucht-workshop-649-C-262-15060
+CATEGORIES:Natur,Workshop
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270130-maskeum-vhs@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T054517Z
+DTSTART;TZID=Europe/Berlin:20270130T103000
+SUMMARY:Besuch im Maskeum – Perschtenmasken und Kostüme
+LOCATION:Maskeum\, Münchner Str. 19\, Kirchseeon
+DESCRIPTION:VHS-Veranstaltung W8136. Anmeldung und Details bei der VHS.
+URL:https://www.vhs-vaterstetten.de/programm/kreatives/kategorie/14?orderby
+ =nr&orderbyasc=1
+CATEGORIES:Kultur,Geschichte
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -542,27 +994,29 @@ CATEGORIES:Artistik,Kultur
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:20270130-variete-grafing-abend@ebe-raus-aus-dem-haus
-DTSTAMP:20270101T054517Z
-DTSTART;TZID=Europe/Berlin:20270130T200000
-SUMMARY:Faschings-Varieté des TSV Grafing
-LOCATION:Stadthalle Grafing
-DESCRIPTION:Akrobatik\, Tanz\, Turnkunst und Theater. 18–22 EUR. Restkart
- en 25.–28. Januar bei Bücher Herzog oder Abendkasse.
-URL:https://www.stadthalle-grafing.de/
-CATEGORIES:Artistik,Kultur
+UID:20270130-familienfasching-poing@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270130T143000
+DTEND;TZID=Europe/Berlin:20270130T170000
+SUMMARY:Familienfasching Poing
+LOCATION:Pfarrheim Pater Rupert Mayer\, Gebrüder-Asam-Str. 2\, Poing
+DESCRIPTION:Kostüme\, Musik\, Tanz und Spiele für die Familie. Aktueller 
+ Programmkalender nennt Beginn 14:30 Uhr.
+URL:https://www.kolping-poing.de/events/
+CATEGORIES:Familie,Fasching
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:20270131-variete-grafing@ebe-raus-aus-dem-haus
-DTSTAMP:20270101T054517Z
-DTSTART;TZID=Europe/Berlin:20270131T173000
-SUMMARY:Faschings-Varieté des TSV Grafing
-LOCATION:Stadthalle Grafing
-DESCRIPTION:Akrobatik\, Tanz\, Turnkunst und Theater. 18–22 EUR. Restkart
- en 25.–28. Januar bei Bücher Herzog oder Abendkasse.
-URL:https://www.stadthalle-grafing.de/
-CATEGORIES:Artistik,Kultur
+UID:20270130-fbz-queer@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270130T143000
+DTEND;TZID=Europe/Berlin:20270130T170000
+SUMMARY:Queeres Treffen im FBZ
+LOCATION:FBZ Grafing\, Münchener Str. 12\, Grafing
+DESCRIPTION:Offenes Treffen für LGBTQIA+ Menschen und Familien. Kinder wil
+ lkommen. Kontakt: queergrafing@gmail.com.
+URL:https://familien-buergerzentrum-grafing.de/
+CATEGORIES:Gesellschaft,Mitmachen,Familie
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -578,15 +1032,105 @@ CATEGORIES:Tanz,Brauchtum
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:20270130-maskeum-vhs@ebe-raus-aus-dem-haus
+UID:20270130-schrottgalerie-funkenflug@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270130T193000
+SUMMARY:Funkenflug – Folk\, Swing und Pop
+LOCATION:Schrottgalerie\, St.-Johannes-Str. 2\, Glonn
+DESCRIPTION:Livekonzert mit Geige\, Gitarre\, Kontrabass und Gesang. Einlas
+ s 19 Uhr. Eintritt frei\, Hutspenden. Reservierung: reservierung@schrottga
+ lerie.de.
+URL:https://schrottgalerie.de/funkenflug-2/
+CATEGORIES:Musik,Kultur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270130-songs-stories@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270130T200000
+SUMMARY:Songs & Stories live – Welthits und ihre Geschichten
+LOCATION:Theater am Burgerfeld\, Münterstr. 5\, Markt Schwaben
+DESCRIPTION:Live gespielte Akustikversionen bekannter Songs mit Geschichten
+  zu ihrer Entstehung.
+URL:https://www.theater-marktschwaben.de/songs-stories-live/
+CATEGORIES:Musik,Kultur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270130-variete-grafing-abend@ebe-raus-aus-dem-haus
 DTSTAMP:20270101T054517Z
-DTSTART;TZID=Europe/Berlin:20270130T103000
-SUMMARY:Besuch im Maskeum – Perschtenmasken und Kostüme
-LOCATION:Maskeum\, Münchner Str. 19\, Kirchseeon
-DESCRIPTION:VHS-Veranstaltung W8136. Anmeldung und Details bei der VHS.
-URL:https://www.vhs-vaterstetten.de/programm/kreatives/kategorie/14?orderby
- =nr&orderbyasc=1
-CATEGORIES:Kultur,Geschichte
+DTSTART;TZID=Europe/Berlin:20270130T200000
+SUMMARY:Faschings-Varieté des TSV Grafing
+LOCATION:Stadthalle Grafing
+DESCRIPTION:Akrobatik\, Tanz\, Turnkunst und Theater. 18–22 EUR. Restkart
+ en 25.–28. Januar bei Bücher Herzog oder Abendkasse.
+URL:https://www.stadthalle-grafing.de/
+CATEGORIES:Artistik,Kultur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270131-faschingsbasteln-poing@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270131T100000
+DTEND;TZID=Europe/Berlin:20270131T120000
+SUMMARY:Bunter Faschings-Bastelspaß (6–12 Jahre)
+LOCATION:VHS\, Friedensstr. 5\, Poing
+DESCRIPTION:Girlanden und Masken basteln. 18 EUR inklusive Material. Anmeld
+ ung bei der VHS.
+URL:https://www.vhs-vaterstetten.de/programm/politik-wirtschaft-recht/kurs/
+ Bunter-Faschings-Bastelspass/W8529K
+CATEGORIES:Kinder,Kreativ,Workshop
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270131-hauswirtschaft-offene-tuer@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270131T100000
+DTEND;TZID=Europe/Berlin:20270131T160000
+SUMMARY:Hauswirtschaft live erleben – Tag der offenen Tür
+LOCATION:Landwirtschaftsschule\, Wasserburger Str.\, Ebersberg
+DESCRIPTION:Praktische Vorführungen\, Ausstellungen und Ideen für nachhal
+ tiges Haushalten und kreatives Gestalten.
+URL:https://aelf-ee.bayern.de/ernaehrung/410287/index.php?fontsize=1
+CATEGORIES:Bildung,Mitmachen
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270131-pilzzucht-workshop@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270131T100000
+DTEND;TZID=Europe/Berlin:20270131T160000
+SUMMARY:Pilzzucht-Workshop (Tag 2 von 2)
+LOCATION:VHS\, Dr.-Wintrich-Str. 3\, Ebersberg
+DESCRIPTION:Zweiter Tag des Wochenendworkshops zur Speisepilzzucht. Teilnah
+ me mit Anmeldung zum Gesamtworkshop.
+URL:https://www.vhs-ebersberger-land.de/p/kultur/ernaehrung-und-kochen/pilz
+ zucht-workshop-649-C-262-15060
+CATEGORIES:Natur,Workshop
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270131-kinderfasching-zorneding@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T080000Z
+DTSTART;TZID=Europe/Berlin:20270131T143000
+DTEND;TZID=Europe/Berlin:20270131T173000
+SUMMARY:Kinderfasching Zorneding
+LOCATION:Martinstadl\, Ingelsberger Weg 2\, Zorneding
+DESCRIPTION:Kinderfasching der katholischen Pfarrgemeinde.
+URL:https://vereine-zorneding.de/index.php/veranstaltungen
+CATEGORIES:Kinder,Familie,Fasching
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270131-variete-grafing@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T054517Z
+DTSTART;TZID=Europe/Berlin:20270131T173000
+SUMMARY:Faschings-Varieté des TSV Grafing
+LOCATION:Stadthalle Grafing
+DESCRIPTION:Akrobatik\, Tanz\, Turnkunst und Theater. 18–22 EUR. Restkart
+ en 25.–28. Januar bei Bücher Herzog oder Abendkasse.
+URL:https://www.stadthalle-grafing.de/
+CATEGORIES:Artistik,Kultur
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
