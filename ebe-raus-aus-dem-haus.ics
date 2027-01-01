@@ -27,32 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20261231-silvesterwandern-steinhoering@ebe-raus-aus-dem-haus
-DTSTAMP:20261206T054209Z
-DTSTART;TZID=Europe/Berlin:20261231T140000
-DTEND;TZID=Europe/Berlin:20261231T160000
-SUMMARY:Silvesterwandern
-LOCATION:Einrichtungsverbund Steinhöring
-DESCRIPTION:Wanderfreunde Steinhöring. Details beim Veranstalter erfragen.
-URL:https://www.gemeinde-steinhoering.de/termine-und-veranstaltungen.html?p
- age=2
-CATEGORIES:Natur
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261231-kneipenquiz-silvester-markt-schwaben@ebe-raus-aus-dem-haus
-DTSTAMP:20261204T054525Z
-DTSTART;TZID=Europe/Berlin:20261231T210000
-DTEND;TZID=Europe/Berlin:20261231T233000
-SUMMARY:Kneipenquiz – Silvester-Special
-LOCATION:Theater am Burgerfeld\, Münterstr. 5\, Markt Schwaben
-DESCRIPTION:Quiz in Viererteams. Einzeltickets 10 EUR\, Vierertisch 35 EUR.
-  Einlass 20 Uhr\, gemeinsamer Jahreswechsel.
-URL:https://www.theater-marktschwaben.de/kneipenquiz/
-CATEGORIES:Mitmachen,Kultur
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:20270102-spieletreff-glonn@ebe-raus-aus-dem-haus
 DTSTAMP:20261225T054107Z
 DTSTART;TZID=Europe/Berlin:20270102T140000
@@ -541,6 +515,78 @@ DESCRIPTION:Gitarre und Bandoneon: Musik aus Lateinamerika und Spanien. 22
  –27 EUR. Benefiz für Wings of Hope.
 URL:https://kultur-in-ebersberg.de/programm/duo-nova/
 CATEGORIES:Musik,Kultur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270129-variete-grafing@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T054517Z
+DTSTART;TZID=Europe/Berlin:20270129T200000
+SUMMARY:Faschings-Varieté des TSV Grafing
+LOCATION:Stadthalle Grafing
+DESCRIPTION:Akrobatik\, Tanz\, Turnkunst und Theater. 18–22 EUR. Restkart
+ en 25.–28. Januar bei Bücher Herzog oder Abendkasse.
+URL:https://www.stadthalle-grafing.de/
+CATEGORIES:Artistik,Kultur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270130-variete-grafing-nachmittag@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T054517Z
+DTSTART;TZID=Europe/Berlin:20270130T140000
+SUMMARY:Faschings-Varieté des TSV Grafing
+LOCATION:Stadthalle Grafing
+DESCRIPTION:Akrobatik\, Tanz\, Turnkunst und Theater. 18–22 EUR. Restkart
+ en 25.–28. Januar bei Bücher Herzog oder Abendkasse.
+URL:https://www.stadthalle-grafing.de/
+CATEGORIES:Artistik,Kultur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270130-variete-grafing-abend@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T054517Z
+DTSTART;TZID=Europe/Berlin:20270130T200000
+SUMMARY:Faschings-Varieté des TSV Grafing
+LOCATION:Stadthalle Grafing
+DESCRIPTION:Akrobatik\, Tanz\, Turnkunst und Theater. 18–22 EUR. Restkart
+ en 25.–28. Januar bei Bücher Herzog oder Abendkasse.
+URL:https://www.stadthalle-grafing.de/
+CATEGORIES:Artistik,Kultur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270131-variete-grafing@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T054517Z
+DTSTART;TZID=Europe/Berlin:20270131T173000
+SUMMARY:Faschings-Varieté des TSV Grafing
+LOCATION:Stadthalle Grafing
+DESCRIPTION:Akrobatik\, Tanz\, Turnkunst und Theater. 18–22 EUR. Restkart
+ en 25.–28. Januar bei Bücher Herzog oder Abendkasse.
+URL:https://www.stadthalle-grafing.de/
+CATEGORIES:Artistik,Kultur
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270130-maskenrausch@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T054517Z
+DTSTART;TZID=Europe/Berlin:20270130T190000
+SUMMARY:Maskenrausch – Faschingsball
+LOCATION:Alter Speicher\, Ebersberg
+DESCRIPTION:Kostümball mit Tanzshow und Liveband Supernova.
+URL:https://www.kolpingsfamilie-ebersberg.de/veranstaltungen/maskenrausch-f
+ aschingsball/
+CATEGORIES:Tanz,Brauchtum
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270130-maskeum-vhs@ebe-raus-aus-dem-haus
+DTSTAMP:20270101T054517Z
+DTSTART;TZID=Europe/Berlin:20270130T103000
+SUMMARY:Besuch im Maskeum – Perschtenmasken und Kostüme
+LOCATION:Maskeum\, Münchner Str. 19\, Kirchseeon
+DESCRIPTION:VHS-Veranstaltung W8136. Anmeldung und Details bei der VHS.
+URL:https://www.vhs-vaterstetten.de/programm/kreatives/kategorie/14?orderby
+ =nr&orderbyasc=1
+CATEGORIES:Kultur,Geschichte
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
