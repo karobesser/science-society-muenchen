@@ -686,4 +686,16 @@ URL:https://www.tollwood.de/veranstaltungsort/musik-arena/
 CATEGORIES:Musik,Konzert
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:20270105-greulix-kuenstlerfuehrung@rumstreunern.ics
+DTSTAMP:20270101T060015Z
+DTSTART;TZID=Europe/Berlin:20270105T180000
+SUMMARY:Fake Noise – Künstlerführung mit Greulix Schrank
+LOCATION:Pasinger Fabrik\, August-Exter-Straße 1\, München
+DESCRIPTION:Ein Blick hinter die Kulissen elektromechanischer Klangkunst.
+ Aus Alltagsgegenständen entstehen skurrile Musikmaschinen.
+URL:https://pasinger-fabrik.de/veranstaltungen/liste/
+CATEGORIES:Kunst,Führung,Mitmachen
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
