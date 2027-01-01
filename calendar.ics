@@ -1048,4 +1048,234 @@ URL:https://www.lmu.de/mzn/de/aktuelles/veranstaltungsuebersicht/veranstalt
  fc931.html
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:20270103T130000-ueber-den-wolken@science-society-muenchen
+DTSTAMP:20270101T084358Z
+DTSTART;TZID=Europe/Berlin:20270103T130000
+DTEND;TZID=Europe/Berlin:20270103T140000
+SUMMARY:Über den Wolken – KI und Erdatmosphäre
+LOCATION:Deutsches Museum\, Museumsinsel 1\, München
+DESCRIPTION:Vortrag von Dr. Conrad Albrecht über Satellitenbeobachtung von
+  Wolken mithilfe künstlicher Intelligenz. Alternativer Termin am selben T
+ ag 15–16 Uhr.
+URL:https://www.deutsches-museum.de/museumsinsel/programm/veranstaltung/ueb
+ er-den-wolken
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270113T180000-regelbasierte-ordnung@science-society-muenchen
+DTSTAMP:20270101T084358Z
+DTSTART;TZID=Europe/Berlin:20270113T180000
+SUMMARY:Eine regelbasierte Ordnung in einer Welt voller Regelbrecher
+LOCATION:Bayerische Akademie der Wissenschaften\, Alfons-Goppel-Straße 11\
+ , München
+DESCRIPTION:Vortrag von Jörg Lau und Debatte mit Martin Schulze Wessel\, C
+ arlo Masala und Heike Paul über Deutschlands Handlungsmöglichkeiten in d
+ er internationalen Ordnung. Anmeldung über Veranstaltungsseite.
+URL:https://badw.de/veranstaltungen/event/eine-regelbasierte-ordnung-in-ein
+ er-welt-voller-regelbrecher
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270113T190000-unheilsspuren@science-society-muenchen
+DTSTAMP:20270101T084358Z
+DTSTART;TZID=Europe/Berlin:20270113T190000
+SUMMARY:Unheilsspuren – Vom Umgang mit antijüdischen Kunstwerken in Kirc
+ hen
+LOCATION:NS-Dokumentationszentrum München\, Max-Mannheimer-Platz 1\, Münc
+ hen
+DESCRIPTION:Gespräch mit Katharina Heyden und Harry Oelke über die histor
+ ische Wirkung antijüdischer Bildsprache und einen verantwortungsvollen Um
+ gang damit.
+URL:https://www.nsdoku.de/programm/aktuell/detailseite/unheilsspuren-vom-um
+ gang-mit-antijuedischen-kunstwerken-in-kirchen-2850
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270114T190000-kultur-kippt@science-society-muenchen
+DTSTAMP:20270101T084358Z
+DTSTART;TZID=Europe/Berlin:20270114T190000
+DTEND;TZID=Europe/Berlin:20270114T210000
+SUMMARY:Wenn die Kultur kippt: Globale Konflikte und die Zukunft der Demokr
+ atie
+LOCATION:Hochschule für Philosophie\, Aula\, Kaulbachstraße 31/33\, Münc
+ hen
+DESCRIPTION:Podium mit Inga Schalinski\, Thomas Demmelhuber\, Isabel Heinem
+ ann und Michael Reder über globale Konflikte und demokratische Kultur. Ke
+ ine Anmeldung erforderlich.
+URL:https://hfph.de/hochschule/veranstaltung/wenn-die-kultur-kippt-globale-
+ konflikte-und-die-zukunft-der-demokratie/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270115T170000-kinderuni-muenchen-gesundheit@science-society-muenchen
+DTSTAMP:20270101T084358Z
+DTSTART;TZID=Europe/Berlin:20270115T170000
+DTEND;TZID=Europe/Berlin:20270115T180000
+SUMMARY:KinderUni München – Wie bleibe ich fit und gesund?
+LOCATION:TUM Campus Olympiapark\, Hörsaal HS 1\, Am Olympiacampus 11\, Mü
+ nchen
+DESCRIPTION:Prof. Orkan Okan erklärt Gesundheitskompetenz und den kritisch
+ en Umgang mit Gesundheitstipps aus dem Internet. Für 7–12 Jahre\, koste
+ nlos. 15 Minuten vorher da sein. Voranmeldung: https://www.kinderuni-muenc
+ hen.de/einschreibung/ – Teilnahme erst nach Bestätigung per E-Mail.
+URL:https://www.kinderuni-muenchen.de/vorlesungsverzeichnis/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118T190000-soli-stammtisch@science-society-muenchen
+DTSTAMP:20270101T084358Z
+DTSTART;TZID=Europe/Berlin:20270118T190000
+SUMMARY:Soli-Stammtisch in der Glocke – Auftakt
+LOCATION:Glockenbachwerkstatt\, Blumenstraße 7\, München
+DESCRIPTION:Offener Austausch über geplante kommunale Einsparungen\, Verne
+ tzung und Solidarität. Erster Termin eines wöchentlichen Formats ohne fe
+ stes Programm. Eintritt frei.
+URL:https://www.glockenbachwerkstatt.de/events/soli-stammtisch/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270121T181500-string-theorie@science-society-muenchen
+DTSTAMP:20270101T084358Z
+DTSTART;TZID=Europe/Berlin:20270121T181500
+SUMMARY:Physik Modern – String-Theorie: Übergänge zwischen Physik und M
+ athematik
+LOCATION:LMU\, Physikhörsaal H 030\, Schellingstraße 4\, München
+DESCRIPTION:Öffentlicher Vortrag von Prof. Ilka Brunner im Rahmen der Reih
+ e Physik Modern mit anschließender Diskussion.
+URL:https://www.physik.lmu.de/de/news-veranstaltungen/veranstaltungsuebersi
+ cht/veranstaltung/physik-modern-653cc4a6.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270122T150000-kinderuni-rosenheim-partikel@science-society-muenchen
+DTSTAMP:20270101T084358Z
+DTSTART;TZID=Europe/Berlin:20270122T150000
+DTEND;TZID=Europe/Berlin:20270122T180000
+SUMMARY:KinderUni Rosenheim – Über Sternenstaub\, Dünen und Puderzucker
+  (Anmeldung beendet)
+LOCATION:TH Rosenheim\, Campus Rosenheim
+DESCRIPTION:Prof. Michael Kuhn über Partikeltechnologie. Für 7–12 Jahre
+ . Anmeldestart war am 14.12.2026 um 06:00 Uhr. Anmeldung laut Ticketseite 
+ beendet\; bestätigte Teilnahme nur mit separater Zusage. Infos zur Anmeld
+ ung: https://eveeno.com/591841834.
+URL:https://www.th-rosenheim.de/die-hochschule/standorte/campus-muehldorf-a
+ m-inn/veranstaltungen-campus-muehldorf-am-inn/detailseite-veranstaltungen-
+ campus-muehldorf/kinderuni-ueber-sternenstaub-duenen-und-puderzucker-die-f
+ aszinierende-welt-der-partikeltechnologie
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270123T100000-sprache-extreme-rechte@science-society-muenchen
+DTSTAMP:20270101T084358Z
+DTSTART;TZID=Europe/Berlin:20270123T100000
+SUMMARY:Sprache und Symbole der extremen Rechten
+LOCATION:NS-Dokumentationszentrum München\, Max-Mannheimer-Platz 1\, Münc
+ hen
+DESCRIPTION:Workshop mit Robert Phillipsberg über historische Parallelen\,
+  gegenwärtige autoritäre Diskurse und Möglichkeiten demokratischer Gege
+ nrede.
+URL:https://www.nsdoku.de/programm/aktuell/detailseite/sprache-und-symbole-
+ der-extremen-rechten-2817
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270126T190000-klimawandel-seen@science-society-muenchen
+DTSTAMP:20270101T084358Z
+DTSTART;TZID=Europe/Berlin:20270126T190000
+SUMMARY:Ein Blick unter Wasser – Wie der Klimawandel unsere Seen verände
+ rt
+LOCATION:Lindenkeller\, Veitsmüllerweg 2\, Freising
+DESCRIPTION:Öffentlicher TUM-Vortrag von Prof. Ann-Marie Waldvogel über v
+ eränderte Wassertemperaturen\, Biodiversität und genetische Hinweise auf
+  frühe Veränderungen. Diskussion im Anschluss\; keine Anmeldung nötig.
+URL:https://www.ls.tum.de/ls/presse/tumfreising/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270128T190000-radikale-rechte@science-society-muenchen
+DTSTAMP:20270101T084358Z
+DTSTART;TZID=Europe/Berlin:20270128T190000
+DTEND;TZID=Europe/Berlin:20270128T203000
+SUMMARY:Deutschlands radikale Rechte – 1945 bis 2025
+LOCATION:NS-Dokumentationszentrum München\, Max-Mannheimer-Platz 1\, Münc
+ hen
+DESCRIPTION:Buchvorstellung und Podium zur Geschichte der radikalen Rechten
+  in Ost- und Westdeutschland seit 1945. Eintritt frei\, Anmeldung über di
+ e Bundeszentrale für politische Bildung.
+URL:https://www.bpb.de/veranstaltungen/veranstaltungskalender/584586/deutsc
+ hlands-radikale-rechte-1945-bis-2025/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270129T200000-jupiter@science-society-muenchen
+DTSTAMP:20270101T084358Z
+DTSTART;TZID=Europe/Berlin:20270129T200000
+SUMMARY:Jupiter – Der Königsplanet im Fokus
+LOCATION:Volkssternwarte München\, Gisela-Stein-Str. Ecke Ludwig-Jung-Str.
+ \, München
+DESCRIPTION:Vortrag von Wolfgang Planding über Jupiters Atmosphäre und Mo
+ nde. Eintritt 11 Euro / 8 Euro ermäßigt\; Ticketbuchung vorab erforderli
+ ch. Einlass 19:30 Uhr.
+URL:https://sternwarte-muenchen.de/event-vsw/jupiter-2027/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270130T100000-ns-gesundheitspolitik@science-society-muenchen
+DTSTAMP:20270101T084358Z
+DTSTART;TZID=Europe/Berlin:20270130T100000
+SUMMARY:Täter und Opfer der NS-„Gesundheitspolitik“ in München
+LOCATION:NS-Dokumentationszentrum München\, Max-Mannheimer-Platz 1\, Münc
+ hen
+DESCRIPTION:Historischer Workshop mit Sibylle von Tiedemann über die Biogr
+ afien Verfolgter und die Handlungsspielräume beteiligter Institutionen im
+  Nationalsozialismus.
+URL:https://www.nsdoku.de/programm/aktuell/detailseite/taeter-und-opfer-der
+ -ns-gesundheitspolitik-in-muenchen-2819
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270131T130000-zwangsarbeit-neuaubing@science-society-muenchen
+DTSTAMP:20270101T084358Z
+DTSTART;TZID=Europe/Berlin:20270131T130000
+SUMMARY:Das ehemalige Zwangsarbeiter*innenlager Neuaubing
+LOCATION:Erinnerungsort Neuaubing\, München
+DESCRIPTION:Historischer Rundgang des NS-Dokumentationszentrums über die G
+ eschichte des Geländes\, die dort untergebrachten Zwangsarbeiter*innen un
+ d den künftigen Erinnerungsort.
+URL:https://www.nsdoku.de/programm/aktuell/detailseite/das-ehemalige-zwangs
+ arbeiterinnenlager-neuaubing-2820
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270205T170000-kinderuni-muenchen-feuer@science-society-muenchen
+DTSTAMP:20270101T084358Z
+DTSTART;TZID=Europe/Berlin:20270205T170000
+DTEND;TZID=Europe/Berlin:20270205T180000
+SUMMARY:KinderUni München – Was tun\, wenn’s brennt?
+LOCATION:TUM Campus Garching\, Friedrich L. Bauer Hörsaal\, Boltzmannstra
+ ße 3\, Garching
+DESCRIPTION:Prof. Claudius Hammann erklärt die Wissenschaft hinter Feuer u
+ nd Brandschutz. Für 7–12 Jahre\, kostenlos. Vorher Einblick in die Arbe
+ it der TUM-Feuerwehr. Voranmeldung: https://www.kinderuni-muenchen.de/eins
+ chreibung/\; Teilnahme erst nach Bestätigung per E-Mail. 15 Minuten vorhe
+ r da sein.
+URL:https://www.kinderuni-muenchen.de/vorlesungsverzeichnis/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20270226T150000-kinderuni-muenchen-neutronen@science-society-muenchen
+DTSTAMP:20270101T084358Z
+DTSTART;TZID=Europe/Berlin:20270226T150000
+DTEND;TZID=Europe/Berlin:20270226T173000
+SUMMARY:KinderUni München – Zu Besuch bei Nobby\, dem Neutron! (ausgebuc
+ ht)
+LOCATION:Forschungs-Neutronenquelle FRM II\, Lichtenbergstraße 1\, Garchin
+ g
+DESCRIPTION:Exkursion in die Forschungs-Neutronenquelle mit Blick auf wisse
+ nschaftliche Anwendungen von Neutronen. Für 7–12 Jahre\, kostenlos. Lau
+ t Veranstalter-Eintrag auf Musenkuss derzeit ausgebucht.
+URL:https://www.kinderuni-muenchen.de/vorlesungsverzeichnis/
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
